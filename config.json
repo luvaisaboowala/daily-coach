@@ -1,0 +1,117 @@
+{
+  "appName": "Daily Coach",
+  "name": "Luvai",
+  "focusTopics": [
+    {
+      "title": "Roofing & waterproofing",
+      "query": "(roofing OR \"roofing shingles\" OR waterproofing OR \"thermal insulation\" OR \"construction chemicals\") India"
+    },
+    {
+      "title": "Competitors & brands",
+      "query": "(\"Owens Corning\" OR GAF OR IKO OR TechnoNICOL OR \"Dr Fixit\" OR Pidilite OR Sika OR Fosroc OR \"Saint-Gobain\" OR \"Asian Paints\" waterproofing) India"
+    },
+    {
+      "title": "Tenders & projects",
+      "query": "(tender OR \"contract awarded\" OR \"bags order\") (airport OR warehouse OR metro OR factory OR \"industrial park\" OR hospital) India"
+    },
+    {
+      "title": "Construction & real estate",
+      "query": "(construction OR infrastructure OR warehousing OR \"real estate\") India projects"
+    },
+    {
+      "title": "Imports & trade",
+      "query": "(\"anti-dumping\" OR \"customs duty\" OR \"import duty\" OR freight) India China building materials"
+    },
+    {
+      "title": "Mumbai",
+      "query": "Mumbai (BMC OR infrastructure OR redevelopment OR monsoon OR MMRDA OR Thane)"
+    },
+    {
+      "title": "Gulf / GCC",
+      "query": "(UAE OR Saudi OR Qatar OR Oman) construction projects"
+    },
+    {
+      "title": "Africa",
+      "query": "Africa construction infrastructure projects"
+    },
+    {
+      "title": "UK",
+      "query": "UK construction roofing industry"
+    },
+    {
+      "title": "Green building",
+      "query": "(\"cool roof\" OR \"green building\" OR \"rooftop solar\" OR IGBC OR \"energy efficient buildings\") India"
+    },
+    {
+      "title": "Economy & policy",
+      "query": "(RBI OR GST OR budget OR MSME scheme) India economy"
+    },
+    {
+      "title": "AI & tech for business",
+      "query": "AI tools business India"
+    },
+    {
+      "title": "Sports",
+      "query": "cricket OR football OR Olympics India"
+    }
+  ],
+  "markets": [],
+  "todayLayout": {
+    "headlines": 5,
+    "industrySections": [
+      "Roofing & waterproofing",
+      "Construction & real estate",
+      "Imports & trade"
+    ],
+    "worldSections": [
+      "Gulf / GCC",
+      "Africa",
+      "UK"
+    ]
+  },
+  "habits": [
+    "Move / exercise",
+    "Read 20 minutes",
+    "No phone in first hour",
+    "Plan tomorrow"
+  ],
+  "workdayStart": "09:30",
+  "excludeKeywords": [
+    "murder",
+    "killed",
+    "kills",
+    "arrested",
+    "arrest",
+    "rape",
+    "molest",
+    "stabbed",
+    "assault",
+    "robbery",
+    "theft",
+    "accident",
+    "crash",
+    "dies",
+    "died",
+    "dead",
+    "death",
+    "body found",
+    "suicide",
+    "shot",
+    "police",
+    "FIR",
+    "celebrity",
+    "Bollywood",
+    "actor",
+    "actress",
+    "Bigg Boss",
+    "gossip",
+    "box office",
+    "star kid",
+    "dating",
+    "divorce",
+    "viral video"
+  ],
+  "giftMessage": "A little coach for every day: your plan, your industry, the world, and something new to learn. Made with love, just for you.",
+  "giftFrom": "Zahra",
+  "lockAfterMinutes": 10
+}
