@@ -1,87 +1,10 @@
 {
- "updated": "2026-12-15T09:32:10.403Z",
+ "updated": "2026-12-15T12:55:58.887Z",
  "markets": [],
  "sections": [
   {
    "id": "top",
    "title": "Top stories",
-   "focus": false,
-   "items": [
-    {
-     "title": "US, India Sign Trade Deal But Offer Scant Details on Terms",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpOTFF1dERXMjBKTDdwcXN6YjBPa2oxWVpkNEdhczJJRlNkX2puZmlza2xNQW9WZzQ2MEY0U0s5ek5DZ3I0Y3NCNXR6cXJxbjBZR0tQTzBCbDZJY3lYSk1pbXIyWmFaWXB0aUoxb1VMZExNTlFfQUFEWF9wTzVHcGFHLWVOVnZBZFNIMmM0Y3BfR0dRTFhfb2NvWG1Yd3NBQ2o3cTdEUnV3UUxqbEFQT0xB?oc=5",
-     "source": "Bloomberg",
-     "date": "2026-12-15T02:16:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-15T06:52:31.000Z",
-     "summary": ""
-    },
-    {
-     "title": "\"We won't allow these observations\": Supreme Court says it will delete Madras HC comments on Christianity",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM0U3SU4tTFRkU0NheWxfQTZLOTFwLUljOXhpUENHdHdpbnh2a0xRSDJGS3ZTaWZ2RVVjaTFkMTkzTlU3b2JkMnpkY3pkVllsWVhOVWJRZkRsSThPOHhaRXNBdDA3dHNiQjc0SmllSjAxX3U3V29KeFphWVRSbFdTSkVTOUh3RUl1d29XUVF3Q1RyZUo5MTZObTZnbDhNSEh3Rml3aXg4WmVwNUJRcnFQamJGY1U3VmpiZHhzV2dpbVFGcDhzMlFSakZjOV9aR0YzenFOUXd5bXVjaXNYeFHSAesBQVVfeXFMTk16QVpWV1ZETmFFam93d2VPTGxzZDZPa3FBM1dNUDlLT2hVTDdfUmk4eGtEb3FOSVg0OXBuck1MNWMtMzhZa1NPckJwNFBjc3diS3BSWVVwcXN1N2FsdkxmeGhnanhxY2JrWVdwNWJFQUFSX09RTDhOWGxSTjRtcUtPS1Z0VktFeW54ay1qT1N2QmJaTEtxanZkcnVZamJZcFNNbWRHY3ZmMmxsLTlFeDRkblczZGVnbXVqR3k4Mkh5NWdlSmJad3JaUTR5VEhtNVZ3NWdpYzVzVjJQZzVEZ1NKMkg2S0RVbHZsUQ?oc=5",
-     "source": "Bar and Bench",
-     "date": "2026-12-15T06:24:23.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Spotlight: Supreme Court judge hearing Thiruparankundram dispute, Justice Aravind Kumar",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelVDWXhWMS1jdVJQOGVmeFc5NFpDZkpma2Rma216UHZHbHdKTWY1NUl0c3UxWmdJTEZNMXcwV01tRy1TekVsbnlZeVVMTFE5OENScU8yS1hNZERMZm1tYlowYWhjdkpMdVQtblRZWWhrcXoxaHplWFhRczlWY0Z6NWJWRWNGbTQtYU5yS21qdHBZbWxsY2ZCaDg5NGxsSkJuR25OaFVLbkJQNDQ3a2xCMC0wRVJSa1lNZWNVTFl30gHLAUFVX3lxTFAyNkRwWm1QTVZkSl9kOV9nMFlqS1NZT0p2MHJQODQ3VlFwZy1IVmJVS244YjJ3N0c0NnlUVWNfRkNCdVNuUFBqbzV3VklFTUF6R0t0SG9nTHpqTERJRVQzRDhYNHNrUm9kVk5lU0swX1AxdV84R2M0cGFtaDlWejNSTkNTWmZ2THJRQjFTV0JtbXJxaWxETWRXZGNxdjMwZzdRZkxGYV9BM2ROdndNVjZHUFh2OUtDd3FpNzhzb1ZMWjBkMnljUDNaOUFV?oc=5",
-     "source": "Bar and Bench",
-     "date": "2026-12-15T04:17:20.000Z",
-     "summary": ""
-    },
-    {
-     "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-15T09:14:46.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Supreme Court To Hear Plea Challenging Delimitation Law On Jan 6, Says 'Judicial Review Over Constitution ...",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUtWZmRsTjJ3SDV3aVNSMmFDV2lMMm1KNkJ5aVgybS1GMlc3aXRDMkZKN0hJaWp3RjNScXpiaXlyaDdyODNFTUxpWXhkNmpaZXczQmxWNXQ5NlhDX3Y4QXczekw3aDFYUWdTa3BlMmROaFhLUEFUZ3RUdGc3OE1Ld2JJc09JYlRQYmFqTnRLN0twZWw0QklsN0dMYXhRY2R1MjkzNVhlZkRoSGlZZUxGajU2aURKOVlHVTRRRWtmNVZabVkyeUlvSlFrei1mSm84TFhVdFQyRFFGbWc4M2xJZ2cydTFySUVNVElYa1lhMk1FOEhOMjFRTWdn0gH_AUFVX3lxTE01RF9nV01HZ3g2bFRlalVZWjM5enRPZXB6VHZPaFRwTzBhYU5lV3MyX3ZzVXVBNlRvQldBQzhuS2haNmpIVWFIMTJhSURwT2NOZHVzU3MwZ2w4UEtFMWlGYS00ZWY5MEFXLUlBM0dPb2sxaVlRZE9VSHRiamU3WmhfX204R09HZGhjN05ZMVdmU3pLY1dxRHR6cWRETnR4QUszeXlSczZWOEZrV0hub3ZYcnBkV0xWV1lodHNKWTg0dHJDQ1FYdGExLVhhNXp4N2JUQ292dm94SFBsX1ZjN3BxbUFHYmxYR0RKU0J1dDFBbFVOWXFQTUdDdVppRGJINA?oc=5",
-     "source": "Live Law",
-     "date": "2026-12-15T05:39:46.000Z",
-     "summary": ""
-    },
-    {
-     "title": "'Not from the heart, but from pen': SC rejects Kerala Congress's 'unconditional apology' over post on CJI",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUjE0dkpLbjl4RnlacmQ4ck1YS1BmZ09PcWhmMmdxbVYxX09PVUgtQ1E0dWZzMUVSUWFLWFZTQjZheGtVYU1WY19zYTc0SHA4Y3NxeVZUT0EySGtkbWhMX0FsN1ZXSVlDSHp2d1Vxak41bDdwYUZCeU01bV8wUWhkU0pUVERYS3ZnTFN5Z201Q0ZpQm85N291S2Q5TmdjN3huR1BjcjJHY3FEemtsUGw5NDhaVVpHc0dZdGR3dFBySlkwa0hxTzZkbEhpSXB1OU0tRk5KUjFRRmVxbFl6ZTNlQ2JEZGgzZF9kSEVBZ2w1ODJZcWRaX0ExTmlB?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-15T08:14:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Trump ‘endorses’ PM Modi for another term, gives him a ‘white carpet’ welcome in Florida",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2FaUzlaRVJCaXVDQmRyenY3TzNhTV9PdW1fNEozOXhKMF9FdkFCWWpTYnpxWDJFb2NHTVNuN2VhdlJTSzVSRWZBWjdCTTdld1pscFV3TFZlWkloWTBqM1dYSlM2X0ZQMkdXWmtndEtSTkNXeldiWEJQem9iRXozcTZQdGotTkhHaUxGMXo5OHBMdGFfOTgxN2d0bjJmSWlnUUEwaThYZ2QyZFlxUEo3b1FiUWY0UVNxSHlrRkdNb2VLVlFoSHFWV3o2N3NoOGR20gHXAUFVX3lxTFBVTjU1cWFzQ1RCOXAycHo2Vzg3Vm5ReHI2ZDFyaDZBdDFSNDVoSnBkeGdwR3FENTNBYU5XVWo1cFh2RDBnNnhySmxQT3dwRUhKSHNod2xZMTVsSWJ0c0xySUsyRGFzRUo3dTVZOUtZR2RqTXVVSVhIZEFXY1pvVGE3OU9tbERKQTkzRkJBakQzOWMtb3VOWUJlVWljbEdocTQ0QjVyRmZPR1FGV2p6WEl6Z1JaS2JDWkFNTE9nZ1F3VGhmRnN3TjhreEZza291ZVV3Vll5UFZ3?oc=5",
-     "source": "The Hindu",
-     "date": "2026-12-15T03:48:58.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Delhi Court Clears Karti Chidambaram In Money Laundering Case",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2hEeDlIZjZDOXpjWGtlZlY3QUFGc0VzY19UTW5GcTZsUGFBMEk2Mk5lN2ptOHozakFyUVpvSkVSOGtyQU1VNWd3SGN4eGNYazdydWt6VjE2bmM1UC1yblR5eGlXTXFCbmVHX2ZhX1BON0ExZjU5bFNCdGZnZXkweGJQdkZLTE91LUV2ZzBNY2h5dUszN29aSThGMWJTSTBhbi10ctIBrAFBVV95cUxQVHViUkQ3NTlqVWE0ZHFTTGhYeV9VcHV1aWpMYWJyZVVJd2NWTDdpQ3lFdzZ4S0NaOE5kZndxcGwxZEhDU2pCUEhmbXRCOXhkOHpkT3U4cU1rOFFWTTBZN05VR09vV1hISVBtaXo4NzZiNXNvVldTZFh1empPaWhvZmlxY3NhMGZVNGsyd1lqa2ZXN0tpcjVHc0UycmJoNGRvZ2FWNjZKTGVZbEJw?oc=5",
-     "source": "NDTV",
-     "date": "2026-12-15T05:12:42.000Z",
-     "summary": ""
-    },
-    {
-     "title": "US signs trade deals with Vietnam and India at G20",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ?oc=5",
-     "source": "BBC",
-     "date": "2026-12-15T04:05:57.000Z",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "india",
-   "title": "India",
    "focus": false,
    "items": [
     {
@@ -92,66 +15,143 @@
      "summary": ""
     },
     {
-     "title": "PM Modi's 3 Proposals At G20 Summit, And New GDP Definition",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0Qyd1JQejlabDZ1VnBpYmdqMFhKYmJGWDhyNGpwUEFlaUhxVVJueUgzV2FPSWdVcXpSdU03V1VDR3dBVHd5M0pNazk5dkt4RHFjQWZtMmVhU25EME5rUkx0YlpxTHBURzBZN3dkSXFmaDd6c1FOekNmZUhScGFQcGtlMkdWUnhvdkpfN1BCLVVkb3ZpeTh3QWEyXzRZQXMxX1ZGX2Y4c2hvYnpyS3dWcm55WnlDQ2xqaE5NOHpiSVlwUQ?oc=5",
-     "source": "NDTV",
-     "date": "2026-12-14T18:12:00.000Z",
+     "title": "Thiruparankundram Contempt Case : Live Updates From Supreme Court Hearing",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQQnZCMnRFTTJwRDZsakhNR2hZODA5NTkyUkFGLThLQ1JGVG9LMG4yd2FBekxEOTBlNGt6LWdIX3h6aks1OFVyOE9naTJJTWkwUGNGV01KVmF2QjBHanM0X0hlTXJnNV8wb2h0YkxNaGQwOF94akJoX0pUNDR4VHR5THRFcjVjOFB4NzJkbWtMd0tRZnRjNFk1enV3Nm11UVNuNUU4MDJyMU9OZE9VZEgzMA?oc=5",
+     "source": "Live Law",
+     "date": "2026-12-15T10:57:22.000Z",
      "summary": ""
     },
     {
-     "title": "Supreme Court slams CBI over selective probe into builder-bank loan collusion, moots oversight by ex-judge",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMlI4dTFRLXl3cnpERWFReDlTbDhMMDl0MnNUNDlHY2g2YU9CY0E5c2FydHBKX0JpMUtnVnRiWG1pRXBFZHFTaUxJRzBnVlJPeS0yR3N2R25uWnNOYUVnUTNLeWQyejBrTE01bmlqRF9mM2luSkptdUtwc1dWWTJBa2JWbVh3RWJCcHNEVXZNZERxeVV5OEpzQmcyaHVodkVGWjZEcmxhbVBIbDhDM0owVmFSRFFsdFlPbFpQdlVZWDZ4NDA4Qi1HUTlENHJmaUw0cXdqM09uMVFmNFRKdFE2Y2d3VdIB8AFBVV95cUxQZjJXSTJfUHF4YVZpb3UzV2FwbDE2bHVXUDJTWXpqSVlfVEZEaFFtaVlWZTE3eVhMZjNaSUhydjRINFRYakRPYk9JMW54eUVlRlE3Y21BelppUU9XclJsTk5MZlJ6LTMyV0Z0WUVLVjZWN1B4OVJxb2JkVVJ0UDNBdnVtQjBjRV9RekEzaUp1MmJhRnRqY1h1Q3lwaDkxbHA0SzZQeGhxZ1VBeFhRQ2ZaOG94RGE5S044OXFUVFpvTG83blRsaFhOOUVvdGNLd1h0VjVhdlhEa1lmeVBVNzFPY3BuQnFMVW5EV1ktYWtOUFY?oc=5",
-     "source": "Bar and Bench",
-     "date": "2026-12-14T09:10:09.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Rajasthan becomes fifth state to pass UCC Bill; Congress walks out amid stormy Assembly debate",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXoxZk1lWEhRejRTaHozSnk4MjFuc0paMWFRNGNhNUFfN1B5RncwWUc1eVJabTg5a01TaTFfTnRzM3k0N2lqTEJJcVRFLXM0VXVEdEFsSFdhSTVZVlN5MHByR19STFh0dXNjVExFRHhuamhld1pNX25GWWhtQ1VGRXB5VlA5S1pMUGJSeFl4UUQ2QVliWFREMW56WmdjV3pOYzZMTHRSMlRJUmJuRGR1a1ZOQ2xuQS1QNWpGMERvbTNwc2lWZXdVWGY4SkN5N3RnUDZzcF8tejJwVE9XQmo1QWIweUJNa1NJcUdyaWR6emlDMGc?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-14T09:14:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Explainer: India, Canada clinch trade deal after years of talks: What's in it for both sides?",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTgtamw1OEpOUUY1OFNGLVlqUS1UcVRfMWx4YkpwRm1TVDRmcGEzUWw4cU5zcHFCNDJqcTFNd1ppeFhnLU8yTHRicVJZYkx1di1DVFppNUR0dy1NUVRqZEQ3dlJvSFdnWlp0UlgwNmQzMzZMbTJjYXBmM2dPeE9IS1htWGU5RXo2Tmktbk9JbkdCakwzc3IzY1BJSW9YX3lFa3BwZGJ1TU5ldGhaalZJSnhlY1pWdVk?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-14T14:15:12.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnN5U1pwMHRPU0JQTDFHV3RZRF90X18yWm1sVjN5eUQzanVYMC0wUWlZaXpQYTNiekdhOFRlcFBtWTF6STRPek82WHNoamtMYWNqTnNwQWFHazNPdV83MUVPNGdwTDd6VDBReVpqZ0gyTGl0ejFGRk84aDZuZmw3VWhxb3A5UVN2VUNJQ3Z3WkNieTBvLVEycV9qd1dXR3R3blFqcDJSUDBzcWVfSWFaX29kUlF6MWxSYU5IQll3NEcweFRqZmgtQ1RYZG9pNVhqY1VyeC1sV2cxZ9IB4AFBVV95cUxQd3ZGTXlIVlVxaDJUcHVDZkMwNGdqTUlsTjZRTFVvSFMtRXFvWFZhUUVkeVFOX3paMUxaLTlnRWwyajRQTmNiaDN5ODdSUGhuZHkxQ0xoLWUxNDU0UUlXR3R5b2gwTHpFX1JSb0FNbU8tMkdrUHc3aTgzUFk3VGU4MnFYeGZnamFkTmZQckdDSjhvTTJzSXdYQXpRQS1xVV9qZ1lLVHJxSVAxejZyTVp2ajd0ZkJySUF4SFdIeXUwSFpCdWtxZXpQWWFWN3BYckpDUGpvalpmTzZqNjhudzU0bA?oc=5",
+     "title": "Protesters from tribal group storm Chhattisgarh Assembly premises, vandalise building",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUFPZVR3bkdSb2l5TjJkR1lUMzIzWm15Y2FOUkZCcDhtUGFNVUtLNkJSUVlQblp6MDZHdHhJcDhpNTVXUm9yUDROZ3VzczJsbWFWM1NUVFI4dGJCZjZubmZmTVctckRhb3hzQU5NY3BKaEI4c3hnS0d3S1JuSkxXbDRaRGFZUVYzYXQyN2djSzZEdGk5eTNGdXZGbUlzM1JqX1ZmWE1VcjlzZFpfX1N4MEVobnZnWF9GOHRaMzZIS2J5bk9oSnNKNHlpR2N1VnfSAdYBQVVfeXFMTVR1SEU0U1FiMzJaM0pscTRSZEEzRjR1M3NTcVpqd2djUGdHSDZIbVd2NjBreFdOSExETkVMNlZMRU1iWlB6QVVkU3VRVGlBWDB3SEthanA4OE9ocGJ2QVJwaC1qSFhyRjJRclRwOHNGa2ZEanRhdWh6M1JwRmZCbXpYMDlMck5JRmNMdjRvXzB4aGNxTnZCUGYxSXV6RzZpNElMX3JBRm8zOS16TmRpd0paZTA0Ty0xYWFUc2U5amlPdnJBbGhWRXdKbkxRaW1kOGE1QlpjZw?oc=5",
      "source": "The Hindu",
-     "date": "2026-12-14T09:45:00.000Z",
+     "date": "2026-12-15T11:43:11.000Z",
      "summary": ""
     },
     {
-     "title": "'He Promised Merger To BJP': Rebel Bihar MLAs' Charge At Upendra Kushwaha",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlkzeUZ1RFVSOFdXd3BEc3YxbXNlTDE5TTh1Tm5TZlBBSFRydGZFVGUtYnlqQ0hvSktpeTJvbXc0bzFzaHNUallLSEhCVjJfZWczLXpiQ0dlVC1RMmNFVFdVekdHZkRSbUxPUm9JQ3FrUUZZSHVZcjlhWWZjdmYzVi1XeU9CekM2VlZQMXI0T1RXZEFONURQMGtJdTF4Ylh0WDc5eTdEb0dZc0s5QXlqbzN3?oc=5",
+     "title": "Defence Pact With No Obligation: Inside Landmark India-EU Naval Agreement",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC?oc=5",
      "source": "NDTV",
-     "date": "2026-12-14T11:19:23.000Z",
+     "date": "2026-12-15T08:37:56.000Z",
      "summary": ""
     },
     {
-     "title": "IndiGo cancels over 260 flights across India after Microsoft Azure outage disrupts operations",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRmdWTjdXTWxFYlBHRUxkeTdxbW9nQUc3UWg3NHVTTk9ualFia0tmQ19GdzlBakk4RzVVUlZKSVNkWlJvMGVlcnZSZFktNW1oNzA3a0N4OFgyUDhzLVo2dmpJVVVPVU1UOGRnWVlZaHRpOWZfZGRBY0tlQnpJY2ZzX2RvWG53MkwtSkFaZzdJelE5N0xibkluVWZNSmRkMDBtdVFSUTVITDRzZTVOZERPWWYyRXZkVDdDYUtiNnlrcDh2QjFNME9aanlmclJvbFRkbVVuZnJNNUR2X2Nl0gHqAUFVX3lxTFBBa1FhdDczNnJ4aGxfV2piclNkM29TeFo1NzYycmRMZVZxdnVaZk9qTlNzUzVVNEIxb0YwdHhKU1N0VWg0ZHpNbU5GendyZUNZY3lDQkFjT3Vmb1diWk1RSXhXX0docy1TWGItV05mN2JaT0kxOXA2b3QzQjNEYmRHNUhjSlhPS2J1VWdvRUM1cHc2bVRpeVh0MDNwanNQLVZ5UG1RUExGQzRWUzd6RXdyRU05SUVwZ2JmR1BxbkIyNEhQdzhkb0pueU9Bc1VURnE2T2xXdGJEQURwNVFqUGM2blpKTHJWenh0Zw?oc=5",
-     "source": "The New Indian Express",
-     "date": "2026-12-14T02:23:25.000Z",
+     "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-15T09:14:46.000Z",
      "summary": ""
     },
     {
-     "title": "G20 Summit 2026 Highlights: PM Modi meets tech titans Sundar Pichai, Tim Cook on G20 Summit sidelines",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcnk0NV9zMndfQzRlRTFieV9FRDdWSVoyb0h6NUIzeTYyeTY1NjRscEs2R2o4V29iN0ppdXVLLTAtajdsVmNzUG03ZjBtX2dKREYzRW9ZbEhpZ0puU0c5czVieF91bER2aXBqWlZxY3BXUDdpR0lPemoySV90c1FnTVdoLTBfVlNjZzJWMDhwYy1TazVCbzcxTk43UlhUWUpuZUR0VVJreFpNQzJzaURwcVFwYlhDTUZfeGk5QVhUdGFQUzJVLWZUMHRUX0xhTmhsVGNpZzJLWDZJOThaRXfSAeMBQVVfeXFMTWY0VndxVFExcXFPRmJaUHg0NTlSTkM0bGxiRThoRWMwbmg0d3p0SmR2Z3JRdEN4U1hJamtadEljMkJ3N05yOWVFR3BNOGRRS19BT0RBaDEtSXpzLWJDcU9SUTJoWTlIeTZSSU9UUXhfaEQtdHR4WVA1Y1JvNjJSMk5yMlhvRXdSX3BnSXFUQXo5cmo2RlFncmgtWGJkSnMxbVhxSXVjWE1RNVVNNHQwazVjbDQ3aENIOERBY2gyd2JMdDlUNU9KNWdvMm9zaFp5V0tDX0dZNWZhOHR5TzVlaTZvVEk?oc=5",
-     "source": "India Today",
-     "date": "2026-12-14T16:20:58.000Z",
+     "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-15T11:53:11.000Z",
      "summary": ""
     },
     {
-     "title": "Historic hat-trick: India's 3 mega trade deals with the West in 5 days",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMy1Pc2ZNdl9lZV9EbnVDVkR1UEg4YXEzWXJSaGZ4MVNCbGs5MXAzMm5TUi1veTdNdkYzX1ctQ0NvZkcxWUZoQ2N0SEVjWWtkbWN5QUE0enBKWGlwSTJZRFQ4RXA5S3kwQ2diU2x0LURUS1UxUlhYM2Y4ak9qTDBGVVFiX1B3c0hOQzhsRTVKR3EtVWtsMl9FUGtYUkVjS051cEdB?oc=5",
-     "source": "India Today",
-     "date": "2026-12-14T17:09:49.000Z",
+     "title": "Big Blow To SpiceJet: Tribunal Rejects Appeal Against Share Trading Ban",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWxIejEzS3d1eUdoVUZKNkRSRVdVUldvUUpSNHB6WmVPb1pxcWk0Z1hXamZIOElacldjVVE3T2Fwd094dFJNRFFXR0lXU1Y3QVJvLUFtdFJ4QWlhRVdYSlNLY0Q4YXFFM3plT3h2QXNxUzNiVk5adjZkdE1TS2xqcmFFNGVJRno3WHBoMDBCekp0U29CTV9WVEp6U29fNm9YR09lejN6RVJVRnFKSHUtSXA0ZjM?oc=5",
+     "source": "NDTV",
+     "date": "2026-12-15T07:10:01.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Trump ‘endorses’ PM Modi for another term, gives him a ‘white carpet’ welcome in Florida",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2FaUzlaRVJCaXVDQmRyenY3TzNhTV9PdW1fNEozOXhKMF9FdkFCWWpTYnpxWDJFb2NHTVNuN2VhdlJTSzVSRWZBWjdCTTdld1pscFV3TFZlWkloWTBqM1dYSlM2X0ZQMkdXWmtndEtSTkNXeldiWEJQem9iRXozcTZQdGotTkhHaUxGMXo5OHBMdGFfOTgxN2d0bjJmSWlnUUEwaThYZ2QyZFlxUEo3b1FiUWY0UVNxSHlrRkdNb2VLVlFoSHFWV3o2N3NoOGR20gHXAUFVX3lxTFBVTjU1cWFzQ1RCOXAycHo2Vzg3Vm5ReHI2ZDFyaDZBdDFSNDVoSnBkeGdwR3FENTNBYU5XVWo1cFh2RDBnNnhySmxQT3dwRUhKSHNod2xZMTVsSWJ0c0xySUsyRGFzRUo3dTVZOUtZR2RqTXVVSVhIZEFXY1pvVGE3OU9tbERKQTkzRkJBakQzOWMtb3VOWUJlVWljbEdocTQ0QjVyRmZPR1FGV2p6WEl6Z1JaS2JDWkFNTE9nZ1F3VGhmRnN3TjhreEZza291ZVV3Vll5UFZ3?oc=5",
+     "source": "The Hindu",
+     "date": "2026-12-15T10:00:56.000Z",
+     "summary": ""
+    },
+    {
+     "title": "MoS civil aviation Murlidhar Mohol's Pune-Bengaluru plane makes emergency landing in Kolhapur after syste",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM0c2TkxJZ3JjZjdqLWc0MEhnTFJMTERJVlphb3NFYVY2N1BnOUNUWXlmS3M3OC14Wm9PMEVLeWJRTGZwUlp4dVZJUWhOemVWdHVaRnppNHJ5VVBNNUZpU3RYX19LaWNlb0tnZUFqdGFKOVlYNFFaYTc1WGp4cnhvMUdZWGhrRWpyMTdRSzhXUWFmSkFKTHB1ZVhQLUtRNUtiYm9iT1VBTTFISVg3dmZGODRFSElOR2tQRm95LXNyME5FWC1IMXowX24tS1hoanc5RlF4QmtIbHZVdkVKZjM0d01BcjRqYTdCVGpVRHNVZWZnd2dmb2l2Q2ZScFFvOTk3M21VMDZDRXM2R1g1cWFnRk1ieFcxV1o2dmFv0gGgAkFVX3lxTE8tVGN1MHpNN1VqNWVoQ2pNUTRKMEtRTHpWMTlRWGpraFI5dlJyT1VKR003QTVFcS01ejhhVEo2dmxNOE9fWVRkVmlGTXBkV3VpTC1CY0NJZVFHQU5TTHRzNVZ3c2tub21yT0YtTzZmT3puVXo1dWY0N2t1ZU9BWWRQcTRnVWJ3RktHa25qak1VSm9FNzdrY25XTTNadHRIaXpOaFI1MHpodktEUnZ2dThVb3JJS1NDR2RzQVNNYllZRlRpY01OLUU0dDBTRWZ2Ukd0aFhTRTBaYlJadHpUVFpPSGZzbGVNOHFzNnBQLWtfbXRBdU5vOS1UaXRXdWxTU0d0d3hNUGp0Q0E5aTdIZWo4V0VQdU5fNE9wZW1ob1gzNQ?oc=5",
+     "source": "The Times of India",
+     "date": "2026-12-15T06:15:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Putin Denies Russia Invaded Ukraine, Calls It \"Self-Determination\" At G20 Summit",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVE?oc=5",
+     "source": "NDTV",
+     "date": "2026-12-14T18:34:13.000Z",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "focus": false,
+   "items": [
+    {
+     "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVhib0owVnFHQmYwMHFNRDNibUhkelRUVGlnNnV4ZGxSWVhIcDNEaFlwQTNCUGRPV3FFeGNwekpaYkdZeUd5NE1YQWhYM0tPWjdsYWpfVmh5ejdoV2oyY0kyT0F4c2JFNEdaY0pZcXNlcHVOSFdBbEREdFZ2MzRhc1QzSklpajVNRVRONlphVXdUaTA5aFRRWHFzY2RKeTR5c0s3U0hlQ3NDb3UwN1JLVE5pa2dhVVd1M05ZSldGcHlucjhxSmRFMFVOaG5Lbjh1cE1JVGtNRGR3NHpiT2ZkbzJ5SkZzcE1DMEVPT1VR0gH0AUFVX3lxTE9JdVptWFZLMTRsQkxDWndtdUtTczdZXzZDclYtMTl2VlpLLW5wV1BROVBrUVp6QUlLeVgxRFJrQmc1TW9OXzJpY3hfeGxWdlpVNEJLMXJnZWN2NEE3aHRnNmNXVktBbi1jOTNyRDJuRDRPN0ljdFRHLXZjWDZwTWZXUmlLc1ctRkNjQm5iUElrcS1tQzAtRXRoSjVyVkVOYWRqLXJQVWFmX2RnaXVvcklHcDU3VU1KeGxYMU1lUUE2REtSaFB2OEFNSWFacWVfSkdzUkg0NlVzcWItUUxWWXJFUkhJVTNpQVQ3UVRtNG9ORzNDQlI?oc=5",
+     "source": "The Hindu",
+     "date": "2026-12-15T07:22:08.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Supreme Court agrees to hear delimitation law challenge on Jan 6, but says its role is limited",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkdxOGFKYVV1dF84SEF6SGUtb0VWbUdMcktmYjRuaGV6RzEtbk1VMEdWdVhEelhMM2Z0dU0yLW9Fd0h0Y3p1QUZUQlM4MjgyemtyMVI2Q01KWG1YRXhnb1JneG1TbVRGR0RyaGtTWVkwOXhuaWE0TnZuclpUR2NBT0RoRjdjZUZKbGZhcmVUMXh5enJWSHJRQ3oxWmZOSlpLU3h3ai1xYmI2NFlaTDc5TVk4dWxBSXBOS2JuVnJIbDdkamFz0gHSAUFVX3lxTE5xZjVQM3VDRmxkaUQwaF9DVm0xd2tGaTYyN2tOU1c4US1tb0c0VGpwQzIwSmNfalNoVjlmdkxMaUFFbGw1NnFZbVAzakRmVWRLb0VCbEc3YUJUWVdtajFSdDFyTHJ4aGZOdTYzbUthOWRmbEN0SjRqN005dU1QWnJpbXpQTWM1OEEyb3lTOC1JZ0lONnM5MU9Reng2OU9IbUQzTFd5aVNIZDRTbGFkN2VBdHlHbnVwMXduemIwNDFZYURVd3p3N2ZNYTNPSjNFd1c4Zw?oc=5",
+     "source": "Bar and Bench",
+     "date": "2026-12-15T05:52:19.000Z",
+     "summary": ""
+    },
+    {
+     "title": "India and Canada move from bickering to cooperation on security issues",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclJMNTJGbG1kTXpHWnZ0cmVwdHVQWXIySWExTFpBeXRaeFNEOGpmbldJQUFDSDQzQy1MeHN4cHk0cVBKWDgzSnZYSUdkcS1GRkJWTjBPdmlIc0VqSGdvLWxmMTlLd1lQU1pKekVSVWpIRXh1OHdfcVowQkx1azQ2SjcxUmpMWUhqYnBPVjhldGVuRENobUJQaExmdGhBYkFEeFRJZUtLQy1hdlI1a0ZZenhkU3lWcmQ2LWV6ZldmU3lscjczWkdpStIBzwFBVV95cUxNZEpMSHBIQjZzTE9DZ3g2MDJ1ZmE2N3hyMm9EVVFNTmpRUjRIQnJGLVJHdE1vTHpvZmE3RVpsaWJPNFJWbFFlYWU2MnlHb0tPSDNzbmIzdjJyRGxQM1Fid2dlVnp2b1Yxek11Q1hKYW9ZbV9qeml0NDRHRFFON0tnRzJyLXlweDNyMDVtUmZOMDhoQjBzOUNVdGZzSVVqUlozRWJWVW9nbExvd1ZuLWtrQTB0US14OTUwYndOYTlfckVDQUxtc0YzUUNDN0F0WFE?oc=5",
+     "source": "The Hindu",
+     "date": "2026-12-15T07:46:10.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Chinese Visa Scam: Delhi Court Discharges Congress MP Karti Chidambaram In Money Laundering Case",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSHpmMDRTOTNBTEpLa0xKanhNV3lFZU91cWxNSXN4X2NZTFRydHdXaVNyN0U4VlRHVHh1anRNaDM4eUNRVGVHVDJRODREQlpDNW5BS24taHRDZ2diYXJYUWhEaHNzUUNzZGdSaF9lVnBXSnRXYXVDalZ2bkZ0TXYySktYemcwZG1wb3ZWdzlXYXhnVDZ4bGpEQ0pxUTVUVm43cmRFWG9tWDNXYTBpZ21BYmtQTUZTc0Q4OHo4VDM3LV9ORkhyV2JWamlGTDBuSnBBX3FEMdIB2gFBVV95cUxQYkFmZnpQaTZHYlluWkFLVS0xZkZpTWNIQkhCWEIyaGljTVdFWkZ3cXQ2cHNtVHY3NXZvTktNX0I1Tlp2ejgxdThndk1KOFZiOTZpOEVGSFBmX2xGWGUtQ2hWZFRoYkdBclc0M1A5T3ZUMDBSd2htcDFaanRYSF9OMkdibkw1Vm5KajE0V1UzUU1EeDc3VVkyUVZoa2RYR0xSdlFMMWVnd1BwQ05oR0xwdTNSdDFXNnJsdVpkY1EyTk16ay1jYmw5MlF0MFo1bm9Ycmp0eDdkYmhmdw?oc=5",
+     "source": "Live Law",
+     "date": "2026-12-15T04:51:37.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Modi proposes three initiatives to propel development of Global South",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQlBCMXRWMEUzTkl0QkRCZlVpbGxPbW1ZTkFRVllrWGx3TnZZY0d2UTl6V0FwREU2MFZvc2xrYlViZUtYek5pTXFKeUM2X2hSdlRLYUlsUExUYWZ4YTVEY013eWEydDZZNi1KVWhTdXRzTm9LTFpRLXRvVkR5Z1RsNFQ5VldKNkVtNFFxUkEzWXRXdkJFeGxLTFFfRWlpc2oyV3dkWXdSRDBjbnN4SWdxSjlMcVJmcGdlS0pGVWI4b21JVDBTY1ZB?oc=5",
+     "source": "The Hindu",
+     "date": "2026-12-14T22:30:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Telangana backs Godavari–Cauvery link; to write to CWC objecting Karnataka’s plan to increase Almatti height",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzE4NjNHVmd4akI2QXhrQmNTNEw0OHp3WTNXZ19vZDBpMFUyZ0tBZXY1dGVualdnRFBvYWhVNWd3V3N0c1Fwcy02cjVxVzFsd0lRWU5ZZlVacHc0WkpRUmVmNGIwODNSX19aeUtfV2lzUjJKSWk0Y1BWbVNyRHE1TWJEZnVkeTE4dzNsT1ZPTjBsX1g4cU44d1FkMnVSNUZIc0hyMHdOQS16UV93SnZLMVRXV2N1S0JXcEVwOE1oYS04blU3N215UjBfLThpcVFuaHlOdzVlNmtEaUswUWNfeERn?oc=5",
+     "source": "Deccan Herald",
+     "date": "2026-12-14T16:34:46.000Z",
+     "summary": ""
+    },
+    {
+     "title": "UP CM Kamal Yojana online registration start date and time: Important update - When, where to apply on cmkamal.up.gov.in",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEc1ZmxPZG9SZjFIX0RSS0lHZzQ0ZHFIUHJhVHFjYjZJRFk3ZWxJQXF2c2xoRWM0MWVvYURLWENWNjZxbHR3R08wSzVwYV9TcjFaV19SUDZhamhRUy1BR1YybVh1MlBLb19ndnVCRG5ObWg2N1p1aEY4TkVWSHF5X0FRbzNhNVRuZHZyQUpWUWRxWGF3OWZ2aXFjRHNtdWRWWUtQR0x6RGNNU2xxVVB6V1htWUF1cGVYZlE3WkZsTmlXdnBjWUF3VjJ4YzdEeEdMdGVTbHRlOGRSU0RVdHBRV0tMZDlBcm5kXzVvYmxVRTE0LXJfR3VZ0gH8AUFVX3lxTE81QVh3bmFnSThwR25CRUtCaGszbkNDWmZUZmprSkVfRDc5WDVqM2pYRjJ3d01yVXh6WVNDN1ZwSUFvSDN5a3A1dEY0bURsZDRoQjNxeHAwZXBhNXJKZ3ZTSi1OSWIyRVNQWWRHaFoxNm5tcEtTd0tZSmZiQ0pxNWN1Tm93anpDVm1xLVRhTFFyUTlTYW5CYzR2bmdHeDJuSEJYUkc1T2JyTFR3b0I1b0t0bEMzc1lKZmhYVWV4bTFXTDVmcjFUQVd3U1RrbXlnM1FRdkljWkJBY0tTWDkyT1lIbE5BRHV6cUxvekJ6bWowRVpkdzdudi1NUFlNYw?oc=5",
+     "source": "Livemint",
+     "date": "2026-12-14T14:34:37.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Will Erase Madras High Court's General Comments About Christianity, Says Supreme Court",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMnNvOGlsY25mM1AwX3dhekN0d2NpZURZNm9uZEFfWFBJQlo3azhKOGtlYlRDdjlxU2diNk9kX3Z0eFdOUnhJWU10N0pkM0dKbFM1VFAzQUFoTjY5MHFOaEFKcXFEVmJ5NS1OcVlmeWtYWnNtYWxpU3VucU9uOUdVYnBvSHN5Z0ZIbE5rMXJURy1vcEJlTThJb3YzVXYxNlRqc2YwMzRBM3hXRWRVZmZEaWJUOUFiU0lkbFR5UU1ienJrVG11V1JWaUQ0NTRwQXFkUmV3RDRqcmJ0OGREOXNESkJB0gHnAUFVX3lxTE0zOVl2X0hWQmxZckg0Y2t3OWJDQVFQTXdxalc1alItYk9vNFJvUXhJTlhlYXVNNno2WWdIZEVFNG9jTUNtOEFkc0JuZEFMcWt1N2Foc3RaMFd1SW5icVBzcUlydy1TVDctcjU5RTJxYjBkRklHX2tkREtPQ2ItUFVBOW1ZWmVvNnZwbkJQNllKZ293cVRVaE10SERfb0tBWEIyS1RfRWprczM3TGxUOU9VcTBKNTVDYXlRNGliT3N4ZjNzRHZkMkFCbFFHT3VGZXN5YXlYOF9JQzNSNE5xbkhoTkk4ZkRsUQ?oc=5",
+     "source": "Live Law",
+     "date": "2026-12-15T06:16:03.000Z",
+     "summary": ""
+    },
+    {
+     "title": "JKBOSE Class 10th result 2026 Out; here's how to check",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnpoOHM0MHRFWE1rUWFwMUFZb2x2dTRVYzgwODFfaUZsS2JjNHdHbHBCSzdOMHhmR0h3eTRqa1VqeGlGcUFleElTTjJaT3FROF9yNjREQ1ItcVg2aHd4OTBia0lRYU1uU191Uml2MkhPTEZHRWFYMWxCNmJLbzNNQW4ybWY3Ni1EMlV4Z3ZhRVJRbGpWYk9KT3d0YVh1em9uNHFFekVLYnBjS3lBbFlNM0xjVF9ZQWVFOGVhVFYyNGdMazdY0gHKAUFVX3lxTE15Q253M05fU0pSRGx4ejJLT2h6WUhYMGtTNkktaWk5VFMzM0M3M3pCOEJ0cUhSR2NHV2g0RFo4cFQwdVI5em5CWkJvblplVktUakdXTFpLamJGWmNQM21ZZzd2Q3lneG9hNnNLR2ZyYVhuaUw0SU9aWmZsdmZha0FsU0xpaEttZ19meWtvLVJpRC1sOGs1c2Frd241OXpzUkpWbW85dUJHRHkzaWdNYWF0Vy1KTXNid0tmSTVFS053ZTNrbm5YWXNpeGc?oc=5",
+     "source": "Business Standard",
+     "date": "2026-12-15T05:09:49.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Publish apology or face action: Supreme Court to Kerala Congress on tweet seeking CJI Surya Kant's resignation",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbE80QmVOamwwdzlWOVJCNm11a1FacVVPNXdJdVdJVEFaVUg0SGZfSUZJMUhCQUZFZjVPSVVqYzhib2VpVDl4UUZ1NzVaOUhiWm1DakdVa2tQU0pGLXpCTWFFYURKRnlNY1hjTDAxZmo0bEN6ek5KbGE3aF9kcHBUMGthTnhYUlNPZ2FOaXRYbm9XcnpFVzEzaUU3UXZUVkdOS1Z2UTl1VkkwUUVGNERHMEtEcVFnZ280eU1DcEY0LUNTYnd6NzRhUjNhSTNHREdrNVRtTTNINzBTV0FfVENGZERfMzlKU1HSAfQBQVVfeXFMTWkwY0lsWGN3YnpUXzhRRlVyQTgxcUJONW1MOXZMczJ1TFVhN0RNdXJ0akd4aWdPanJ6R1JUU3NPTi0tbzhucWI4akNveW5DZGhmY21rdEJHYVAxck0zM0hvNWJGclhzLTFlZE5yYWtrQl9pTFZhTHNTMXBFSU9yODRjcDYtbTdPY0pkNTZtYTFWQmhMWWRwRzFQV1hWZ3l3WlhSeC1MaUFCZ0dUeGUyR1E3WHJRNml2Ty0xQ0toS1ZkT05PdC1WZVVrc2IzOGxBWGpXSnlsNW5yU1RsR0p5SEotUjVLOGFvX1RwTUlMbExzQk54aQ?oc=5",
+     "source": "Bar and Bench",
+     "date": "2026-12-15T08:25:57.000Z",
      "summary": ""
     }
    ]
@@ -162,24 +162,31 @@
    "focus": false,
    "items": [
     {
-     "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-15T09:14:46.000Z",
+     "title": "Army chief Waker-Uz-Zaman leaves Bangladesh for 12 days amid Sheikh Hasina return buzz",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGIwYjE1dTROVVFFZXVSRWhmTHFJY0RyZkJtcmJPMVlXR3VjYUR5T0djYktMblA0NUc3VmtRb2NqcmMyM2RwS24xcHd0VC15R1JaSFBhYjF5dXFuWHUxRE1DTjBoMkxqRzMyZEdLZmtLMFRSQkxvbnVRM0Zza2NRclJQbWtadFdWUGFtWnMxLXY2UTVRQ0Zfc2ROYUp3ZFI3Q3pKbDlTaU9UUkhpVElQTmRXN0dBV292QnZIOHNjM3h1aHZjbWRxRW1TanNiM095UFdhb3ZGcXhKbjUxa3RJ0gHkAUFVX3lxTFBpQmw1a0F6QldKYmZoMGlvVUdCV3NCWi02VnZWMTR5ek9Gc3lxR2xHX0hfY2hPaDIxRk15Vkd3bUZKNjlMT2JmRkhLZGxtbDl0V0J1bHJELXM4SGdFTGF2Zk5odzhCSUNzYk5UakNGRllOVHVCLXdKZFEtaVg0a0F4ZEw1clJHdHhaWW9FVWhuc3ZRWWk3bzNOUkVxNW1MUmY4YkE1YmlNTmEtVEJhdUY1ajlJZVNTdDdtNGRsWmZYTXpTV1lZb2dKQkdranEyUFJCZmk2UTZjQUlOTlNKTFhiMjZfUg?oc=5",
+     "source": "India Today",
+     "date": "2026-12-15T09:26:59.000Z",
      "summary": ""
     },
     {
-     "title": "'He does not listen': World leaders slam Putin over Ukraine war at G20 plenary chaired by Trump",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMmZZSnBLUnZKR2ZfcGV4ZXNTc0pBbjRXQ0pSVDJHdFlGVVA1MDFLcl80MUZfVUVDY2lEcEFNR2padUhlMVZBdG9KSmdVWVlBVTFneXhoeURLSDVVWnZ2Z25BSG1ocW9uTERNeEZTOTFYekZaRU95TUF0S25wdlN6U1JjWXhjQTNDTUw3c05jQzRwQlExSHlzOUk5Y2YxQ0N2dW1ibFV2ck94YTkxRXZDbVV2aVg0OEJuRWZ6dm42bGtWeHc0QVo0MEE2cXBHblVuNEhNdEp5QkM1NjdhallLZVk2NmRlZkFzS3lSbWRia05Kc3pwVnRCTUtKRQ?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-14T22:30:00.000Z",
+     "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0xNWERLYmwtYVNXbzdnWGlpX01mWUdJRE0wSjVINkQtYWhHRUU4VTdFZEU1NkRRX3ZXSk9sRFU4X1dSV0JTQVNxbWY0NXFKMldFSjk4UW1RVDZHQWVYQ25sSDk0S0VjMzc2eTlEVXpXbk5hbFRSazlBaXRJbnEzYnlidV9HbmFveS1iVGN2b0MzUEVTUUhTZU5RZ0otM05mT0Nn0gGoAUFVX3lxTE9saHlSdzdQS21kcVRWZmtYNVU4SF9kcXpJanpTSTJ3dlFyektKNk9SWVF5VWlFZWtDRGZmM094dmVSRFNxN01lS3F1T1ZzOGg3YXh5M19uODJXajE3ZWl1UWZXR1B0cy1xeExxYURxNV9xX2dVU2V5WFR0TGM5b1pMVW43cWpHeWNHdG9ZUmNHbUd0TElERjZSa1NLRTJCSnY2ZW12N2I4Sw?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-15T11:06:34.000Z",
      "summary": ""
     },
     {
      "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
      "source": "Reuters",
-     "date": "2026-12-15T07:28:39.000Z",
+     "date": "2026-12-15T10:01:29.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjB2UDIxUklGamp3SlVjZHM5WS1CSVMzb001d253UzZma28yc1JYcXNSN2lmWWJDZ2FuOWk4R1VwZjE1clhsQXN1M1VzT1pQVGhfaDhEbDBocHhxNTJ6SFhyTElOVjN2ZDZqMzVPaFRXelRQUWR3MXlfUUpkOGg4bWFMaGE0V1NXaWhzQmpMaVdSTFhZcXpUakNacU5qZXcyS3N3OW9qTnBNRFdw0gG0AUFVX3lxTFAtV3hfb3hWZXlCMVc5dWdRRk5LcjJ3cHlwZDhiR3I0ZHJzYkZNVS1XV0NxUkt5TlozYXMycGtYRHdFX3lsU3FUUXNDTnFCcVczeFRhMl9JQ05hYl9haXRSVndfbHd2eTV1bC1qTkd5emxCckRweXhNNzFzSHRPdTVvdHlGbkdGX1RWRElkaG5aYnZybDllTGZJazRDRnp2X0Y1NExkR0xyNVg1NmNvWnhwQlloRg?oc=5",
+     "source": "NDTV",
+     "date": "2026-12-14T11:06:49.000Z",
      "summary": ""
     },
     {
@@ -190,31 +197,10 @@
      "summary": ""
     },
     {
-     "title": "Bye bye Bibi? It is still premature to celebrate Benjamin Netanyahu’s departure",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUExCM21aUE5keWFtdmhqRi1PV1NiazEtZzlQYWVyTTNVTXc4S2wyM1ZXRG1MZlMxVk9HMnNtNVc1eGhvanhxU2lRb0dkd3lNaGYyM1I4VnVGUWJsZldxaHJxTEdmU0Y0ZzZaMjNkYWJFbGNnUWdUOWdmbm5vWC1hc0VpTFE1YjF3YUxUbzFQajM5Q3h1TFFBaUszWVByOUtPN1YtcUJhZkRickt3aEZzNVRwMkZvd3BWWE9qNFJXRjFqd1Q5eTYtWktBd2ZtbGdHNzUw0gHaAUFVX3lxTE1QS0tuejhSUmp0QWdnTkNkMEYwSEQzeDZqMUU0MlVVVHg5YzJIaFVqd1FFUVJTRXBNQk5sZjROc2E0UXBaa2N2eWc4WE0tRm1Va3psanFWa3VpYzhFRjJmRTlQRzEtQWZ6eHBGNEJXeTMyM0JCWjJ2UlZFd0xRenpYX05yd2JIb09PRkRGdXRlMWdpOExYVEloX0ZCREhXZFRpWlJzbkh5eVBacjhUR0x5VDFLVW1qekFna1gxZ095TnZobXI3aF9JSUwtcWZYU1ExQ08wMnMwQUtR?oc=5",
-     "source": "The Indian Express",
-     "date": "2026-12-14T00:48:10.000Z",
-     "summary": ""
-    },
-    {
-     "title": "India-born Nithya Raman sworn in as Los Angeles Mayor",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzdLUlgyT3cwcG9GNjA5Rm11S29aVU9fNzRjZ1hWSk5obm5VTFRaOGd2TnFIeE5PSW9ZdFE5R0JKN25lakRTdnRsRG5iVnJNQWVHbXk2ejFKNDZyR28tdVJ5eUtUS01HaXJlLXFqU19ZYWJFaU50UHlJY2prT1doQ3BnaTBIRXEydjhqNWlBR1VoeWNrQ0p3MnBudXpNdktQeTZLLVhfWUdhYzdjMzlPWDhSdEZhRlpmM3fSAcABQVVfeXFMUFlXTTBTWVZfV2VWU1Q1VWhUTmJmN2VqandzbUJqSnZfYlZHbWh3YTl2c3NwYmVLRGZVOGt1cUUwaGZJVzRRQjhCRXVHWUFud2tFdU5faTVXZ2NFZ0J1REptSnFyYi1OSkgtdWhtMFQ5Q1N4Y1pXVFlkeDVOMW5pcFZlaUE0OE81VGptZUI4NlVObE1TblpNTEtTLWp3SE9GQzIzVy1NOVpOQjRBZzNyVnk3MGg5SUVfMFU4SGhPQjNl?oc=5",
-     "source": "The Hindu",
-     "date": "2026-12-14T03:52:08.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-15T01:35:56.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXI5NHhQeHI3Z0ZnQmVGcklhcHVieGlaWlJ1TGFoNUVKY1ZEcEt6VDREVWtSYk9DeXhscDB1cVNWVlJFZUV6ZFYzNHRCVW56ek1VS254ejc0QlNQSUJ6Qk9PVTQwb1hrVmI2SDh3R0QyZ2lyblJmLXIwZHpfLWRSaUtFYnRQcXhRbFdRSkVrM3dTR2lCVWlwcTRTMW9GYkxoZmFEUk5SQkNXdHNBSnEtaXZR?oc=5",
-     "source": "NDTV",
-     "date": "2026-12-14T12:20:54.000Z",
+     "title": "Nithya Raman sworn in as Los Angeles mayor, marks milestone for Indian-Americans | World News",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcXh2R1FXdTBLZTJrcTkzRWJIend0blFXOUVpUGNyUTlsemxXOVhsVUI5OGljRjYzSFpHWFg5SVdkUDVWRWkwcTh3bmYtUHV6Y2UzcWk0ak9DYzRrM3ROczh1SGZGdjFTMVo0ZTFkdHJLTVFYMEYxWFh2NEJua3k0eGtZWFVoYnoyTFY2TGhpWUJlOHNzSnVJZk9wSXc2UkltWTMxcC0zSW9nZDNsZFdudGlBZE5aTFFmeGlSSHZrZnlPWGhHVHU3LTJYMnFnQlhXSFo3NDktc2PSAd4BQVVfeXFMTXJ6bWxaa0VYQ2ZLRjZBTmdnUGFLRWw2aXBYXzdrRHNlTEpKTFBKRUFrcGZ1R2MzMWhHSVI3cmhuY2ZqWXY0TkhITGdoMnBYV2JLQks2NWxaMDhfaXBoS0JzcFVqTXFyMlF2QkR5aURHRElDR1Jqd1FWekQ3ZlFlSkZqY3NUSWFLbEFkM0VoVGhyWWdJWEtHY1l3Q1FaQzNsUEhPYTNEY2g2YkxpRm5BdE1kaGhQazktSVYzdHZfSHBRUmdYOEN6VHFnNEdaTU9RVnJsWFhIbzlRUkZpUGp3?oc=5",
+     "source": "Hindustan Times",
+     "date": "2026-12-14T05:43:09.000Z",
      "summary": ""
     },
     {
@@ -225,10 +211,24 @@
      "summary": ""
     },
     {
-     "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDZlWkZwN2xpcDgySG8tX0FjZTA1bS1samJSZFFjZ0QxVmZnTE5PcnFPR2VlczltYUlXRWY2V0V3cXVIMVlfWnY4ekJCSUpxd0tsZU40NFlEakI0RVA4T2REQzBKRG9YVDNLUFl4emF0TXQ0VW1xYktXZzFuVVVsaGRCOHlBdUhORlFXeDlCZV9zbHJ6YWM3RjNGN296ZjlWZXlkYlJqX01MWldBbjg4U29CQdIBuAFBVV95cUxQYTRkUTR3dVd6WWxoZ2JJQ0tNdl8wak44X25YN3EybU5fOU55MWd2X2ZFNWJQVTd5YkZHV0l1WkdTb05Za21zbW9JREhRWThNMTU2cmZGS1JSdWppbmhJeWpoQUFCT2RJNUxGLXpWcXJ0Y1RIVlNMMjdaLV9yUjVrZ2ZMMlNGTTQ5bDFZWVp0YVNtZl9XWUpVVkU3XzdjSVBhS3liVmk5ZG9fUlc1Rl9oY3lGelN3cnY5?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-15T03:04:30.000Z",
+     "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-15T01:35:56.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Before and after: Satellite images show craters, rubble, flattened homes after Serbia factory blast",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMll4QnJQQlY3UW94TFo0cERFSk9hY0s0QWtkeHZvRFNhaWlHYkdTZjdTY0JKdnh6WEJVY0RFYXBkWDZCWl9TRXZMWnhiakoyUnlYYlNHWUhmLVREa2tqcjZNamNDSTNPVm0xZk0xU2xuNmVMZDB0dXpWMzM1ZVB5Z0pUZndHTFhwTnM1cGQ1dXE0dm1iYlVWcmZ6WEZRUjdrdWJpbXRTSnpmUUFIQTl3RzV5OGtMajZRcXczNDZXSlh4UWRWdUQ3T3VTMFhtTkNLb2hFUzkwamtKNG1MakdTLWlLOVVneFBRRnp1ODRlbGdIZi1sUEJTYjJ1ZXl1NkhM?oc=5",
+     "source": "The Times of India",
+     "date": "2026-12-14T15:20:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Dubai Crown Prince Shares Video Of Air Taxi's First Trial Flight, Covers 32 Km In 10 Minutes",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONEtBdmVYVGRpNmp1MXdsMW40bHFVM0dqcVFNLWMxaEI4azVIZG5QSWktZkptb3Z5SkpjUWZNWVg5b09DRHE3UEFtMC01ZUY1dVUza2pzT2pKYUZCeUhPSkQ1OGpKWlU2QnhzSXBmV1Q2V2hlb2FyXzNjN2ZGcnFGR1pVcEtMOU5YT0xKOHJWSFBMZ3RpWkR2Uy1RZUZmN2d6bm1QMHdTTHZId185ZjU5di1yZHpHRlZ3UnVzblFMazN4V1UtUFFz0gHPAUFVX3lxTE81c1puRkVwV25Gc3N2RnFFc0tXckRVSG0xcU00X1ZxbkJQX1gzVnM3X3dMMlZDMlBPeGZUNGlEVWt1enBhNm40WlpIbDBWZ3doQ1ptb3dSbk1JRHEyYUJJS21EWWJlcURJOGh3NUJWdE1QQlpBcVhyTzg4c29pUmFqTG5aeEZBd2hvRTAwTmRMYUNVUnBxbWNBTWRzRjRsS3RiZE9pMFJxUDJsX3ZSd3RKUExQTldnSXNJQW50MmFWSTBHMkFjdFhqUnExb0JaTQ?oc=5",
+     "source": "NDTV",
+     "date": "2026-12-15T09:54:53.000Z",
      "summary": ""
     }
    ]
@@ -239,17 +239,38 @@
    "focus": false,
    "items": [
     {
-     "title": "Up to 8.50% interest rate for senior citizens: Shriram Finance and Bajaj Finance increase FD rates on sele",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQbE1xXzNRb3VhckI3ak9WSEp6MF9OYl9kaTVvSlRKYWszNkxRdzlaMjBiTHYtNkZqZGR2ZnByUHFXNGpwOTNCbjl3Q19MQ0FacGdjRy1FTVJfUi15cHFEM0FMTk5lb2U4X3ZWMG1sTUxEZFRjamNoNmR5eTktT0thaTU3QlJ5Q3YyMDdkT1JsZm5FWFcxcG9tNVNJd2o4Z3QtS2VQWG9zbk1VUV9kcjlDWlpSRmdLVUZZZU11RnFoT0NkRFF5OC1IWTFiVGhRZUhkbnVIdUlmdTdyTmhGa2ZZWVQ5dkxHOUVXS3RUa2lENWpBM1JjUkFGakY2WGpSMS1NbjlSQlgwSUFtcjJnZngwRDdrNENRN2Vab25EWjVn0gGjAkFVX3lxTE9JZm9DTjJWNkdoUDVVMFpVMUZJckFtQW9TZWhFT0RZLXRDSGNrQjh1WkZ5UXZyUWxuaDVvQ1MxcTROY204bjhpZHRmV0Y4RlYxVmVVV3RQS0VFZGMwenp0YVh4Z2JkSmEwMTNTdW9ucjJrc3Y1M1MyMWE1bnpiZHVsLTQwbDNKQmEzR0h1NnlJc1RMZW9ocnUyTkJ4Sk56Qi1GRXdYZG9uTmwtUndtUjQteDVIVko0OHNWRV9zei1tQ0VudERENDIzdDBXM19wc1I4ZWp0MnBXZ2g0OVdPWll6ek5sTkM5WEVNSmFIbjFmR290Y1BTQnRhY2Etb2dpODdhN281TmluYjR0OTFrR21Kdjg1RjVqWko0bFZUY1NHeU0xYw?oc=5",
-     "source": "The Economic Times",
-     "date": "2026-12-14T11:01:53.000Z",
+     "title": "SpiceJet extends cancellation of scheduled flights till December 31 amid financial crisis: Report",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSmREbzNxa3NmLUxBSGNBSmZlYjc5SDlhS1htNmZTbU9lY3dOallEX3dDRUExdFpNWkRzYUlRdWVURmdNZTBZSjRCWUtkUllFV0dIX2V4VlZJemxyb0VaZXVNVzVEZDFaZEJMblk0S2tkU0Z4aEY1SUxiZUt2a1BQYXJYeWRZUnQwVUk5Y2VVVngwMUpiLUxOUzBEeE5sS0FyVTAwMmJZWnhMN3JwYUlEbjFsTVJ4RF9WOWJ5eFNqSmlYd2p6cVFqc01LYVN5Wm8zS1JURkRwcFpvM0d5UnVtQTBkdWRsV3FldGtFNDZTV3NwMS1yQS1tZ2NOazZSVWJLVXJzS1l4bk80c3MyQ1Bj?oc=5",
+     "source": "The Times of India",
+     "date": "2026-12-15T09:19:00.000Z",
      "summary": ""
     },
     {
-     "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR0gGsAUFVX3lxTFBMc0YwT0ZiV2RGdWYtallNVFB4eG5QNVAzV2hIVXlLSUgxNlZNNUVGWC1jTkhleFhzWTczTHRjcUVnX0F0VTh1b19aU2x2UlpNcXdSeDYwWEZLMy1Lbk1mdmZ0VXNKS0hUR29JcHN5UnNsQU1lXzZkXy1kNXBJZjE3enFOc3ZaVE9nZXF0d25oZHpDOTNmYXhreWttLWNqQ1VBNkpTamhaTTZpWmw?oc=5",
-     "source": "The Hindu",
-     "date": "2026-12-14T11:07:23.000Z",
+     "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2%",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
+     "source": "Business Standard",
+     "date": "2026-12-15T10:22:53.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJGblEyYnNxME0wWDZlSlJEMjR4Ymx5dk1WZmNYcERRTWM1VTRsVEVnbFhZU2JmU0s1UndXbkVqRjVaUDdMRi1VT0FBNFZZNF9vaU9hWWM4UEJuT1prVDBLLWlrNzZpZWZyLW1DVi13SWVhcVI2dmEtWTRVZFRCeU0zNTdnUlA2TmxKU3VHamNwV0pZTXdvOHVJdXFPUEdnVnpCS3lyYzIydFFxV1Z2Ui1tdUcyRlc4UjhodU5WalRFSWhIZ0tnWVpEci1qenY3RGlUMHVuWEkyS1JXNWQ1azhB?oc=5",
+     "source": "Forbes",
+     "date": "2026-12-15T06:01:20.000Z",
+     "summary": ""
+    },
+    {
+     "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-14T10:05:32.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnczc0FoM2UxNmh5b1hkeDBEb2VaaXo4QW56Q05rdk9kTGdCTXNiamV5dTViVmFsLXM3bW1ZMW1iaXl4QnpwLXA4NkNUZXNneGRqT1Y2LVoyakNwT0wzbEpwQTBDOFFqM2JJaENfdGpSVm9zUC1JVV8weUFMZGV4TUpqYmZCeE56cEdfQUhRRVBickZQdkJBVXhQUGJsTXZqN3NJcVIzUXBzUkc0LXFLcFVZcGc?oc=5",
+     "source": "Kitco",
+     "date": "2026-12-14T22:51:02.000Z",
      "summary": ""
     },
     {
@@ -260,38 +281,24 @@
      "summary": ""
     },
     {
-     "title": "India-US Trade Deal Faces Section 301 Test: Here's Why It Matters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVRZRjNUMkZkV1JRbndsbTZtT2RzdUtJSEZJWExmOWRLYlpEV04wV0Rod1NoTTQ4NjIzeFlMdGdULTFubXhkQnMyaUVLcVFVT0FWS1BONHBNaDZBbUk3LUhQMWs0RDZUd3c2dFBmY0lJQ3liVEJ3WmZVNm5qeXFxUEVOSVRGWnZvYTBVcVR0dy03THdGSzVfNk9PX2VJNnpmRUJ6UjBpNmxEVlHSAbMBQVVfeXFMUC1EdXdHa0hvQ3VIXzkxcEZkVXVzczhFMWY5bm4zazh4bktiSWNCS09FRERqaGpEcnJZVzZLMlMyZTZPY3g3YUpBem4wOGoteHg0Sm9QR1I4VndqY1BjSTc0V2xNcTNWRUp1YVpWS0ZMMXBmZm9QdkpWNUtPWm43QVJPMnhtdEVKRHk5SVp2YVZoQXpOR1ZEY2ZLeVZqUnlnMzVvOHRFNC1CMno1VC02SGllQ2M?oc=5",
+     "title": "PepsiCo CEO's Wife Attends Leadership Meetings, Raises Concerns Among Staff",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUdDLXNJOUdUblViMnBUTHVnbkRFTHNwa19XdHh2eEl4dkE0UlJScjBQdGZZOVlDY01rTEJuOHFqOHRzWjBvR09xcHlFNGh1MG52RjFhekFNY21JNFI4NzdLTlBaamRyV0JQWGIwQXBxNnFPMjFhYVJROXk5bGd3a1JYb1BlRGJrelR6SG0zVGNaY0w3UVhTMDc0a1AwMFZvRVJ3M1dvSmFKVWhvUHNDeEFGN3Vpekw5dTNPZV9oN2xLejUwblR2M1g3SVJkLUpvNlRwdE95MDbSAeABQVVfeXFMTkJFN0hEMjljWk9PcGl5a3VhSnpxNjd0VnVyNmNTRDlIYW9LTVJONjk0SEROMWJXRUg4aWcxbi1vN3pCWTR3VEZabzd3MHFycmpIMHBzVURVQ2Z4SDVqRGR2R2hLT3dGTWVZZ0gzSDdsQkR2THNld3VjTmNmTVBXWVBCNFlFSkl0MnZxRnN1Qy01WFBaRGVJcW1yWUx1N3psQll1ZG1maGNFQ2FvSl9CRnQ0WEdvWk5ia0dBWE1QNTZ6ZmxtT3k2TWdXeEpRWTItMmRuQnNocHVJWkJxMUFOTEg?oc=5",
      "source": "NDTV",
-     "date": "2026-12-15T05:17:41.000Z",
+     "date": "2026-12-15T04:25:29.000Z",
      "summary": ""
     },
     {
-     "title": "Airfares fly high as IndiGo cancels nearly 300 flights on Monday morning",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNLcEtZaXRxaUFLZ1hpaU0tQjdycUpBNldVbnVkS1IteGx1ZldQMWpmeXlHdlNtbzRxTHFjTUV0eVA1enNWVzJtUEVEQmd5QWV0OWtNVzFIa3R3NWpQMENMUU41RHdYOVk0OWJYdnZ1TkNRQWVJZ01BNHVoWlBpWEg0RkZESmFNVS0wTUo4ZEN4OTZZeXJicnhuVm9iU1d2d2JNUGNlbGJTUnFEWmY2MUNkVGk0Tjgza1VsTGxlZUo?oc=5",
-     "source": "The New Indian Express",
-     "date": "2026-12-14T17:18:06.000Z",
+     "title": "LIC loses over 27,000 individual agents as exits outpace additions while life insurers add 7.48 lakh individ..",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObjZWdWNGa2xqS1huWnBHYWNOZG10NEdsQWZydlFTUGpJQjBKWEttMnM0R0VRS2lBWG5hcV9QZWpMTXlXQUxBeHhuenltVDNITWloOG1kMk8zemJ4Ti1yUzc1a2YyWU5wZXRTSHdlcmZqb3FLV3lxVjFBOTVzbGtBNUlQSmdqY25mTW96MmEzNGpvOG1SYTJqVF9IbFZDRXZFcVdqYkRXM0VXdURjS00tdy0xajdhTVlMTncwTmtDel9Va3R0SDJRSWJyU1ExUXRabllrY2xkMTFSV3YxVDRCUUVNbnlzcUpTcklGVnFIUXBkT3B6c3VXaVRQWkRYLTJva3RqOElZaW96U3BPNjNoSjRrMW9qOENfUHVhalFDbjJhM2VRRUUxLVdONnI5aTg5UVHSAbcCQVVfeXFMUFAzNzhjZDlROHhZb1h3ckhYQTE1SnJxU3RURmtLbExQWjRKYVpybkR0MkN5bXdocy0yTE5EZlVtQjZ5RDhtMDZ5bzc3V2RJc1hONWFHaEZreHh6Z0RIZklhbk5ULVV4Y0tfRG4zMENDQzlaT3U2OEs1Rk9DWVNuUERLOXF5QkVsWGJ4eG1sblZkdjE4dUxNb1lYb20zcmZfTzFIcDA3Q09nQVY2NXJGZ3prOHhqdXdkdXdNS09sZHJKTWllYktJYmFLZmdMQ1BqVGVKT1QybHAwRW0xM0lMam05WEVDX2tPTE1VcFZzS2czSkEtM0lUVEFfaVFrQmdXdHdaZW9GQXR0MHRJQUJmb2FJank1b2VNd0h5WVZuOWp4TjZUQzY3YVN4OE9OZHdFYUlmVXMwZU0?oc=5",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "date": "2026-12-15T11:12:01.000Z",
      "summary": ""
     },
     {
-     "title": "Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOGFIdEJGMDYwdElRWmxTWk1DMi1CdzZ2eEptaEx3dmcwRFZHUHhfZUp1ODNfTFpnRUM2UUk3Smp1bjdBTGgtYk53Qkp5R00tT1RlSU01a052cFhSeHlTckQ3Q2NTdlk3bnM3T1lUWTVoZHVwSG5LaG5QckNoSHBPXzJMcHNYWW5nUTk1T0VQWUZpeFlTeDUtbFVGYXUxdzVvZWxqcjlfRUR0RlQ5a05WeUtfaHFMVGpXbDhjZGVQLV9CbVp0cTRuMUFIOS1NTEpvemJZLWFzSTdtSDU0RnYwdEhmeDhPT0NvRXhXdzBQOC1HUUpVWl9FTlRiV3BTZVdHVEtwVW03Q01KVWlNV29IUER3SnZnUW1tOVcwYkxOQzdDVTjSAaoCQVVfeXFMUEdPNmxVTGVPT3VHU2F4RXRSVGs4MVM5MC1ISnVsTWdWU29TdFpfT1FNLXdQOFlkdWlKd3R6SzlVTWNFMXR0U3NRVHNuSEdNMXJZTHYtLUlWRjBveUg0eHRULUxpcFlzSVN3OTBWODhhT0RpZHZCYXZLRzBVNlZ0YkUyVW1ET0t3dkxwSTZlWTIwcW14OEtoTDVBUGxGN09TMTliUV9uVDhQVU4wTTB6QkRCZXJXUlZLbkFCaW9VS1ZSYTF6TDhCbkJyb0hTS3RDV0JHNGhvVW9mQzdmNS1vTE1qdThkU0dIbTA5Ym13VjRBRHoxSVVJQ3VIY1dUVW9Wc200c2NLVmNPcm1NLW5jMW5BaGIxZjRMck1CZGEyZlYta3R5Slh3ZXJ0Zw?oc=5",
-     "source": "BusinessLine",
-     "date": "2026-12-15T08:01:14.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Microsoft AI CEO Mustafa Suleyman sends a 'message' to Dario Amodei after his public criticism of Mark Zu",
-     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQeTM3Nmpyc2hzTUEtY0hLUFJfRW84YVlUQmFkSFVRZmpOSXNLNG5weEsxbklndEZpdm5WMDI2RnZGcjJIcGl3SDVkSGdCWkQyNVR5UFlEaDN2WFlYek5CbS16UXNUa3dUOXdPTTlJVXZCeEJ3NFZTSzM5S0hXTmN5b3cxTjlnME9Qdl96ZEFGbG1fUDlUbnoweEdtS1V6U1V4bkE3WXF2V2RGZEg0TjFfRjFSbGRyeVdRcDRVYnVWUEhFc1prOTNlRS1TdVBuN1dDZmdjSGVuWmpQVkRBMmpZenlLejJHZ2JEZlRBa1o2SjdwVzYzTzNncGR3QmJkQS1pNGdva2FzdURRNEhVY0ZzOUp1SXY5Q2FMTE1laFYyOTQycTBYdGdOQy1Db3dKMDBYaHo0Z1kwUERSR056aGcxelY4ZFhrTnoyRk9JTlNBbno0SHlfOEJWZlN30gHfAkFVX3lxTE1fR0dqTjUzak9MU083ZjFqWmkteW1BT1oxQldnaks0d2V5Q2NaZHM4a1VUWUFLR3pfYjVCTldCMlhxWHV2ZlRyWnJZbDVEV09OaUNaR0IyVVJkeHQ3dHFwRFctQVhhSTR6NkNqRks3U25xVWl3RXEwMEI5LU52b1FFT2N0SlRackpQTVNkc1FPQUlzMFkweTd4akItQlQxVzRBVk00ZTRyMkVWZjlLZWtndzlvZVFzYmw3YWxBTkcyamNFZ0FKckl0emhHYW54UUpXUzI4SzY0aFU5VFBBdERfVndQTjI4allReEpSdHFFYjd4R2lFYmRubmZHNUVtLThTb1ZJZFloX1gzMDNvMFlDNWVwTDF3amE1Z0dzdm44aXVYQTh5SG0tQWtzd2NTancyek1jek5yWGNFN3dEdGpSY1o2aTEwdEhRVDlXMUdSU2Zjc01rbVQ1WHJCWkh2Zw?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-15T03:13:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Rupee rebounds sharply to open at 91.99 vs USD cheering the US-India trade deal",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkNEOXRyeTcwU1dwc25ucklHMk1lUFdWVUpLYzgwQ1RzMG1KeGJsVjlvaGx3djZCQXJ6Y0JibHRxdFZVV1JMOGw4cGxaeUp1MjR2RGFKNmpYVHpETkhrbEQ2VjQ5RUhpQmRoUVRhTkl0Mm9aUkVLWklmZzYta2E3NnR3dmxDSldxaGJBcVdzTG5oSHM1YWxwRmV2Y3Y2V3VJb0VhWHAxTWJsUTEwT1RGaGY3aTBfeUtQNUJZbUxFYk9DMTZROHdlSFFOZGdodHo3aG5kN0pSX0UwWEJpRjNBMdIB5gFBVV95cUxPc1h5cVpRMTY5ZUp4anZhRmJyWTNHb0xNX25lRjl1MzZzQ0pRWFdXMkExTVdpYWdCX1FaM1Vtc0w2UHdpQlN5MW1jMmhRdXJaeFh1WmUwdVVmNVgzZUVxbnhNSF9RSVNQTUNYZVZSUGdXeEJYV0Q1RkV5OHI3QWZDbG5wY0wwSTZFOGNiNHpOVmNPQmR1a2ZCRXI3YVJpa2RHMkhBU2dlX2pfa2RiN01PZzFReHFreDcxT0xMbndVRGMwZzZDVE9hNU1UbjRubFBZR3ZNNU56ZXpFRk4xWUJvRGZ2dm5ZQQ?oc=5",
-     "source": "Moneycontrol.com",
-     "date": "2026-12-15T03:56:27.000Z",
+     "title": "Next-gen Nissan Skyline unveiled",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85OXBPampEa0VBOGpfdlNlaWo5cUZpMFpKSU1vWmlZNTZUUVotdEcxano4VUJsZzQ1bjNtb25kMjQxWG9lWC1MdWc3VFdjVXVuYzE4MXdPTWNmOHBQSG9NNFE2SlBmYTJMRUJlVnd4VdIBdEFVX3lxTFBPMFlNTkQ4UFNMSlNVRkhQYmwwaEhsWkg4bEFaQ3NUclVMcUR2NTZ1Tnd6YjF5SmljeUlnczlIb2lhdi1jYWFCcnJXZTNEWWRRd28xSkdsdW5TbDA0SHhHalhnMFZTTl9OV051Y0VLUTNNMnhC?oc=5",
+     "source": "Team-BHP",
+     "date": "2026-12-15T05:42:46.000Z",
      "summary": ""
     },
     {
@@ -299,13 +306,6 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDkyUHVBTlpoVGdHYjFmckc2SGtxVlBQMWJzN3NBOG9lQ2labUVCN2xkU2RvNjlVaG5tdmc0dERpR2ZmVU9kWHlpYkl3eFduN3NPb2NETERibVFESENibUlIRElKMDRpZ1ZWbzdqT21vSExCVzVfckJuZ3ZzNE03WmM2M2dnNld2TWlWNnQ2YmY5eXFaVXMzZ1A5YzVVNU1nbkVHSDdHaGpiRzNSc21OalU4U3lXUG1EamVnYW5UXzNxd0tBNUVkSE5YZ2TSAdIBQVVfeXFMTk15Y05IQ2FRaUxGTUxJM2paN0UwZkdBS2NlMXpFQ3BuYkdySW5GSjF1Vkk3bE1hX0x3UDdTQzNFLUVvcmdJXzVwdEhNb0hDdG1KS1VYTHpGYmRIeGZ1aF9HWUNXVzQ3OGg4QV9TVEMwUEZkbUlaWHlOMEx6Xzhsa1Z1bXY5NkRsZEJMMXpyZUVyeC1zS0V5dVgySHpUaDdxZmMweFRydzg1YWZtNzBndXdWUDhKaXJzUlgwdTJRWFp0ZU9mSVBDTG9nQTZsRHZDbUNn?oc=5",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "2026-12-15T05:45:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Apollo Hospitals acquires 3.25 acres in Coimbatore for ₹172 crore for proposed 500-bed hospital",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc3BNNF9GLTFNWThNYnhONGEyM1ZkeE5CVnhKWUdacjBXb1hXdFZYMHNSN2hOYUh2QzhZYVBoSEplUGFENk9Xallrckx0dXRMSVl5WVZIcUhPVDQ3c08wRmhrZnhuOU1UczVBWWl4VW5ZUDdtWnd0SjlVR2RvN3k0Vi1RUmJuV0JyUVJ4VFAza0hOSzhRZTFKa1hNNGVTX1d5TmhOdTdvZk9RTWhBUWRSS3k2ZjZqMGE2T0lHbHFtcERJWTlTR2ctZ3ZBVnR4WGxGYlpVU3oxMUNsOTZKa3NBZWUxRFNNUnIxZDFzUWNDU1RrUWfSAfgBQVVfeXFMUDM1WnNSMU4tc1Z1bjNGUTE3ZmpOSXd4UWJPNWdwQkVkVDcydDdpWnJHSXVUZ1RhQTE4eHlndThZR3RiRzJTb3dEWmxhU25IeThWcnNtb0lZTm8yUFZpcmViR1g2OHd5cXhMeDlyelQwMmdLUXlEazdndHVkTXVfeE9vQzVwanFocDMxdHJqSWllVE9IUlhwVzh5WnE0NG5QZWcwU05FcWJnaTYyYXNWRml0eFk0QmpkVUpCRDliTzFYQ0NTZTZVaV9TZ1pSWFRVYW1GX1FkS0Rac0x5LUlfeHpOY2E0YXNPN29sRXhqY3Fya1FrZWJINDY?oc=5",
-     "source": "CNBC TV18",
-     "date": "2026-12-14T13:48:13.000Z",
      "summary": ""
     }
    ]
@@ -316,17 +316,45 @@
    "focus": false,
    "items": [
     {
-     "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZmJSa3Z4enZVU2s1bHV1aHdrV1dTbUNfRHFGQWN3Z1ZLbjVsRDdNeEQwTzB2RzhFS2tnX2kzTngyNFgyd01BS2VlRGhTY0dMWEE5RXk1TjRoQXZIS2dRZXZFb1JYYkhPemR1X2RNT2pxZVE1eFFMNlUwLWFjQnZzSW00SlBmNGdPelNha2ZmWnVUNmZHSUJmTnhncUlsU2tsbXozTy1fTUxKSng5bHJTcFFVc09ybFdjaUVfbEFkcGZvOS1Fa0huNFFLdHRBS2pZM2JHQmhDbXNHQ3lPNUU4SFBZNk9uaGVnNHRZWm50T1AyS0N3UWfSAfsBQVVfeXFMT253LUpzZkdlX2FzVnRMTS1fRWo3ZmVPX3VUb0tybWY3YnpfQUNINXBZcW8zWmJzbHF2VlBPbVotVm5mQkFjN2FZS0RqMGp0OHZaX2Y0UVVjaHRaTWJKQ2V3V1hmMld6UkxTQXYzLVd4aEVSTzdZbU1EMFQyZ2JUTElkdHBkOFk0RElQQTZ0aUxxcFJ1WDBaYmREU3lEZXF2T1RzTThWNlVxY3NkbmVRUzNLNnFSMWVjeG9rRFNUeG9INVBIOFFaY3NOVXZiNm1JQzF4alFDNjU5eGpXMjBGaTlWeTVSQ2duRDVVV0Mybjc1VlNoMllSRDJGaTQ?oc=5",
-     "source": "electronics.economictimes.indiatimes.com",
-     "date": "2026-12-15T02:29:32.000Z",
+     "title": "iOS 27.3 released: Apple improves Siri, redesigns the Health app, and fixes more than 130 vulnerabilities",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jMWcybXRWc1M3Z1Q3QlhqYThCWVc2c3ByVVNlRDFWdUpobnZfWGJrcFgtYzgwRkNIeU1KVnVQbUlISkpFUEl4TW82bU9MR2kwZnBNRTZXWWpUTHRTbzdSUVZkdzF0VGJPbE1FRjdibEJ6MWpZZWR2ZmVNeklDR0HSAYQBQVVfeXFMT3R3RlhZUmJITGVRT0tkQjg3X3ZlUS1OQ1pPMVlsU3UzMjluUG1RZGhYcW9KdjY5MGpULVFhaVRNeTJEbmRkRFJiQTB1WFZzQ0RwclhRSkoydnRvWC05amZZLXRuY0JsSXNXaXdTLVE0RFpiT1I5WmVZd0gtNWNSbVBSb3Jk?oc=5",
+     "source": "Mezha",
+     "date": "2026-12-15T08:24:00.000Z",
      "summary": ""
     },
     {
-     "title": "Apple releases iOS 27.3 with redesigned AI Health app, cross-app Siri, and daily usage limits",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT3M3RnVqNmpYWmR6Rk1BV25NdGdrRGhXd3N2eXU5c2wwUTl3UnQwX0xkbmFBYmpVWDZWNWFSNGwyREVsY2Y0WDgwY1V6SjJBRllFSXBxQ0puUHgybGduZkM3ZDBSV2FoR1oyRGFKSEFZU3JhbWV5XzdIV1BwRDdmWTdOVkxuUDJOYTRYbnl2SEFlMFZoTTFnT3VUSVBVeFZGQnVDbDktU2VMdDFQRkJDOA?oc=5",
-     "source": "MLQ.ai",
-     "date": "2026-12-14T19:32:38.000Z",
+     "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEhyYWhGOHNYT29uSXYwQWR1LVBZakh0WmRKUHlMbHBjWmwyemlPNjJ0ZUJyOE1zQzF6R1dTZ2VnODE5akI3T0FCTUkxeHlDZzllQUZydWpNMGJXYzJfTmtEZ0VZQnNHMVNNMnUtTjNDZmwyLTY0M2hReHVITHpqWWxnbnBoc3M5Q3lnWUxiS3Y5eHZEX0RUS0NQOTJWV0FzQ2pPTE9IZ3hlN2pVMWZFVDJSZkhWQjRZVkJpbkduYkFiTTA0blgyTHRwanFhUVludGhj?oc=5",
+     "source": "The Hindu",
+     "date": "2026-12-15T06:40:35.000Z",
+     "summary": ""
+    },
+    {
+     "title": "The rule change that broke day-night ODIs in India and Pakistan",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWmVXSmp4bDA1ZGlLZEFkOWg1VDVNTktVSHBlaUVKQmg4bzRtRDNidGNzSnJoeDVzUkJTMXJ5RHFYVFhmV3lDVHFqT3RCeGpsaUpMOEJiOEVGclNBczZVTjJzdDgzSmh6T1R6SEtYTFVzREFScTlfRDdXc0dKcTd2ejhHUkFLMGRhYjZXRzJCam1nekxSdlNRbW5JTVdXdW54ZmdaS1J6N0p5YWtuanNpVy1pdkFXUzlXd2M2VmNidUVTM1ZwUC1rZ0dycw?oc=5",
+     "source": "ESPN",
+     "date": "2026-12-15T11:47:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Apple's 2027 roadmap: iPhone 20, AI smart glasses, AirPods with cameras",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2lUZWx0NUZqUVhVREQ3dUNZWE5rMmVCaTRZbDREbVRHdkF3dnU4emdYQkNkLW5oakFfT2d5bE9fZ05ncEZHRDhpX2JNZTJwcmVGTVA4ZGxEZ3BrNUFfUS1ZWjlMcmxVLWhfQV81UHNCWWlMVmJIVWJGUkYyOThIaWE2RDM5aldqQ3BWbnllQ3lpa3lKNVlsSFJNSVdJOEtfU0lDWFRZNjJzdXNoQ2N6bDkxRkhJU2xuM0ZRWElGZFFSZC1pOGQ0RzBUX21Qal9BSldtVFctZzd4a2_SAeABQVVfeXFMTnEwVTlib3MyYmlodU11aFdVdWJQYmJrTEVSZ0NFUVNtSzNuUGpsai1uT0lLQW1sTmxjaXJVM2pnZTdLQnd0VHNLVElnY3NnaExFM0NnM2todUVLWExQYm1CNkxuSFRGa2NOOHY5MWpoQ1BiWUJubFQ0eUhPTUkya3V4VUpEVDlCempVRHowLU5wbFdCTm9hZWQ4VThNQ2UyNGs3VkF5eXJ6Mk0xbnVidUVsYU5aZ3dEMHltUGVGWkpDTjJnblZtRE5uVVJqYzQta1JQOGwzLUFaRE1xbVFKaW8?oc=5",
+     "source": "Business Standard",
+     "date": "2026-12-14T06:09:26.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Phishing gang keeps Microsoft 365 access after reset",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0xsNEx0QzhqZElLZEJuZ3dnOXhPZDZ2UnQ1REhfLW1fNXFXcEpoRHVJa0wzeHU4azFVWU1aRXZpVzJzMGJNbm1fSDFScmtVQ3FrLTBTM1kyOG1nYzVseTZVSlpzNzhGQmdWLVl0aml6cnE5cGI0RHlEczRESmNRdFFaZ29FTkZIaGEyTWt0WHE?oc=5",
+     "source": "SecurityBrief Australia",
+     "date": "2026-12-15T01:50:31.000Z",
+     "summary": ""
+    },
+    {
+     "title": "NYT Strands Hints And Answers For 15-December-2026",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5TEFlNUN2a0xmeTZrQzdkQTlPbHVIV0I4MVdJZkluOTZNR1lWSGdUb2lOcHY3NC1NQjlSX1hyZHVNMnpLLXNhS1cxRmNhdFdmMUtiWWFjbTRiNU5jMUl4V0tWOVNMUkRmbllrZWhxby1QOGpsc2EyQ3l0eE50Unc?oc=5",
+     "source": "Bored Panda",
+     "date": "2026-12-15T03:18:07.000Z",
      "summary": ""
     },
     {
@@ -337,10 +365,10 @@
      "summary": ""
     },
     {
-     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lwN0FGd0dseUlLYTF6SVNtazFBX1JOeW13SlBNaU05MXZjcnZiR1hGVnhrc1hkQmtrakp2eGExNDdrc056d0xtbW92V3JCVlozdTZTZDdLMU9iVEJ0Zk1WZUJ3eHZjbmhDSkdZY0NXMTBVRVU1T0hib1dKXzFDLXBRb2dyRWJNdUp3RE9iMmkySTV0UlIzQk4wQ3Fkdw?oc=5",
-     "source": "TechCrunch",
-     "date": "2026-12-13T21:51:05.000Z",
+     "title": "realme 17 Ultra Teased: 2 Colours, ~₹90,000 Rumored",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdW1KMlpGNF9uZ2pXN195WFJfOEprSnRaWTQ5TV9TbmxpYU9ZNXpIUjVwUlY4MlBiSWZoeHVwWnFLNVBTUzNvd3NKWFJZNGYyWU4zekNVRDZkckV5eEh3OVV6UVI5bnNsbUFsaTZaNllGOVZmMk9uaHBiT3pQcHJQeloxOC1QTlBJc1hxTjAxcG9wZw?oc=5",
+     "source": "shattered.io",
+     "date": "2026-12-15T05:01:46.000Z",
      "summary": ""
     },
     {
@@ -351,38 +379,10 @@
      "summary": ""
     },
     {
-     "title": "Wordle today: The answer and hints for December 14, 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lYjNFNUFIRUJWYUoxczZoMjUtOEwxNnNIZ2Q4R2wwT19rcnlmSktLSVIyLTJIZENFazdtelRlb1A4dU1BZzYzWHZPcGdUbkNxRl90dWxSa0dTTFY1dTl2YllYWWRuLW1QeU50RTZVc0UtbFhXenBPcDNqZw?oc=5",
-     "source": "Mashable",
-     "date": "2026-12-15T03:04:16.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Google Pixel 11 Pro: Why it's a good smartphone despite its weak GPU",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQemlvMklUQ3pCLXktNkFiUTY0S2NNc3FtQldMMk45UU85Qk42VnRVczRWamlsNjdsNm9aemQ4c2NEQ3RPdVdiWkczYTNRb0k2c1J0U0Z6ZTRtN3QwZnoya3lSVFdEbjAxOERPUVlwcno3bTFSTE96cDZUeHh6REwwQkNrLWVKQUhucm85NUhXbzFPdU5kdGxIQTBzWTRuQzV4WjhuTUNSX3IxNWNXNVd5U2Zn?oc=5",
-     "source": "Notebookcheck",
-     "date": "2026-12-14T16:17:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Faster Electron Tomography Reveals Fine Brain Connections",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnNjWHNTb2FvQl9uNzZRb2doQkhmOS1pNC1qVUV6RlJzVEJnNWN1YllIN2RlOXZuMElqQVF6dHJkX0pRQWNHVDc4NGhacm5xNGVwVkZhcnlWWjl1bUIwT2wxWUN0bEpwMXlrSEFfQVlNTkdTeEROX3BCcGVSVHNtaWU4X3FRbmJNbHpBSlNnZnNabEVQZThDNUdkeE5OejBUMkE?oc=5",
-     "source": "EMJ",
-     "date": "2026-12-14T11:01:09.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Can AI-led cyberattacks be stopped by tricking agents into playing games?",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQblRwdVNoRkgtYzlJbDBiejhra2ZQNDBJUVZkUEExMm5RQ3pBeEp4aF9odGx6cTBqVnNVQzI1aDZVYWFObTlkSWxjSVVXNUJESlBQZWMzYzRYd29mdTk1RkRhbWg3UGdQYTV4SHlRcjB3cGhWQU9pbktNQlZ1S2luck5waTdOUG96dkEtc054eGFxRTAwLUhfbTlsN09HN2JIRlJYUVoyNWl4Q1NtdFJIQWNseGFxNUppTVhfbUdZUlZqUTliTmE2dElLS0U5RG12Q0hvMjE0SHdhTlA5UWVUZDg3S0t1Q2ZLNlhrY0tBZ09lQWPSAfgBQVVfeXFMUFB3eWUwSXRNLXQyN3RpNnBISXEtRTZ0TG9RYkNOWkx6Y2QwRFEwYURBRW9xbVI1RzlVMENJbzc1MW1EUkhRNjVYemhFRG9qMlhNZmN0SGRCNzZENmJOX0phc1ZkSXBLRU9FdjBvQ2t3eXJuMmxabjEzb1dCM1FBdWR5U05CTzdIRnBqU1k5LWkzN05CeHJVWnhlLWRVdUFXb01oS1hudWdsWW1XZFNwXzhwY0tkZlZ0c0lwcDh0bWdqUzUtclJSQUF1blZJaTdHd3lpLWJ6MHpiMGVPMVdJSG1RMURwd1BjcGR1VWRDeVQyWDUxWjZuVE8?oc=5",
-     "source": "Business Standard",
-     "date": "2026-12-14T11:49:13.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpuTU5LaDFTNTQ0TUJCbTU4a2tLTXpLc3R0a2NvVjduWjZ5cUdYblhZWHhWWTBCMlNKdkVCUmpGTUZVdnlTTGZXbTl4dUEzbWNBLWtnQWlKWXIxV3NDdl9kRlBuRUtyaVQ1WHY1UHVkMGd3bUNwTDdrTTdIWUFpSXNDcG13RDJyOVE0?oc=5",
-     "source": "Decrypt",
-     "date": "2026-12-14T12:20:45.000Z",
+     "title": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVpibXNZLTAzOHo4UFRYUkVWMWFvM3JzdlNPTmJRN2JBYXlZRXhsM1ZDX1pRYmNnV28xTVc1eFI3LVdyeGU4VVdleGZ2ZGpCb1dsOG9qT1R5WC1qS2JGU1NESERIVVg5Nm1YdElXdlhWNnUxNlVzVk8tVFJWZHFSNS0wY3AxQWV2cXRuYmRLaU40a3J5N3JVY0w1ekZvakpfQWxldHdHZThPWnVrMVVrU3l5SjhQZHVINlNpNnpTYnBEbUtTRUdmQU81UkFoTU4yRkNzZmRsRUnSAd4BQVVfeXFMUDhCa3ZBbFk2MVFBUmdZM1pmVXBZZ0J6akhqcVhJS2d5SjRCUVVQSFdIY29hWkVmY19mcUpFRlJSVGRNU3Z0MjFoQmNxcmlBVHhUTUZxZXVQal9IcC15NkpBaUZKMGdVRTdMdGo5T09fa1VoSlltY2czRmVtMnlBaUdWbktlWXZMVXQzV3lyOUc4eVh2Wno2bndjazJmWFVRMEZYNTRkbktBdTVMSUdoUmh2VWZ0eGg0SVBMbEZGTTBzYjJYRld0WFlmM1RZeXNrODQ4RzM0X19majJrNlF3?oc=5",
+     "source": "India Today",
+     "date": "2026-12-15T07:11:44.000Z",
      "summary": ""
     }
    ]
@@ -393,45 +393,31 @@
    "focus": false,
    "items": [
     {
+     "title": "Geminid meteor shower",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMWFM2Rk1KNW15OWRveFdHV0x2dUhDTy1ydF91ZkQxVVRDN0ktRktPNHpXWEJ4SEFwajF2U253Y1pSNkRFTS1JUWtHUlZqTVJSVm15bnRZUmw4V3hKOTUxcFhlUVRkN1BQb19jSUxUSmxFRE0?oc=5",
+     "source": "INSIGHTS IAS",
+     "date": "2026-12-15T10:00:27.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Scientists Created the World’s Smallest Christmas Tree From Just 56 Atoms",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVdmV01uQ042QVItSHJuOXJpNWczRF9LS1VvQ0dfZWpMNjk1MTl2V0ZsQkJreXpLRXlrekkwdXFoRHlYb21OQWphWU9Ba0VTN1ZTTHo2bmoyMmNwV1hvcWx4bDlndnUwQ2dkSVdSczFNUXlGUDdad2c3RmpkUG9NNUxBM29NLWozNWhHbThvVUN3OERwTmpYa0E2NGNNTW45TGgyeWZleEhobHBNN1kzbXA1RS1qSGxYUmJ4REdaUnJCRnNLdERFTEJiQQ?oc=5",
+     "source": "ZME Science",
+     "date": "2026-12-15T11:03:19.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Geminid Meteor from Space! NASA astronaut Anil Menon shares rare photograph over Georgia from ISS",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMk5MUFJGTDRvSXRLX2J1WFNOMmFOb2hBZUpQd0JCXzIzNEZXRlItRFRFN0VQSExSQzFpYWlIRlRoZ29zWDdfcTgza3owM1h4RlBSOFJBMUw4S2hMblZEUVYzYkFqRFY5RG1GQ083d0lLUWRLOVJHTkI2WmdhMlV6QjdWN3VxcWlUYmxQZm80N2JqaUlTSXltU0I4cmE1cGdyOGFac1FMSFJCWk0wejV1WUdfd3BYcHF0ZDVUaktCdGZiTHJhdjlWM1p3cUl4UG1ZYkZDY1hqdzVfY05SeE1WLWhKMDB2SzEyZV9r0gHwAUFVX3lxTE42ZDJseHVTTDNRWFpxQWl4VmM3dWx2OHloWEozUXFpOUY4M3BxV2w3V1RIZ3NmU25md0xoUVRGb0FLWm1IRHJqYWsyRFd1NmdyZlBfNmUxclF6N19zQVE2SV82X0xoSTJiRVNINDZTSDNZdk1hcXlhM1ZxNU9lQm5nb3NtdmpOSlBpWE8xYnluN2RIWG8xbDM0Q2hmdmJtTmZRQl9QTktCc1FERS1zVF9aSWktSkxwZjdwRUEteVBJQUpTZ2NDUlJJMGRKZlNoVm13aDhWSDdPMFo5RWhOTVN3WlNNYmxRZS1CTUhhaF9rQw?oc=5",
+     "source": "Moneycontrol.com",
+     "date": "2026-12-15T06:29:04.000Z",
+     "summary": ""
+    },
+    {
      "title": "India, Canada to deepen human spaceflight ties",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpOWTB4U0Fkd0JXNHpCVlhqNHNVYmdObFJPM3hqM29QUmt3dzZnR3pVYTNJYjBNZFFoUGlMVW0wTGc2YTlpRmZCR3k2WGhIY042emNmak9KbFloLUYwNlI2VUNXMDdINkE4d0hwWFdhSGM5XzZSemZjLWJJSHlPTmlDdDhzYjRna0dCSnhuYU1xcmxpWFNMcUhaNW5mUQ?oc=5",
      "source": "ANI News",
      "date": "2026-12-13T02:34:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Move Over, Opportunity: Perseverance Rover Shatters Mars Mileage Record",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLUJEd2xrT0VPdS1pc3RieXItVWppZ044NzNJTFlSc1h6cTZFblpPMnBTQ2lHb2ZBZFFUOTJoZWlGd09lLUw5TVR3X1J2MGw5UWJYQS1hQ3NIcHltcEViRlI4TkFfMmtJek81QVBPZzZEYXZyaTc5RG8wcFhqNWZ1UlVac2JiYkk?oc=5",
-     "source": "Thomasnet",
-     "date": "2026-12-14T21:36:50.000Z",
-     "summary": ""
-    },
-    {
-     "title": "A Christmas molecule: twinkling 'tree' is 1/50,000th width of a hair | The Guardian - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnM5QS00Q1JFamIwVUJyWi02b1N0SFZhVm83eFJIN0M2emRBeU94aF9odWIzRElKanVvS1VPTXNXUkFmWkpEY3hnRm1vVmhYRUVBdW5UTTF0SWpSbjhITFpPeG8wdk5GTjhFenRLTVExOWlUdy1YcTRYUUlVcnFwVk9Rb1FFLXFKcUpYQVUzVWlwR3dEbGZRamZhdFVZYWJWZ0dvbk5WYXVyclhOekltSDVMWERiR2JBaXc?oc=5",
-     "source": "Magzter",
-     "date": "2026-12-14T08:49:44.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjd5WmJSRmJGNVVVWG8zRmp2dGhndnJSTVFwN3UyT0UxZ2p2MFE3Z1pPNTVOdmN4Q1F2STJ1ai1RWW0zNXVzZVFIdHpEM2ctYjh6cGN1MU9vbTJRY29XSG9adVNUQ2hKUUtpUnU4WmVxcTBINmRJZ1h4b3FDMWw4bkVJVTE?oc=5",
-     "source": "Phys.org",
-     "date": "2026-12-14T22:00:03.000Z",
-     "summary": ""
-    },
-    {
-     "title": "AI helps find a likely new dwarf planet",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODZ3aFk5czY4VDBsejNDeFlJRjFBWXlXTmJwRi1MbG1KWUktdTFzSzM5aFY1RHZwb3dZQzg5WWk1N0djemlhMVdnbktEaFdNaDRaR2FrQjlOX09nSlZkalZfaEstSVMwNkp1dXdoMGdJZEJ0TUtOQk5MSFExaDZfVVI2U29JUQ?oc=5",
-     "source": "EnterpriseAM",
-     "date": "2026-12-14T22:00:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Science is pushing artificial intelligence while journals still use typewriters",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVRyUnloa1gzbVNIei1jUEJVSjVPLUNjSGttRjlla1cwR1lfM1QwS2thREZqWTB0N2loRmg0aTZsbUphRnVBZ01VNFF5RWhvUGJrZWRXeDRPTHpTazdNNU5jWFJ3SEVtMm1ORVNSUXlzQmk2cXBZRWJ5RXNKOE02M0daMm5rR3dkc1F0cm5YRU8zSndWM0JXdHIxSzNUV0FnNHBIdGZxTWRnQW1za25TNkRQM3NHenBjSmJBczJ6YS1iTUpIeXhiRUpVOHY4d01CaWlnVg?oc=5",
-     "source": "Research Information",
-     "date": "2026-12-14T10:57:49.000Z",
      "summary": ""
     },
     {
@@ -442,24 +428,38 @@
      "summary": ""
     },
     {
-     "title": "The planet after climate change: Can Earth recover from humanity's impact?",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWl8xRTl3Vll6bG9Tc2djNTZaTUI1T1BBX1RCRTFZTVFDaElOSDg0eTNFN2Q3Wk9jSHN2LXRzelNEQXM2dXVOc0JILXZILTBFdXRjOUZiUWFoRi1OSTVEb3RxbFNGN2pjZHh3QmQ5OVI4VGNXTXJMcXR2aDBaaEt3cmE1WEtvcHpxVkNhblg1QjdpYnd4V1FCTHdXcDdPc2RiWkRURTRqSldfOUpsMXl0NEpwN29YbURj0gHGAUFVX3lxTE5iQ2cwVUhxSUlrZk1udmp1Mmk2WXBjZ192dVhjeHExRmJiNDRTX0JjUEtEZENVREJpX0VJWV82WG44OS1DMHF1NDl5c1E2OS1abmQtcmJ6dDRwNGNheUxmTGVDWWdjWk9zNW5rRzRpT2Fna3lCU3dyMGNTUXNmd1ZvSDJRaEtZNTlsVDN5TTJvZmFrM01QZGpxNk9sdkNySllxUGdSdzJteWVKTGhJaXpFQ0VhYkpLTXZET1ZqWkNnZlJiUlozZw?oc=5",
-     "source": "Down To Earth",
-     "date": "2026-12-14T14:55:13.000Z",
+     "title": "An octopus is a master of disguise. Can turn into a rock, patch of sand, streak of light",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTI5NlVwazJsSTdaSkpSdnlPWFozbUZjaDFqbnRscUwtLW1GcV9lZkUyVXJrdzRiQVZMRHZDdGg3Q1ROcTNmcmtIMGdKU2VNb1RMSnJqTHVjdGNmVTAtYS1qMzZqY1pwNk9EbTk1OGIxY2hwci1DN09OMV8yaGNsSENLTGxpdWpfZTE5Tl9GeEU2aXPSAZgBQVVfeXFMUFQzTVl2bTZsMERHdU9GUnlXUV96UTZZeFhnaXdkR1F6bUxaMGJ5TXNpU0liUU9FVUJJbWV5WUs3cmlXUnFqenFjbV8ycjh6aVA1bVFlazVUZnZPZFk3RlFNeC1EUDBLMkUzcHdlVHc1Sk1pSF9CazV0UjgzdVJ0MWMzN1pVbXNCVGFwUEstUnZiX1NRSTRGMGU?oc=5",
+     "source": "ThePrint",
+     "date": "2026-12-15T03:36:28.000Z",
      "summary": ""
     },
     {
-     "title": "V3101 Cyg as a cataclysmic variable born with a brown dwarf donor",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EOFZBYWROMW5LNDI4WDhqZlg4OWNTb0plYWlqLXcwd01qZkZNRVJ4SkxIcXVWQUtEZDd5RHNmNXZNNHlFRGxJNnRsaW0ybUxKbV9XZnVtc2dnYlFtRjhz?oc=5",
-     "source": "Nature",
-     "date": "2026-12-11T14:49:50.000Z",
+     "title": "Move Over, Opportunity: Perseverance Rover Shatters Mars Mileage Record",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLUJEd2xrT0VPdS1pc3RieXItVWppZ044NzNJTFlSc1h6cTZFblpPMnBTQ2lHb2ZBZFFUOTJoZWlGd09lLUw5TVR3X1J2MGw5UWJYQS1hQ3NIcHltcEViRlI4TkFfMmtJek81QVBPZzZEYXZyaTc5RG8wcFhqNWZ1UlVac2JiYkk?oc=5",
+     "source": "Thomasnet",
+     "date": "2026-12-14T21:36:50.000Z",
      "summary": ""
     },
     {
-     "title": "NASA Probe Detects Giant Wispy Structure at the Edge of the Solar System",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUs3N0RyQUlmQU5qdW8xN2YwSHNaNmhmSDBzMUZaMlV6YWF5SnpCX2Z3UHNtQjNzV0I5R210N1lKRVNpRFFCNVU5aWR4cmc2Mk5CU0JaUkN6eUZHQ1E5NzAzV0dHMDdJNEhFbGNvbHhZOUtpbXVSLVo2ZmdqR0otQzczSVBJcFM5LXpLNE9wTjNab2NnY08wX0hXZjJhRkZVZ0FNN2xB?oc=5",
-     "source": "Gizmodo",
-     "date": "2026-12-14T18:25:03.000Z",
+     "title": "AI helps find a likely new dwarf planet",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODZ3aFk5czY4VDBsejNDeFlJRjFBWXlXTmJwRi1MbG1KWUktdTFzSzM5aFY1RHZwb3dZQzg5WWk1N0djemlhMVdnbktEaFdNaDRaR2FrQjlOX09nSlZkalZfaEstSVMwNkp1dXdoMGdJZEJ0TUtOQk5MSFExaDZfVVI2U29JUQ?oc=5",
+     "source": "EnterpriseAM",
+     "date": "2026-12-14T22:00:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Viewpoint: AI is changing research. Science must change what it rewards",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkZsanYwckVhRTVPOTItZkVIMzI3elFxclR3UVYxbU0tT0xNZFAxUVlqUzd2QUs3VVh2R1NrVHM5NHloSllDblNFZVpwTi1KT1lkeGM5NVdXVXUtaW1acm9zSzN1eTFUcUZxeU9VaHB0Y2RtRlQ3ektIRW5TR0VWTng2ekhidWg2cENTT0ZTZTA1YTVWa1RtNUNidFBqSWRLNmRJVEtMdjdKMnAyNVkwU29jeHZBT0Y3VzVsblNn?oc=5",
+     "source": "Science|Business",
+     "date": "2026-12-14T17:19:57.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjd5WmJSRmJGNVVVWG8zRmp2dGhndnJSTVFwN3UyT0UxZ2p2MFE3Z1pPNTVOdmN4Q1F2STJ1ai1RWW0zNXVzZVFIdHpEM2ctYjh6cGN1MU9vbTJRY29XSG9adVNUQ2hKUUtpUnU4WmVxcTBINmRJZ1h4b3FDMWw4bkVJVTE?oc=5",
+     "source": "Phys.org",
+     "date": "2026-12-14T22:00:03.000Z",
      "summary": ""
     }
    ]
@@ -560,10 +560,31 @@
      "summary": ""
     },
     {
+     "title": "Two flights cancelled, five delayed at Raipur Airport amid Microsoft outage",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUxwb0FySURqX3c3UnZFdHZ0enVoenppa2o0VlJPZVdEZFdlMlQzUE0zbkpreU1ralM3ejhjd2VWbnJETkR2ckxHX09YRktDbWlhSUlvV0pRZnctR01UaUc1OG5qYzJ6cThSMkVVNnZkNmw1OFZPeTlSb2JZS08wNHNKRkxiQU84RGo3ODFSanJweHY1TDRFa0FvdFduVEpMa0hJUWNBTXoteWFwbE1GODg2QTdCb0JKcnFYZHFsYlNDQQ?oc=5",
+     "source": "The Hitavada",
+     "date": "2026-12-15T05:35:28.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3M3U1JTV09PVmJTNlBBVkVhbFhXR2pKbE1GY1ZQTW1xY2lZMGpsdE1HSHJ5VGNrMWNFLTBoenNJZUZQUlhsZ0pHWDhWSVpHaXVzWHNSYllTSVJnV1VVSGhDRVdWSGFGQk1IQVZSSGlKUzdGbTQteE45dXFad0lIaUIyOG5NdnZpVEJxRWRlam9EaU1lRHI0NDcwQ29HQXh4ZWVhR2FTRVozU0VNM2VkaUNGNVJ5YlBGb0E?oc=5",
+     "source": "Nasdaq",
+     "date": "2026-12-15T09:48:00.000Z",
+     "summary": ""
+    },
+    {
      "title": "Maha Metro invites fresh bids for Rajaram Bridge to Khadakwasla 8.8km viaduct due to line’s expected over",
      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObXNsN3V5dUF0RFNLQUI2Tkl2QWhNb051eldMZnVaZ1VrbHMxbFg1cWxXN3UwUWN1UUNHRTNSNm1tN3hhdE1WY1kyOGt5bVZXVEZiZkZFRkF4SHNZamdkWmtwZGxFX0NFQnltVmNuYlJUZTZ4MjI4b1FmVDdqaDF1dVBtSDNmS0dPekdTbTIzVGtMSi0xTTFrbkthbWI4a1Q0bFYxZ2V1bzFUM1RrSHlULW00SkM5R2NXV1I3VXpIMEUzSWpaaE9mVEdmbklnRGZ5cXRCZHozcGhxYWtQM3JYRUFZQ1RkeEh4anpMNWI3TXJrTksySzNRV2NRaEpuY200aFBIMmFsa2xfWXo1WG9oN1J5OTdUaG5yNElFTDBBNHFwNVVPUGNV0gGsAkFVX3lxTFBfLUwxeFpmY1pxQlEtYzlZdC10am5BOXJTcG12T0phTUJ6TUhvOVZzM3NnQ3ZpbEhtS2FNdU92cGJFT25qSU93OFZXU1otekZ5ZFJHd18ycm5PNVRjbHctYmlUYlhYQ0tfbkx2RmQwYmRDSzRUdk5CcnlpdXY3OGZ4b21oOVhBeERIOWxPU2hfZDhDQmxvb1hMVTh6bUlhNVpSaG9NZlNCNUdrS0o0cktFVlplWGRxd3htN1lqTW11aUhaWnpEUkJvUGRZOWN3Snpfc1lGaWVCYUxNY3N6Rk9ueWpyc0dDelRuQkI3OUxfQVdOR0ZPalQway1kOWR3cFg1SVlQcHF4R3Y4eV9HLWs4YmJhODNvZzJRbkdCMnQ1amltZ0dPMmpZdmJ1OA?oc=5",
      "source": "The Times of India",
      "date": "2026-12-15T00:28:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Highway expansion to ease Thane-Gujarat traffic",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX19sZUY5WmpIcTlsM1BKODVVX3FJTlZWZlZDM0VVTmpxV19kbE10YTRmb3dCaUdnNzRDclRBTHlha0NLYXMzYXJDdFdvdm9rbnFTbUVjNVZPOWVHYVAwa2Q5REVrQ09MbG5tRGJ6X2pGNVlUUS10bW5Oa0c2c29Ndi1RYUduYUt2LXRHb3Bwcw?oc=5",
+     "source": "Newsband",
+     "date": "2026-12-15T12:30:30.000Z",
      "summary": ""
     },
     {
@@ -574,13 +595,6 @@
      "summary": ""
     },
     {
-     "title": "€730 million tender launched for new Osijek hospital",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yeTJfaE9nZE9YcWo5cFFhc1p2SjI3X1U3Ym5vSWRNdVhFVGc3dXdDOWoyektCdmVZZEpOMDRZWnRpa2RzbW51WlNzcTZzSjlqdGlkZVFaamJNMWY0eVpVSmxZdlBPbVJ1QlZlQmVwN04yemdOSHBR?oc=5",
-     "source": "Croatia Week",
-     "date": "2026-12-14T14:51:00.000Z",
-     "summary": ""
-    },
-    {
      "title": "Indore Metro Underground Stations: EFKON India L1 at ₹311.10 Cr for Package IN-11",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1STmVGUVdXUm9sdHZkRG5WWjBCZkpOVW1aQ3pSc1RrUzVtUU9zSjBRTjdDR3c0R19nSGlJSkdYc2tFSnRmSzdyVTJfVGJPMEQyZGNxN0NpTlBBR2pSM2FYOWtoUDA5U3FaRGpZdFhhOFZ4QW1tRmhJ?oc=5",
      "source": "Metro Rail News",
@@ -588,10 +602,10 @@
      "summary": ""
     },
     {
-     "title": "Rs 8 crore paid, no dialysis equipment at Mumbai hospital: State to probe",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUk5LRjdHNzFLVHdfdXdyaGthVWtoYXZnVElVS2lRMlJuVDR4VkR1TlhYLUIxQTRpMnp0SXVHckE5V1lnVDl1alJ1MG94QW9PeVA5Y1VmSExTcUZCRTFNYTVmd2FVRGljMF9sZEtQOVZjZVZOTEljbElYbEYtTGx5TTdORlotSzQ2S05aWGt5YTBBQUlwLS1HLTNKTzNqaTVCTjlodG1UeFZrSmlfUDB6VTVEckJoOEU0SmstQdIBwwFBVV95cUxPbmkybTRGWTg4XzF1R2ctNWFUa2NES0NDNl8zSktmUVVLUDM0czBzb096UGJhTVhSVzA0dFFLdHBZaFdrWkgwb2hNUmRkc2ZzeXl1SUVZeWZoWm5JM2FDNU9RNWxtM01qSzdRUDJFc2RVQnNIMG5Ud1RjVFNfYmVHRzZuQmZ6aVBLNnFoYkNieThwTTh6YUFqdDhGc2w3QVZlaTVsYTFuNkFsQ1I3LWk1ZlJ0ZW52bkZEVUJjMlBmaG5BNFk?oc=5",
-     "source": "The Indian Express",
-     "date": "2026-12-14T11:20:06.000Z",
+     "title": "€730 million tender launched for new Osijek hospital",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yeTJfaE9nZE9YcWo5cFFhc1p2SjI3X1U3Ym5vSWRNdVhFVGc3dXdDOWoyektCdmVZZEpOMDRZWnRpa2RzbW51WlNzcTZzSjlqdGlkZVFaamJNMWY0eVpVSmxZdlBPbVJ1QlZlQmVwN04yemdOSHBR?oc=5",
+     "source": "Croatia Week",
+     "date": "2026-12-14T14:51:00.000Z",
      "summary": ""
     },
     {
@@ -602,24 +616,10 @@
      "summary": ""
     },
     {
-     "title": "India, Germany's KfW sign €200mn loan for Gurugram Metro",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUHZ4OHBMRUMxYUdQLWVZXzJpenRFOHpXNXZIeWhaS1cwRTlkV1k4UlVES0tGTFZpNVM5UUFXR09qUGlvWGNvaXZSLU1ZZ0dUV0lRcmhtZThjRmtLMmUyU2FkdzRQNHVSVEJpYlM4aFFDRzVOcDkxTVZPeWpRT2Q2VFIwRHVkeEVqRWg5Mlh6RDB5bndqNV9jdmhxbDdTRmhp?oc=5",
-     "source": "Inshorts",
-     "date": "2026-12-13T06:36:01.000Z",
-     "summary": ""
-    },
-    {
-     "title": "29.77% leakage found in Nagpur water supply, audit tender invited: Shinde",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaW9WZW9YaEQ3TjY2ZlVEVF8teTFNNTJMMVlnYUh2LS1oRW5kYnNjN1RpenM4elBhUG1meDZrN21ISzZBSVFtR0hnV3BaQlZEN2FjQlJIQm9QZjJRaTNDQVFhTWJCR2Uza0wybE9nTE1RMl9aOEV2R1FfMThCY0l0cEZXejZ3YzFRZnpVWHJ5WC1sS2lsN0dpZDRnUzdqYy10NjZwSnI5OXNpYTRkZXNKdlBKdjZQc3JuMkozdmxaZzA0ajJhU2lJbzhsWG1DYkVUVXJLSzY2T1R3Nzll0gHiAUFVX3lxTE9XQTE1YjRabWFiSF9PRldJWWZKQ3hrTC16OTRmajhjRXAzZ240QTJ4WEw3Q0FHTW9DeU5VcW1Nck0taTZaZ0hMT0tsTjBLNWpHcnVTLUlNQ1dHOUpWbXE2MVY0OFVfNXBuQV9qcU9BUDVCb3E3akRJQWZXNG9udUtZdTZhWFR6OGRhWG9CNy1OMGttS1JrdFA2YnJzQkF3NGNyNHZvUkZtcGVsVERmNmwtbGdiRFJwSjRNY0J5Qmx5VURLdURabnphLWZkaF9RT2lPelp2OXhidHhLZnNxQjVtSVE?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-15T00:26:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Pune Flight Services Disrupted As Microsoft Azure Outage Hits IndiGo; Over 250 Flights Cancelled Across India",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMU03Rl9QR0oyOFZLODRJeTJBQTYxRTVZNkNmOWFYS0J6N2UxbnRtMHJLeXlWN3VfLWVlblZQVE5VZEJsYnM4QXlUZXd1RTZObmFaWEx0aHQ0ZlhGYzBoZVFFeU44M0dPM0hWT281d0dQYkliMk1tV21rOGtYMlRFV1RIaGF0OWpiWFFMLUV5MWRYOXR0QV9wb1NPeGhzamxwdEFpUEk3R0VwaVJNSi1TRm5jZE9sNHZLbTcxazFGdE1aV01CcDU3YkRqYWM?oc=5",
-     "source": "Pune Mirror",
-     "date": "2026-12-14T04:14:39.000Z",
+     "title": "Rs 8 crore paid, no dialysis equipment at Mumbai hospital: State to probe",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUk5LRjdHNzFLVHdfdXdyaGthVWtoYXZnVElVS2lRMlJuVDR4VkR1TlhYLUIxQTRpMnp0SXVHckE5V1lnVDl1alJ1MG94QW9PeVA5Y1VmSExTcUZCRTFNYTVmd2FVRGljMF9sZEtQOVZjZVZOTEljbElYbEYtTGx5TTdORlotSzQ2S05aWGt5YTBBQUlwLS1HLTNKTzNqaTVCTjlodG1UeFZrSmlfUDB6VTVEckJoOEU0SmstQdIBwwFBVV95cUxPbmkybTRGWTg4XzF1R2ctNWFUa2NES0NDNl8zSktmUVVLUDM0czBzb096UGJhTVhSVzA0dFFLdHBZaFdrWkgwb2hNUmRkc2ZzeXl1SUVZeWZoWm5JM2FDNU9RNWxtM01qSzdRUDJFc2RVQnNIMG5Ud1RjVFNfYmVHRzZuQmZ6aVBLNnFoYkNieThwTTh6YUFqdDhGc2w3QVZlaTVsYTFuNkFsQ1I3LWk1ZlJ0ZW52bkZEVUJjMlBmaG5BNFk?oc=5",
+     "source": "The Indian Express",
+     "date": "2026-12-14T11:20:06.000Z",
      "summary": ""
     }
    ]
@@ -630,31 +630,24 @@
    "focus": true,
    "items": [
     {
+     "title": "India’s Infrastructure Transformation: From Connectivity to Capacity",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rVi1UX0xQR3A2Qkk1NkRYdjc0SHJwSF9lY0EtcTNUeUZTa3EwYjFZUm5ySTlUUjE1Mm9IUERZMnFzNHFtdjFId25LOTFlSzNzdWwyTm9CSWpJb2ZTMDEzWE1KbkxtQjZkbUNRX01ZRlRURXRBS2I4?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-15T09:54:14.000Z",
+     "summary": ""
+    },
+    {
+     "title": "WeWork India to invest ₹80 crore in Bengaluru expansion; Awfis plans ₹10 crore investment in Visakhapatn..",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPS2s3REpkUTQ5ZXRaZjFKVUczdEVfSHV5YXVnNHBiUDJjbUcwdFdzeVh0Mld2djJfNGhveHJQSW0zV2ZBWFVOaWFQcU9MUFdjTXAzTHdMNDF0MUNoaWs1X1VsRjhaMVdIemlJWmhDQ2lOc2tHNVItd1hweFh1cllWd0VnU1I2NktLdGxlNC1ob0hRNXlwNmNLcDZucTg2aTI3Q1BSR2xfTVhOakFuX1Z6Z3pjTlFkdEhxN1dFX09ZRFFCOHlpcDlYSWNZZk1DSkVwa2RTcGp3Q0kzemZ0NEdiekdKa3J4bmVkZC04cUphVnNrMVBWaVZKRFdEaHVOcm9FRTdv0gGIAkFVX3lxTE9EUHQ2Vko3eFdHc1I2eEh1RXBEN0IzZmlrdXpURFdESVpMWjVZcGtXckZrdjRFR3VpQ0ozRnZfMkRHbVB5aVVsanhhbXNCaG1ZRFY3RGY2NmRKcF9qSDduR2tTbmZMX1ZEZUtGS2ZHTklESWRUUDl0NnpYTWliUGRyRHU3Vm13dXFCdjBVS1Nic0lFcnl6Tml3U1hOcjJKY2FxMHE0ZkFvb21pUWxiZXM1S3d1bENkcFN5eTVyc3pMRUFsZkk2ZlJLaUtONmREa2lPNlR1aW9NbWRvLUxoamNVdEdDZXNxYndZak1nY0QxaXctc3NGdU5vdkhuckpRN1FhSW8zeFZZeA?oc=5",
+     "source": "ET Realty",
+     "date": "2026-12-15T11:28:02.000Z",
+     "summary": ""
+    },
+    {
      "title": "Tata Projects bags infra, power and real estate projects from Adani Group",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjFCTWlqOHppUEtzS1RiNmljZE5wZ1V0UEViM09CLUwzS0dBZ0ZZUlJabmVkcFl0cms3NzBtRXR6Y1VKbjJ5cDcxeGVEbVFBOHJiVDBVbjdoUzJORkJBMy1jUFJMdG1BYXNSNk4zNTFIWHM2cjVlckE4dFoxUXdvZG9BSjNzYXN5VXRVdTJFREt4QjJqT0U4eGlzbnQtT0FOa3loQ0t3U0dRbVluaGx5SUR5a3dhcWVKWFE0?oc=5",
      "source": "Construction Week India",
      "date": "2026-12-15T04:40:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWngxVTFIdHpFSzdyeVA0Z1ZrSERXOGQzSzB5MGt1dzZQMVI1aUpVSHBFRXVFX25hYkQwX1ZLN3FXcUlpQ0hpRzJ5TVRTdVRnZkYtZk11d2MwR1M4MFNIOVBFeWR1SldxNGxoUGJHcmk1RUROVm1aMjZjVDQzRzlSSGJ5WmtKcG9XeXM0WnNaWERrdXJlMi1JOHBIQ21Mb1A1MnlCQjJXcmRBeTE2d3lyaDNoREFhR25G?oc=5",
-     "source": "pv magazine Global",
-     "date": "2026-12-14T12:00:43.000Z",
-     "summary": ""
-    },
-    {
-     "title": "7 Big-Ticket Real Estate Projects Launched in 2026",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDJtZ1dCZi1VY2N2SU4zRlllWHFDMnFFTjlzMnJDV1hoM2liTlRuamJGZlYybUVpcWw4Y0NLejRDYnVNb2pCN0xlU3ZSMXp3QXFwZWh3SFJ0NWtxaF9fa0xRYW5aVDhaUnlCUDBMUm1SUm5JajdZdFF2Zi1uS1ZhSG52M3loU2tXZy1nRVpuWG1waW42NHhaUFBYZURoVHU3VHhCNWo3T0pUN2tZeVY1aksxRXhWSVpTSWFFWjlrRWdSbWpTLXVOZS1tMmQ?oc=5",
-     "source": "Construction World",
-     "date": "2026-12-15T06:40:23.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLTBSQnAtT0ZqTzVIdEI0UExrN1Qxa2MwUk8wMjYweHdXMGtOSkQ0cXpRYWNOQ2RSWXhRN1lnaWdUWG04WlBUUFFFVGNxemtmUHFwWWJfOE1DcV9BbzJveE5wTVhjd2J1TVRYOUZuaDhpWjR0MTczTmtVMFk5aTY4aXpyRWRUUWVYRXo3bDBkakNaaTFQc09SRGNEUHdLdE9iWXZFVC1XLVFRUVdWM0JQb3VvVEw0dmFKUGgyRUhkNTdhQ1dSc0tyRUFCaUNyODFteXlod1A2ckh3WHVQcVdlVk9TOGo1d3ZCSUxCY2ltVkLSAfYBQVVfeXFMT0JtNDBORURTQjIxeTlsRXZxQ2Z0NXRJWkE2LXk2ZC1LbV9hdlN6LTJZMlVlbGJxVmdzc1ZuVmtyLWh4Q2JZZk1TbGRjOVRJUXpRcnVkdnZGcExSWWtDUW5UU0RWR2RTRmpzeUlXOWRnZXdSb3ktdVlnQUJRelpvMkhrMXdsQkJ6Wl9mVmd2aFdxZ3pPRTg3NUpCMjl2dkRiVlV3RlZ1emxOOWVyWnZtODMtZ3dMXzkwQXdieUlod0pPMi1Ca1NWQmowQnAzeHRwLXYyOUUwTUR1MHBWU0lyRjQybXctZDY5YUVidEUxaWtpM1F3X25R?oc=5",
-     "source": "ET Realty",
-     "date": "2026-12-15T06:33:45.000Z",
      "summary": ""
     },
     {
@@ -665,17 +658,31 @@
      "summary": ""
     },
     {
+     "title": "7 Big-Ticket Real Estate Projects Launched in 2026",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDJtZ1dCZi1VY2N2SU4zRlllWHFDMnFFTjlzMnJDV1hoM2liTlRuamJGZlYybUVpcWw4Y0NLejRDYnVNb2pCN0xlU3ZSMXp3QXFwZWh3SFJ0NWtxaF9fa0xRYW5aVDhaUnlCUDBMUm1SUm5JajdZdFF2Zi1uS1ZhSG52M3loU2tXZy1nRVpuWG1waW42NHhaUFBYZURoVHU3VHhCNWo3T0pUN2tZeVY1aksxRXhWSVpTSWFFWjlrRWdSbWpTLXVOZS1tMmQ?oc=5",
+     "source": "Construction World",
+     "date": "2026-12-15T06:40:23.000Z",
+     "summary": ""
+    },
+    {
+     "title": "CIMIC Subsidiary Secures Subsea Pipeline Contract for Offshore Gas Project in India",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVndyaEx5M3pGRnk5LUkzYjZ0dnFuWUx1V3NTMXVmMmxaNktzNlFSSkN6Njd5SHB5QjZvU2h0S1lpTWs1a0ZXdzNzazI5Zl82QjZ1UWRpUUp2U3JfU2wycTAza05OWXJPUlQ3TE1NVzFHMmxGUW1weXNSQUs5V2MxUGxUaWV3eGhnVlZrd3pndE1XeEcyVFJvX3VJcFlyYUxLRm9tYTIxbHpkS0UtUFF3TXk3SzA?oc=5",
+     "source": "Pipeline Technology Journal",
+     "date": "2026-12-15T10:04:04.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWngxVTFIdHpFSzdyeVA0Z1ZrSERXOGQzSzB5MGt1dzZQMVI1aUpVSHBFRXVFX25hYkQwX1ZLN3FXcUlpQ0hpRzJ5TVRTdVRnZkYtZk11d2MwR1M4MFNIOVBFeWR1SldxNGxoUGJHcmk1RUROVm1aMjZjVDQzRzlSSGJ5WmtKcG9XeXM0WnNaWERrdXJlMi1JOHBIQ21Mb1A1MnlCQjJXcmRBeTE2d3lyaDNoREFhR25G?oc=5",
+     "source": "pv magazine Global",
+     "date": "2026-12-14T12:00:43.000Z",
+     "summary": ""
+    },
+    {
      "title": "Railway projects drive growth in India’s infrastructure pipeline",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXZlaXhiT09TU2g1cWRxN0JhUjQ2UV9EMVZCT1pFTVprdFhUV0hpdmxBdXEtbDVDaF9ZR0FYWFJPNHREbzIwbXV4dXh2X1FWVlB0SE13ZUwwYlpYZlZ2Z1V0bUlLNnJRS3FBbzQyVmRmV3RMMC1BNHBVczFrOFd2OGNhT295aDl0WW9veHZUcGg4VllwbWp4amU2SDRNbmVmMllZSzlvMWM0R0pzQ25vUThUMXFzS2M3NURmdlBrTQ?oc=5",
      "source": "World Construction Network",
      "date": "2026-12-14T16:47:18.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NILVZUdzNfRW9uQXhEbWUzZ0wzamNPS0Fodi04dEk2UFptUWZycXZRTlVFZkcxWHFKbEs3OWhJSDhLaGo4c0RROWNOS20xdkVtbWVpanZMSjlYZURlcHlkRE14M0hMS2Q4VVdZWGtmcGNkOU5ZdG5jV0tJRnBzWjNXVWNIUmNiNzhZRHUwWVA0ejVVLVpMbExLZWFyWXh1LVgza3lSSG0wVEtOR0lEUHhBclpJWEJ0czROQUx3TFUwZw?oc=5",
-     "source": "Construction Week India",
-     "date": "2026-12-15T07:41:24.000Z",
      "summary": ""
     },
     {
@@ -686,17 +693,10 @@
      "summary": ""
     },
     {
-     "title": "NLC India Renewables to Develop 1,000 MW Solar Project",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3c4d2xjUW1iNk5CYnBodWVRUzR3Z2huQ3lLLU1GRFBFUUZ4VGloLWEtM3hqelhoeWE5Skw4SWMwcDBCX3lxbldJM1FvV3BIM003N2tDTUlCOTg5d0JNeTdRX0FjeXRpb0FWNVRuUEV6Z0tBdVZoMTB5blNqLUY5MjI0VEE0LWVtUEd6QnZJTUNmLXJWLWJic2RVNUhGQWVlSDBDb2xHZW9ZYjJzZzl1U3RJREh0c3JkcHRJMklxUXpQWlJsME41SFJfUE4yT1Z5RUIzcjlNQ2h4UQ?oc=5",
-     "source": "Construction World",
-     "date": "2026-12-15T08:23:06.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Greenko begins construction of its 1.6 GW pumped storage project in Karnataka",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMjhFUFo0bVJLOTVyUjFpNzF0Q0x3TG01LV9xWUkwMW5Mb0hxeWRVVWM0c3h3bFJCdGRrX3phRVB0bnJOdmFtV3UzN3BzWW5NbzBHWlBUNzc5WEQ1RGVDSUh6R2ZkTTNpazRHYzdLQkF3LVFBQVFZVEJkcC1uWDllMU5QV091RTlGNm1ZVUlCQW1idnFReWxXY1I5bXlWQmNudHVpMGQyWlE5aFRBd05RY2EteDExYzh1SjF3Q1k5TTQ?oc=5",
-     "source": "pv magazine India",
-     "date": "2026-12-14T06:37:25.000Z",
+     "title": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NILVZUdzNfRW9uQXhEbWUzZ0wzamNPS0Fodi04dEk2UFptUWZycXZRTlVFZkcxWHFKbEs3OWhJSDhLaGo4c0RROWNOS20xdkVtbWVpanZMSjlYZURlcHlkRE14M0hMS2Q4VVdZWGtmcGNkOU5ZdG5jV0tJRnBzWjNXVWNIUmNiNzhZRHUwWVA0ejVVLVpMbExLZWFyWXh1LVgza3lSSG0wVEtOR0lEUHhBclpJWEJ0czROQUx3TFUwZw?oc=5",
+     "source": "Construction Week India",
+     "date": "2026-12-15T07:41:24.000Z",
      "summary": ""
     }
    ]
@@ -707,10 +707,31 @@
    "focus": true,
    "items": [
     {
+     "title": "How DHL & Sinotrans are Moving China's Overseas Projects",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2lhc1U1MTRvNFdnZ2VfZzVOMi00MFpVTDRTSW9NV2RYbU1OVHhNMlVBaEtROWFMaFB5Z0o3SjlaNzQ4S3N5MHlCRDd0Z01BaEJNVlBXb3Y1a0wxVWEtLUJsbHdBMkdHbV9uNV9TU25BWVVHN3YzOEhzUWFrcXI2Zk9DekNrWkFZNlhLSU8yYkM0azF1X0Z5V3ZnVThhaEpZazhOb3pnYk0?oc=5",
+     "source": "Supply Chain Digital",
+     "date": "2026-12-15T11:42:32.000Z",
+     "summary": ""
+    },
+    {
+     "title": "India's Proposed 17% US Tariff Is Below Key Asian Rivals",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aUDEwcFlqSmY3WmQ5ZWRsUFRhYV9leWxDTTZ0NDdsbkRMM2ZjbGh2bFdhWW5xSF9DNVY0RDdKem9iZWhDRzd6MU1hR09YdDVXTGhEanhKV1FiWVdHSlhVME5VQUF6UVpkSVNwZzdYTkRMaFBXZms3TExyN3A?oc=5",
+     "source": "Multibagg AI",
+     "date": "2026-12-15T05:16:26.000Z",
+     "summary": ""
+    },
+    {
      "title": "India-US Trade Deal: Can Modi And Trump Build A New Economic Front Against China?",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVJwQ3NLdTRrUEx5cEpwYThsZVhsVGJnOTJicklBbTZhWmVCRlphMURWV2VpN3RKOGhRaWFUX05Rc0JiRzNET0RtWU5CZkhMMm11dzBUeWhHMUM4M2tFYWVpUGcteF85YXdUajlHNGU4aGF3MzZJQzE3ejFfMU9nYU1JXzEzNXhJdUhmaFRsbExoXzlKdGJycHV5N2pySGU1Wmg0R0NZaEpMLU9OZ0hjam1heVRGNmNfVGRUQ0dPUk44RkhYZi1tbmxySE_SAdIBQVVfeXFMTmRjR1N0REQ1MmQyR1hHV0lMaTZjMjRWN0JaWWVQZGJsODA4ZURMYy12QmVGWE5URkQ4cWlESzYyZ0ZJTUpxal9OazFpY3dBbmFXSTRLTTR4cEhON3k1QWc2M0ZLXzRIbXJvYzFua1UwTU10Skg0TGF5bmI5QndLZU50NjdMRDd6QkxDQ3hDQzlTNG8xZDQ1TS1CNlUwSnVGdldWMkNxbFBZWmVfRDNZX3ozbFpUNDFTUjMybTFVNTZJdGM5SmU1NHlUX0RuWGk4YjFB?oc=5",
      "source": "News18",
      "date": "2026-12-15T00:45:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "India and US announce trade deal easing access for Indian exports",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnpiQlZPbnp4T2Uxdjg5RzI0Y09ON2o4VUVRU0p4VVlFelozNXMzLTgyYjE5bnFnN1NyWnRUOEtKLWRNZzE2bFhjVnhPMU9vaFM1X3hPU2VJQVBrQTZjbmdRS2plaE05TUMxRmtTMWRVb29WVHlVRDlKT2RaUjFTcEk4ZXJKVnl3REttU2RsYkdYcEZhRGJwRTQ5MGhzVHc?oc=5",
+     "source": "Deshsanchar",
+     "date": "2026-12-15T02:10:18.000Z",
      "summary": ""
     },
     {
@@ -724,7 +745,14 @@
      "title": "A Sword and A Shield Bangladesh Has Never Picked Up!",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTFV5b2FWVEJYRnh6M21FMDZjVmlKOXhVMzhWSXlyVmF0UVlKdVllc3NWeEh3VVMzZXJISnI4VmI0MERKRDY3SllFMnFpYTA4bFhnNjI4R1M0ZndaNFlaWGdEQlNhM1ZXWjlPc2EyTGRYV1NUOUpuTUdtS0pYUHc3WFhKU01SNERQQ1FadnNBcFRJMzQ?oc=5",
      "source": "https://dailyasianage.com/",
-     "date": "2026-12-15T00:53:56.000Z",
+     "date": "2026-12-15T06:53:56.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Explained: Why India is taxing imported Chinese paper and rubber",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTEV0UXhFVE1tLXZJN09IU0t0cUtmVkQ5dzFyYkJ4NG1aZDF0c0tzRVA5bWZ0TENJd1I1UnozQnpjQkQwYzhua2VVWHlabmhIVkZFTTVxVU9BOGhYYjB0a1o0eGFLbUY4c1lNdkZINm1tVzlLMmdDT3hhMWhSX2Y5VXc0a3dZcmJhc1U5MHpwQjQ4YVhzTTFRNzJVcnZvaWluWlBFSVpVOTRHMEdNLUtZUW9TQllydGvSAbwBQVVfeXFMUHBUR3RWRTVoeFVHUjFuS1pYdVp4RWtHZzV0SF9ucHBEMUxtbG55Z1NfQW1SdnVEMHBoMEppTDJQaUxpOURXbTEtNmZOWk1LcW42djY3RXgyYXNXU2lBcXRoRFpBUEVvUjBuVV9aNVpYYm93ZndoVlN4VzVjZWFNajZUR1R1eVVvb0tMT2dEVlVKMncyNG9JMV9MM1kyMGRVNEY1SjAxU0tQOGtDN3RESlR0d19XTmhQYXJpOWo?oc=5",
+     "source": "Mathrubhumi English",
+     "date": "2026-12-15T07:26:49.000Z",
      "summary": ""
     }
    ]
@@ -735,8 +763,15 @@
    "focus": true,
    "items": [
     {
-     "title": "Mumbai’s elderly residents face anxiety, health concerns and emotional distress as redevelopment forces t",
-     "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOZWR2UzFvTW5PSlhNTGpzeUY4cklQak5mREVqakRvUEQ4bm40Zk5vRXIyYkE1NVJfYk1EX21QdklqdV9hQ1VDQ3QtQnlwMVJYWjVnX2x4ZjZZczhUSC14X3FFZU9WUGhpcFJvNkhWXzZRTXJRbVBwTlk0U1JiSndSZk4zRmNBVzA4d01tT2d2V0poSGlSM282VkxGTTNPN19XNmRTMXhmQ0JYbnQzVFhwS0t4NGtGcnNXX3N4WWFGc1diOGx5Vm12RXczQjZORmE1OF9RR0RYWUZrSVV4WjVmWUlaaVotYVJPVWdaZk9DeDllV003ZXpUMldtdU9YbERQZEwzUDY1dEZQSGQ3U0pJZmNqNnpoWU5XOUl1R0NJWlltenQtZ0xjb19YRlFnV2xTWThCSWlMcWhrRllBZ2hXU2pocVhncGhiUDBXWUtLb0NCYVkyMGRIRm50b0JJUWNmWFhvcW93WkQwdHplb3lpQl83ZThGT2hIdXlmZjJJeUsyM3RGeVNWbVY3Z3Noalo5dkFKVzZnT2ktSFYtQ0pVSW9ndEZqekpzQVpmeE1wRXI5UDlFbzJtMFFSQnRDYng3RXhFNGV30gHLA0FVX3lxTE5mcHoxNTlQSHFtR04wU2E1amZZNlh5Z0MwQVo0cXh2RVp1NU8tbUlUVGtxOVQxT011RlBtaEYxQWZYb3FGcXpySkJ3cWhUM3A2UC1uSjdTYjVvbnpJbXN0MGRkR2JMSzJXNF9FLTFtU3lRWWNsY3RVT2NmeklqWW44SmRGci1EZEV6Rkt1TldfVHJteTNhRzM1X3pURDV6WnQ3WkZlSC1vS1lNMmxfMVg5ZUtWMUM4MWxFc182QkJmcUlzY2hWeS1pSk82cElaQ0JqaDRRbXJOSWlacEh2UDMzS3dRNndRWG1yZ0lRRkxDcXNmeDdPVllFbndCMlBLQUpwczdsaWVkMFJINTNVYXo5ZXhOa2xvR2FxdkpDSWVVWFlUWVZ5ZXZydmZkZTdva1RMU200b2ZWZFNCSWgwMldtRXMtd0txV2EwRjFPZjdUR3J4bWVyaEtUY0lsbXJvSTJhVkRXNmtTcVRUQ0RlRWxuV0hoejJ3TnNiN2NxRnI2Mk9JaUJUTXc3V0MtSlVqdWMyU290dldpM25LTVJWMmhJQzdvNTAtMDJuZ2VfNC00XzU0SzVvRE93RHJXOGJFb05oUzRyN0Y1bnJzVQ?oc=5",
+     "title": "Mumbai: Worli's Atria Mall faces BMC action over unauthorised terrace development",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWJPWmRlSkdxbDNienRPN2VrRUVtNmFqdjFNMGtKQVFIclZ0SXEyY2FGb2FueVZyYUpXN2JjaERqTnNSajlCX0FhT0U3VU9aUVRBengyWmd5U0dReXVtNkU2SE1aWFNDNUdTaGVmZVdodjFueWlldEpNVmRjeHR6N3o4ZFhrTjZVemNIY01oUENDcV8tSFlvUGZEMDRUYTZDQks5bXVLRXB3Tl9oQWRaREhoYThQZUpZYnNsWW5hRWFDczYtNlE?oc=5",
+     "source": "Mid-Day",
+     "date": "2026-12-15T08:32:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Why elders don’t feel at home with idea of redevelopment",
+     "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOZWR2UzFvTW5PSlhNTGpzeUY4cklQak5mREVqakRvUEQ4bm40Zk5vRXIyYkE1NVJfYk1EX21QdklqdV9hQ1VDQ3QtQnlwMVJYWjVnX2x4ZjZZczhUSC14X3FFZU9WUGhpcFJvNkhWXzZRTXJRbVBwTlk0U1JiSndSZk4zRmNBVzA4d01tT2d2V0poSGlSM282VkxGTTNPN19XNmRTMXhmQ0JYbnQzVFhwS0t4NGtGcnNXX3N4WWFGc1diOGx5Vm12RXczQjZORmE1OF9RR0RYWUZrSVV4WjVmWUlaaVotYVJPVWdaZk9DeDllV003ZXpUMldtdU9YbERQZEwzUDY1dEZQSGQ3U0pJZmNqNnpoWU5XOUl1R0NJWlltenQtZ0xjb19YRlFnV2xTWThCSWlMcWhrRllBZ2hXU2pocVhncGhiUDBXWUtLb0NCYVkyMGRIRm50b0JJUWNmWFhvcW93WkQwdHplb3lpQl83ZThGT2hIdXlmZjJJeUsyM3RGeVNWbVY3Z3Noalo5dkFKVzZnT2ktSFYtQ0pVSW9ndEZqekpzQVpmeE1wRXI5UDlFbzJtMFFSQnRDYng3RXhFNGV3?oc=5",
      "source": "The Times of India",
      "date": "2026-12-15T09:03:00.000Z",
      "summary": ""
@@ -756,10 +791,10 @@
      "summary": ""
     },
     {
-     "title": "BMC proposes 13.73% hike to contractor tackling water leakage in Kandivali | Mumbai news",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUkRLZzg1MjZCaUpFdEI3U3QxLWs2Rng0eXBxQ2RkeW9obWtfR1ZiWjlYRmQ3dFZsZktFN3RjSkE5S0pxdFByUmhtc1VsMjNWendjU3UtcmNibnItOTRUYjNkcVZudWlWZDV5YnVyckd5Z2lxaWg1a0dfUWJrLWhYS0ppQzRUdjkwU00zUFF4b2M1eUFJWEUwaUpnWk0xaTFWZkdMNk9adHF4NG9TVG1BbTVubUlkZFdhM3FQQkF5QUhXak1FRnZJS2MxVm5oWFVCc21vZ1hWYzhHM2dy0gHiAUFVX3lxTFBxSGpwckZKYXJzQTVlQ1F5QlRrV1E2X0U2cE0xZFhtS1pneXJZS25PZl9LTGd2akZVcXVWRnRNc3lXTnp5RlJ2M2dheFpZYkdJMjJUclkwVFRlUTQyNEptQ2QxWllZa2N2RnZHZ3JUVW1XMG9ZOWg0aW56U1gxQ29zNnVVaGVWMVE2SkFZYjBrZ1pRdlV3dzkyOGZZVEw2LUozSHV0eHQxZVYwdy1rbUI0RllrZy0tYkc5UzdHZ3pfZ2hIR18wd3lZNWRBd1JHV3YtYW9Velk5aW5aRlpDc09ZVnc?oc=5",
-     "source": "Hindustan Times",
-     "date": "2026-12-15T02:03:30.000Z",
+     "title": "Redevelopment displaces older Mumbai residents from familiar homes and routines",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkx4VGlQWkZTZEpyVGhmem43YVF2dXBLMGoxckFiR2hETlUybXc3TV9vcUZKb1RrWmlEbEFEOHMwSjRmcnZNX09BbTN6UDV0RDR2OE5MWFVGYlZTamoyc2VSMk1iZi1ZTV9VRERTZEFuRjh2UkZ6ZVQwWjlJa1d6Vk5MMVllSjV5TlVLY0dmTWdUWXlNS1RHMzEyU0lNZENRZlpv?oc=5",
+     "source": "NYOOOZ",
+     "date": "2026-12-15T11:05:03.000Z",
      "summary": ""
     },
     {
@@ -770,27 +805,6 @@
      "summary": ""
     },
     {
-     "title": "Mumbai Water Cut: 24-Hour Supply Shutdown In Kurla, Saki Naka, Powai From December 15",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWY3V0E1WHBTUk9oWG1RRDRZbHJHOXRxTWVUc2JJM09LQnVwei1UWjJKQVZkQ0Q3YXc2LXJ2aUlMaU9LWE1mMTJjNjVxTHhVaklSdWVFbHE5VWkwVmFBOHRsQWRRYnRISHgwaXBtRHZHUWYzX2NXeHludndmTzk3OUJSblYtSjk1SzhOT3JjLXlGcjhpZjZyekRVeENPbzBGMDE3OTFDS0hGVWU0YkNVdnd6WW9HVUMtc3daN0lMNDRkQzVZYkhlek04MjNjMTI5cTBTXzZnQjAtaEnSAeABQVVfeXFMT0lWWk01em5UdGJFRlE3Z05xcWNrY2h6X1c4aU9jN1lSMGx3c0h6bzJxUGVoTUFsSi14U1BIVXBPd25wZ2pMZVJQazdpaE9fbEZBNVFIMTJCWlFrU0YxZzVJNUVaY18tWUp4Vjhtd3Vxd1BXU3ZNYWtnSXZiTVptbEE0d2JZNTdyaDVuZlRvSUZ2d3ZZbXFrRXk2YXNrcVJLSXpWejREdWNGVnBPMkFrdVNxRzJZcS0zdElhV2VVWkVfc0FyZExIWkctelY5MFBMY0xLVk5Na0gybjN6SjlDU2o?oc=5",
-     "source": "News18",
-     "date": "2026-12-15T04:59:07.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Sayaji Realty Establishes Dedicated Navi Mumbai Base with New 4,400 Sq. Ft Office",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN25kZFYwTjZybmYyb2tpeXU5MUVLLWdHM0xLanFBWTdoTC10Rk9JYjlLUjBPOTQzTkQtMEVlZkJZZjdaOE02REloWE1LMW1tTkRYWFZNTU4tdU1Sa0I0eU9xSlp2cFU4WXNPRlFERU9WS3hOQ0IxaTR3N2o0ZXR5blVMUEF2Q3hpdW9LdXk0ZGZKNTg4dnNRVWlFWmdGXzFySlQ0SWVQbnpiWVp3aUlPeEtnajZTUUJ5WG4yNl9XRjBFWmhkNXV5cHd2TQ?oc=5",
-     "source": "ANI News",
-     "date": "2026-12-15T08:51:48.000Z",
-     "summary": ""
-    },
-    {
-     "title": "MHADA unveils master plan for 3,410-home Abhyudaya Nagar redevelopment in Mumbai",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTVyVXFrT1g0NV9vREFldWpZenNpb01JU0M4a2JVSENLdGFuQmdXMjlrbWpRVlpGR3RadEZyS05CVUU3UFNZY04ycUJRZndEaDBYLUVnelVrRk5XMkQ2Y3N2bHEwOHVlRjUzSFIxZGh4RElHU2VaZDZDWkNtdmVucW5oaHJnQ2tENVBmZ0ZlWEVuOUpWZk9XdktMNUpHM2M2TWVGQUtwZXRhemZKaHlBWWYxOTlyTkJfUkdkUk1yOU4?oc=5",
-     "source": "The Realty Today",
-     "date": "2026-12-14T13:10:49.000Z",
-     "summary": ""
-    },
-    {
      "title": "Gold Rate Today In Maharashtra, December 15: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Thane, Nashik, Nagpur And Other Cities",
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcUNLclA5bUgwRVA4WmNmQ0RJSnhPMWcwWTZUdmZySW5VRjh6UHdMLWdsWlFvU3BsUTBscXVIWmlsaGdtbWliaHpjNlh2YzRkdHE2TU11dktLMndqOHNtZ3pvb3FYNDQyZHZ5eng2M3dldkZ1Yjh3cEREcXpNLXBFN0s3aGJnZDYxdjRPeVlJaFduU1FTeDBORXpxMVpxeGxMVXlnUDRtQjdUYm5oTld3QzhHQ1dLZDhtamM2WjZ2OW90VUwzWGMydDRhSDF3b1IwUHhvSjJJOFNwOGVWMDJkTVdabGJJMEtOeXdweXV1R2hjR1V4eHVKdEVrVTQ4WnZOM2fSAYoCQVVfeXFMUDFfaUhQazR0aGR3WENBcTV2WlcyRVNaR09oQ1NGYVlPTFRzWVJCVk82Tk9oaTYxVVd3OFVNbTlLeW5VcGd2cXFvRUVGOFFuQVpXQXo5dW05NGNxYy1Fc1FQR20wU0xzMGhDQVEzbFBrSThKNHlRdkF4VERvQnk4YWpPMWd1NEhURVo3clgzZ3JEYXZQTU9lTWszNm54eU9fOEc2UnRILThpLXp3VFFQNkV2UkZtbUpPU3kxUnk0T3Q2cUo4YlBKMlc1RmJSZkhPeXh0UFVwcHQxQXp0R2FTN2RTZ2lkdElKNVgyNkZldnpZRFc0eTZYTjZQa2NyRFVzd3ItN05pNlBneUE?oc=5",
      "source": "NDTV Profit",
@@ -798,10 +812,24 @@
      "summary": ""
     },
     {
-     "title": "Mumbai Mahalaxmi cable-stayed flyover reaches 75% completion, BMC targets March 2027 opening",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzZ5aXl5NEFJN3N0cldyRU1IUXNManJDY1lISm9mRVpKV1ozTmM3bGdmRlVYTDdWN1BZTE95MFFBZklJZ1J3cnhISUoxaDRxdW93RGEzcGZyck1XZDhmTXhJOVdRbVYycm5GZko1TVdpcndSajhPV3RNeTByYkMyNWx0VFNDMk1zcjNuSVNaLWhoWDNhdUk4anQ1NTJVLW55b21HcDRwMXZwZkh4c0NtTURYaUFMVGxlN1VnblRTdDdfaWlnQVN4Uy16Ry1qQkszNDljVkFVWTF3ZDQ?oc=5",
+     "title": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSG9qTVF5SjFyOEdwb1FQdENVdEdGTzdxZGZGZVJPc204UGJSSjJCb1UwLTVxcHRYNVNKX1d1QXYzMGpsX18yejZHMUpSbmF4QzFxSGEtSTJtZ0M4VkhMSmw5cVBlOEV0cDNpX0lJNV9GY1V3S01ZUXZjcGtQeGsxaGZkZzdfY00yVjlMWmQzakxERGgwRzc2Sm10QUY3YzhINEstMENFVGxveWVoSWJPVXNKMExSNGpES1RXcmRBOGFnbEUxakVuXzFXN056ZHpNbVdsODZpV0pBNXJMLU5zTF9BUXFSTE0tM3c?oc=5",
      "source": "PropNewsTime",
-     "date": "2026-12-14T14:31:28.000Z",
+     "date": "2026-12-15T11:15:40.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Mumbai Water Cut: 24-Hour Supply Shutdown In Kurla, Saki Naka, Powai From December 15",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWY3V0E1WHBTUk9oWG1RRDRZbHJHOXRxTWVUc2JJM09LQnVwei1UWjJKQVZkQ0Q3YXc2LXJ2aUlMaU9LWE1mMTJjNjVxTHhVaklSdWVFbHE5VWkwVmFBOHRsQWRRYnRISHgwaXBtRHZHUWYzX2NXeHludndmTzk3OUJSblYtSjk1SzhOT3JjLXlGcjhpZjZyekRVeENPbzBGMDE3OTFDS0hGVWU0YkNVdnd6WW9HVUMtc3daN0lMNDRkQzVZYkhlek04MjNjMTI5cTBTXzZnQjAtaEnSAeABQVVfeXFMT0lWWk01em5UdGJFRlE3Z05xcWNrY2h6X1c4aU9jN1lSMGx3c0h6bzJxUGVoTUFsSi14U1BIVXBPd25wZ2pMZVJQazdpaE9fbEZBNVFIMTJCWlFrU0YxZzVJNUVaY18tWUp4Vjhtd3Vxd1BXU3ZNYWtnSXZiTVptbEE0d2JZNTdyaDVuZlRvSUZ2d3ZZbXFrRXk2YXNrcVJLSXpWejREdWNGVnBPMkFrdVNxRzJZcS0zdElhV2VVWkVfc0FyZExIWkctelY5MFBMY0xLVk5Na0gybjN6SjlDU2o?oc=5",
+     "source": "News18",
+     "date": "2026-12-15T04:59:07.000Z",
+     "summary": ""
+    },
+    {
+     "title": "BMC to hold Tree Authority meeting without mandatory independent experts",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1RGYkVBa2tVbmxhalRMemFHT3Uyd3gwWjRXTFJKX0lkTEo4ZHJCVWsxc1NtRmtCd2M1bDYxUG4tSml0Z3c2N0pmQmgzMmUxOE8xX1JDQ0ctbmZEQnVZSXB0RWdSRkhhQlZlRWJROWdJZmlBWkxSbGpjbDJXWHA2VklLSnFfQWVfeHJhNmlnN18yTDBFcFRKSExlTFFUZENpdmhTZDN5ZUk0OEFkdDRuUS10U1BUaFk?oc=5",
+     "source": "Mumbai Mirror",
+     "date": "2026-12-14T22:30:00.000Z",
      "summary": ""
     }
    ]
@@ -812,6 +840,27 @@
    "focus": true,
    "items": [
     {
+     "title": "Saudi Arabia’s PIF taps 18 fund managers to boost real estate investment",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXViRzgwbGV2OE9GQmNBRDJwdzF3N2h5SzR6Uy03LWRoMTRnRHhleWZMSkhWTmw0dFQtUTM1RFRWeTlxRlpma2lEZ1JPYXh2eXdOYm8xeGNESW5hYTNDUEcwYXUzNVNOV2tkRDQzOEwyU3k5Qms3TTRjMlFheWZkWXgyV1BWb1AwLVhzRWc3NmlfUzVsS3Z0bHJrX2VqUUxZdGtic184T3JVY1JvZHNCcDhubERRdw?oc=5",
+     "source": "Construction Week Online",
+     "date": "2026-12-15T12:15:18.000Z",
+     "summary": ""
+    },
+    {
+     "title": "WEBINAR: Saudi gigaprojects – investment priorities, project opportunities and 2027 outlook",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3MklZc1NnUzZuQzRXUmM2VkIzbURUUm9xeWs3azcyZWlCeHRrZjkyNUZUbWlJb0FtY1BOS1Znc2JYR2ZHY0dQV3l0VTBoa3pJZ3NQSDJ6WmdEWWFfU0tXOTc4eEhfYWV6TkctanowdWUyUzA?oc=5",
+     "source": "MEED",
+     "date": "2026-12-15T09:48:59.000Z",
+     "summary": ""
+    },
+    {
+     "title": "featurednews Archives | Page 733 of 733",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Tak9LYlQ5eFVoS0lKOXRTZmtBb1JlNGtIaWV5c29ISVhZa2VPWWNFdm4yRTI2NmxsclBkM3VuY0tENnQ1RWJaRGJwZVZvZUFwaG1qWW1jSkVkLXNiaDlCeXY5WTlkeXBCVl9J?oc=5",
+     "source": "Middle East Construction News",
+     "date": "2026-12-15T11:23:15.000Z",
+     "summary": ""
+    },
+    {
      "title": "New UAE Pipeline Bypassing Hormuz Now 50% Complete, ADNOC CEO Says",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZEFoazJIRm1LNlRxaVRpSDhRN0wxOVFvYkpIMTl3Q0Y5RUlUaWVKTXd6QzNmaHgycVFIczcxN3VSbmMtWUd4MnhXT2pZb3BwQ3RCSzJkY0JzbFk1bm16TnlpZDZoOXp5cDlGNGlQRmtnU08yTEU5cmlOZm5HVjAzYmdMVXRQck9sRVcxTC1YcmFMbFlJSUJVYngzVQ?oc=5",
      "source": "EnergyNow.com",
@@ -819,10 +868,10 @@
      "summary": ""
     },
     {
-     "title": "Crane Construction Software: Proven on 132 Projects, Now an Award Winner",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95NTNYLVl6QjNwU3NtTFZVLUVrRlo1Um9feGMwV29TZTkzb1RtZ0NOcGtSTlh0UlBKdFBmRXVOYzFNeHhFenFwUmcwUTlZYnpOOUw0VkR3bWZoZEZ2WXdYa082V21Hc0NKS3Nvd3lPTU1VT3oy?oc=5",
-     "source": "Construction Business News Middle East",
-     "date": "2026-12-15T06:31:04.000Z",
+     "title": "Ras Laffan LNG Repairs: $26bn Qatar Infrastructure Recovery Advances as 11 Production Trains Restart",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMGlYM0c0TUEzUDAyU29uOWNBV0x4WlhkTEVLcGtmdU9NNzFscjlIR2w4Q25jNDBJcHlvNzY5aFFtaTBUMWNhTWpQdDF0N1dEVDFRNzhJeENuYk43cTNka190ZnJPbi1VYW0zQTAzaEpIWkNXb01ZZHA3WTc2WnlPM0dDb0Z2NnRkQ1cxeVlyd1VIbEhjN1RnNmRjS29DVE5fcDg0WFYyNVJJR1JuT19pMjhaVGVIM1B5Sm9xVWZ6azJDRnZ6Z1Q5ZjRUdTVsblFEUUE?oc=5",
+     "source": "Construction Review",
+     "date": "2026-12-15T12:40:33.000Z",
      "summary": ""
     },
     {
@@ -833,17 +882,10 @@
      "summary": ""
     },
     {
-     "title": "Saudi Arabia opens first stadium for 2034 FIFA World Cup",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWJMZW9vMzAyNHprX2xJN21KZ1NjU0EySXNXMDVJNlFaYzcxSFN6WnVWbk1yeXR5SEdobmNvbGg3N0x1Y194Z25Hd2FwTE1aLThSRFRqUjVlaHNXVWFES2RMcDRQYjF5VXpMeWFDa1ZPZ1h4ZENLazdrZ1RlaHNxNnY1NUwyZC1zUXhpZHlfakZuM3VmcHY0OERDcnRqdDlyeGc?oc=5",
-     "source": "Construction Week Online",
-     "date": "2026-12-14T05:58:52.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Mubbadrah AI Data Center: US$3bn Project Advances",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHJVM1k5U2NmejFSVzZRQjBnX1p5MmNNMXo1dnBETk9Sei15MmZjaEZtNzlXUUh6VXRYZ1RjOGUwRE8yaXo4Y1A5MzJXR1Zic1RWa1ViRnVwQ25Oem5Id1pyb0RtUEU3WUQ5MFR1YVFTNmEzUXhoOElCZkdXbFcwSEZsOEhDYnFOVlJ2T3VzQ1NScUU5eGNBT3JxNEo2TXVibVR4SzVwZ2FoR2VNaGdpYVJGN0dpS21sYlcybERxNXFIZW9QQlhkWXc5SQ?oc=5",
-     "source": "Construction Review",
-     "date": "2026-12-14T16:26:34.000Z",
+     "title": "Pharma United advances 2,500 sqm cleanroom project in Saudi Arabia",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0F1bkVoR0tield3czJ0SVduYXFfb1NnVVlURVVoN2tlQTJHWFMyUU5QZlVaWHI4bnd1Tm1PQkNHNDNLVmN3bl9mbEE3TVFGRG9jbFE0ZmVPV0lUaVdSbjZGamZ6RHp1c3dmNkREZkJLSERySGFURW51eTdKc3dUVkZ4ZHpqLUVFQlJaVmpnMzV0N28?oc=5",
+     "source": "Cleanroom Technology",
+     "date": "2026-12-15T12:39:11.000Z",
      "summary": ""
     },
     {
@@ -861,20 +903,6 @@
      "summary": ""
     },
     {
-     "title": "IMPACT46 leads Series A round for Saudi Arabia's Hazen.ai",
-     "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8wejRGaXdsaWpUVUVjRS1wN29PWWs0bVlPam5ESDViRjJGenRZRUxDcXBRdWdyMWxCem9MUEJOWQ?oc=5",
-     "source": "jawlah.co",
-     "date": "2026-12-14T12:54:16.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Saudi Arabia’s US$1 Trillion Infrastructure Opportunity",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWxBcW9yd1daUlQ3QkxWWFZZWEt1bXBsWngwVjNObkZLQ0xxRmZlaGh0Vk1yN2s1QU5kLXhYNG1BTmFrRTV1T0l6Z2NiREItYndaUkFhdzZwMHRLdGd0N3Q1c2EwQlJUV3JCcV9jUlU4Z09Jd3I0N2pJbjdDNUd1dFQwU2JLYlYySTlRbQ?oc=5",
-     "source": "Australia Saudi Business Forum",
-     "date": "2026-12-14T11:22:47.000Z",
-     "summary": ""
-    },
-    {
      "title": "Saudi Arabia Opens a New Building Permit Route for Projects of 20 Homes or More",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnS1EwVGRBb191UmNJZ2xvZDl1d0xEbkRBVXFGLXJyenBHc0JLUXBzRzloS1ZGelJYRTgydk5nN01hWkF6NmFNYjRRSS1ORWlsajEyWHBDaVJKVmR1Y2xYREkwS0FjTDFDUHBVR1Q2cUI1cTE5R195WQ?oc=5",
      "source": "https://houseofsaud.com/",
@@ -889,6 +917,13 @@
    "focus": true,
    "items": [
     {
+     "title": "Scatec starts building USD 121m battery storage project in South Africa",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRlFBenJ4ampBdk9QMVYybHhJS0twQmwtOEZfb3ZjalZmcnM2SzRjWGhBeEFKV2lqSG9pS1VtYklRT1c3bDZhb0lmSEY2VUxJSHliMzF0ZDJ4QlVXRDJQNjZnQXhiU1ZEWVE?oc=5",
+     "source": "EnergyWatch",
+     "date": "2026-12-15T06:45:00.000Z",
+     "summary": ""
+    },
+    {
      "title": "Scatec begins construction of 492 MWh BESS project in South Africa",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSzJTUXFqZTc3eHdSV2xxbVFYNUs0MVQ2UWZLMmJ4Y0huTGluZEpoMFJxTlVXcmQ1NHYwTUU4Q2g1SEliSnVHeTREZ1pzaFg3TWFJTWZVUEN6RGU5Z0ltTFpRcG9HY0N4THVoZm9BeUpfTXExNk1XWmlsY1hxU2VBaXZWRk1sWGpzTVBrZ0FaRlJZMmVOaFpETWhFMHI3d3RULXRzMjk2dmFLUQ?oc=5",
      "source": "Renewable Watch",
@@ -896,10 +931,10 @@
      "summary": ""
     },
     {
-     "title": "Scatec starts building USD 121m battery storage project in South Africa",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRlFBenJ4ampBdk9QMVYybHhJS0twQmwtOEZfb3ZjalZmcnM2SzRjWGhBeEFKV2lqSG9pS1VtYklRT1c3bDZhb0lmSEY2VUxJSHliMzF0ZDJ4QlVXRDJQNjZnQXhiU1ZEWVE?oc=5",
-     "source": "EnergyWatch",
-     "date": "2026-12-15T06:45:00.000Z",
+     "title": "Mahatransco wins four national awards for corporate communication",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3dKMlV0ZGpEMXNxbjZuQTZ1cTN3czJVQ214WV80OVZOX0Q3MENFUFJzS2prR2JlWmw5Y2RUVk9QTDBXVXRSbElCVWVQY090eXJvQi1jeXNGT1lnSVNzSG1Fb1BTWV9xYXJDeUVJVmJBbU4za1c0UzF6bzFYZ25Sd3BaSjF2aVo0cWx2cVpDT1d5azBQazh1NFRRQlR0SXJRS3ZvOWE0OHB1Tkx5NFJnTUFXTmdpQW9LbXdEd2hGQUpjVEp4MVcwVGtpZ1DSAdIBQVVfeXFMTktjNEFXRUtNaTJodlZDOHgzYjZMczBmUUhLTVg2NFAxeV9sRUN0dDJ5SGJtSE91Y0NDdGlObWpQNURQRDlSUG5jYUtSZnNELTJmLTdPLVhmNkdOMzN2bUhhTkx1OE5lN1RuaTUyNkhvOU1EUjVERlFJRExMd1ZpQU5DbnI5aWZlc2c2Yjd0QlI4UUNKbm4tWWpKUGJ6RWhjZ0p3OVVSeURyZlFQTnRXc3d0dEhJV21wRXVIVGFUV0c0dVk2Z05QcWhWVEdFNjMtYTlR?oc=5",
+     "source": "ET Government",
+     "date": "2026-12-14T14:33:32.000Z",
      "summary": ""
     },
     {
@@ -945,13 +980,6 @@
      "summary": ""
     },
     {
-     "title": "(Hello Africa) Beyond infrastructure, Chinese-built port project transforms careers in Tanzania",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5od1FqdUYtSHZlWExraU42UGRmWTFCeEVyRWNJaHhpLWdqblIwb3k4LUw0OElER2dvTXJCSndLZHVTeWdsRlRDZG5URl9zOU0zd09uV3Q3aFFaTmpOYVZiaFg5cnBkT2hRdG1NZnQwcGowSW5tUzgyQ0tIR1Q?oc=5",
-     "source": "Xinhua",
-     "date": "2026-12-12T12:55:16.000Z",
-     "summary": ""
-    },
-    {
      "title": "Sport Infrastructure in Africa: 29 Leaders from Sport, Finance and Infrastructure Back a New Model to End Africa’s Era of “White Elephant” Empty Stadiums",
      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLVUwTk5iS2RBTk9KenQxcDVVQW5UUGpfX1M3cjdhTTNzNmtRR2ZQT1RpSVR0TzdIQ0ZDaEhaR3BWV1NxLXRhUE1UTEVab0wzRGF0WV9EdHNDazR0MEVLZEZuanFOS2pYOUYydnNpOUtxbk5LMHNRZ0V5NENsbEUxWlJUbXZEUmk0S1k5NVdFVjRXVGJnN3pSb096WWxLWVlIRm42Vk5CMEhLTnp0aFIwWHRLUndDN0RFODVCbUk4cThkb1BTbE5fYUFVS1gyLTNkMWl3T1JfS1BXTFltQlRfX24xalAtNnZqNDJVSDEtQ0o0YWI2eTV3ZEgzcnJ6M2E5OVE4a1I3QWlKM3d6cU1BZ1JuZGlGazN3OUF6X1JB?oc=5",
      "source": "Infrastructure News",
@@ -966,24 +994,31 @@
    "focus": true,
    "items": [
     {
+     "title": "Construction Starts Halve as Housing Market Holds Industry Back",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhZRGYwME10UFRkakE0NUpGcUFwdUVzblZGeTMtRFg1VVhFTGVXVEhOd0Y3cDB6dS0xWGJNRkVZVDA3SlZFdEVUalpqcHdGc1ptaldyX2RNd2xpYnlwdk1JOUQzYzN2RXMxS29EWGYzR3JvTlduNDAxcE1RSGU2djhtMzU0Y2JxaXdzT2h4TUowbG1TalE?oc=5",
+     "source": "Roofing Today",
+     "date": "2026-12-15T10:54:52.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Why refurbishment could drive roofing opportunities in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTE54Z2VMaWZTQlR0Zkdwc2JqaWJkX1YxNkZNZVBYcERwQ0dvb3YtcFRHSlVMS0tJMHF0TF9sd0pvVTZrVkFRUFhJX2p4MG84NThLUkJMaUZuUTRDUE9CQWlrM3dkS1A5amVuc0QxbWFKcHo0ejlwVTVmTlN3UjN0d0tJaUhzZ1NSUGp6VUJwVHo2cUtYSWpfVEVIdFRzbGtoS3VV?oc=5",
+     "source": "Builders' Merchants News",
+     "date": "2026-12-15T11:05:25.000Z",
+     "summary": ""
+    },
+    {
+     "title": "NHBC Tables Solution to Andy Burnham’s Council Housing Challenge",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGtXYVVnelBsZkdza1lqcHhkdE5hTEdKWHZmTkE4djA0Q3Qta1RfQXpjVEU5YjJfNEQwVGtzMFNZVFRMSWFsTm1fRDVfUE41WTZhY0FqMDNYc2VhQnlJR2ZWcnB4bjVfTVpYN2Utb0pDc0lKWkFNYXNSSEJXVDlRN0lCZE9pVEt3emNvcU9QYy0zRG9Canc?oc=5",
+     "source": "Roofing Today",
+     "date": "2026-12-15T10:54:51.000Z",
+     "summary": ""
+    },
+    {
      "title": "Cardo Group Completes Acquisition of Family-Run Roofing Contractor",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkpZQWo1bTkxNmJQbGh0NTd1b1M1MDdFZThzR24xVHNhMzFLeWNjanVBLWEtWk1YbUhwU0ZrWmJhVTN4Y1NleFlOeDhVLXJQeXlkNUhJQ1lOb0Jfa1dIS1lPSUVFa1Bja3VXRHMtWG5qOVZrTlMwa1cwQkV1VnJHc014S2RPX0ozYkJVRVJTa21VcENTdlFpMG9R?oc=5",
      "source": "Roofing Today",
      "date": "2026-12-14T17:40:48.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Klober calls for more accessible training to support roofing industry competence",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWdER1BJd3kwVXFONElTUFd5Tl9lRGJRekkzSDAxeURQc0h3NzJqenZjazhOLVZQRjZxekRwQUtBXzhOTFU3T0R2NlVyWjhVeHV5SHZ5VkF5YlI1cThZTTB5Tm1iLWgwb0k1eEpiakhNWEx3STZkcmVyTFktd2lMZU1GemE4TG5Rd0pROUVQTWJ4eGJZdmt4MmJaeE5QdWpJb1JpbHI0dXRST0g4ZHJBLUx5c2tWWGt3VnV0Q01fNlU?oc=5",
-     "source": "Builders' Merchants News",
-     "date": "2026-12-14T17:36:14.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Origin Enterprises Acquires Landscape Architecture Consultancy",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQS1wb1FVMGhGZ1h1R0tlSkpET1BaUWVIV3F6dVlXUDIwRzdJWW56U2pMaEVRMDdNQVdVa3pEU3hBek5UWldmRVlGVEhOQUtRSkt2Rm1YdGFrWkw5N29pd3lzQ1VJUGdocU95bXhRUFFzSDlja1lYQ2sxaG1YVElxQ3JzcE1RcncwTlJFNDc0MDhIUTBB?oc=5",
-     "source": "Roofing Today",
-     "date": "2026-12-14T13:22:50.000Z",
      "summary": ""
     },
     {
@@ -1001,10 +1036,24 @@
      "summary": ""
     },
     {
+     "title": "Klober calls for more accessible training to support roofing industry competence",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWdER1BJd3kwVXFONElTUFd5Tl9lRGJRekkzSDAxeURQc0h3NzJqenZjazhOLVZQRjZxekRwQUtBXzhOTFU3T0R2NlVyWjhVeHV5SHZ5VkF5YlI1cThZTTB5Tm1iLWgwb0k1eEpiakhNWEx3STZkcmVyTFktd2lMZU1GemE4TG5Rd0pROUVQTWJ4eGJZdmt4MmJaeE5QdWpJb1JpbHI0dXRST0g4ZHJBLUx5c2tWWGt3VnV0Q01fNlU?oc=5",
+     "source": "Builders' Merchants News",
+     "date": "2026-12-14T17:36:14.000Z",
+     "summary": ""
+    },
+    {
      "title": "Morgan Sindall Construction completes new ALN School",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzMzSEg5YkZUZW1tS1lDS2JqZVYxanFaUi0xYnlhb2dsOGF5NFNuTW5ZMG0tM2ZmTjhSY0lqRWNPZ1FkZXFQZVF0S09sNm1YNlZNTWRKQm5GOXQtZ3VreW95UUJnaVBCRkZ4QU1mcVpyeDdfbGxueHlUc3lEY0w1VG15MTFCWXdCMnJQZ0YzaGxoV2lqZF9hRnJ5ekl1d0ZxSE5IM0k0X2tiZlNCQUJ1X1hIYkdtcmZiQ09zd2FB?oc=5",
      "source": "Specification Online",
      "date": "2026-12-14T07:12:00.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Origin Enterprises Acquires Landscape Architecture Consultancy",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQS1wb1FVMGhGZ1h1R0tlSkpET1BaUWVIV3F6dVlXUDIwRzdJWW56U2pMaEVRMDdNQVdVa3pEU3hBek5UWldmRVlGVEhOQUtRSkt2Rm1YdGFrWkw5N29pd3lzQ1VJUGdocU95bXhRUFFzSDlja1lYQ2sxaG1YVElxQ3JzcE1RcncwTlJFNDc0MDhIUTBB?oc=5",
+     "source": "Roofing Today",
+     "date": "2026-12-14T13:22:50.000Z",
      "summary": ""
     },
     {
@@ -1183,10 +1232,31 @@
      "summary": ""
     },
     {
+     "title": "Snowflake chief says India can lead enterprise AI shift",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0E5TVZFWWhJdGJsNU83SXRPWi1fcDVnT2RTVkRNZ1lPSTdwa1phNWtiNExEUnoyVzRGMXdkcDZ4bHpoay1oOGU4SThkcHY3N04xd0l3MG51d29HU1c1QzI5UEthZ0hpNzNDYUx3WTBqeGswSnY4S0V4S0F0bTNKQ2M4SGZFRVUzcnNB?oc=5",
+     "source": "IT Brief UK",
+     "date": "2026-12-15T12:25:43.000Z",
+     "summary": ""
+    },
+    {
+     "title": "IIM Mumbai opens admissions for six-month Strategic AI Leadership programme",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSWdod3RnVkxEenA0VFBUb2FtWjdkcGVXZnNsUkZhdmxFd09GM1k0OXlrSmtGdEdUc3psM0JyTE9jSWVkU2xMMk92eldHZ0JjakVMaEtSTTF6NDhlbEZBQy1VSGo3WTdCcDRKdE9FdkxEXzNYWVFFRUhRbFdEc0M4VmsyZ1BKdlNPd25Wc0VYdUk5SXNzOU4tNVF3amlmektCZ0hzbVBVYnJRLXJvV1hPay1xNk50WmU2SExybUtELXhQUjNMZ29fZWt2VlhzbVNyZk12RFdrQ2w2Zw?oc=5",
+     "source": "Education Times",
+     "date": "2026-12-15T07:13:00.000Z",
+     "summary": ""
+    },
+    {
      "title": "Cybersecurity preparedness remains a concern for Indian businesses",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWRwZE1fMzhyQlhPdWNTMHFWNHE4Yk9OWm9IajUzWHYzaEEzT1JhMFZuZG1vaTBSZHRPek04X3A0NW5vcHBsaEJxUXA3eF9aYW13LWplUy1melpaN1BMSExxRXNxTjh6M1QzQW0yZ01BMkp0OVhpdW1wTEFEVC1CNllmOGY5SnBDRVZyOEhUSEhWS0ZydTRTbU15cUF2NnlLMXg5bmZnclRCTS04NVFj?oc=5",
      "source": "Express Computer",
      "date": "2026-12-15T06:49:52.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Best AI Courses in India for Beginners & Professionals",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTdEME1CbVRlN1NuTmlCZWRQb1FBVWVSVU5ZVENRa1EyVnhqUjZYSHN0a0VoZU5VcE1DUENVMlpBVjRtVUJVRlA3WV9tdWJpb1QycjhXTDFsWEFnRFByNmFSS3M2M2c0dm5vaDVPQnlvWVBmUWJ5RURpTW5RVlU3bW1pMW9GNDBETzQ4bjB2aDlxcWlF?oc=5",
+     "source": "Jaro Education",
+     "date": "2026-12-15T09:06:57.000Z",
      "summary": ""
     },
     {
@@ -1204,6 +1274,13 @@
      "summary": ""
     },
     {
+     "title": "Forget Zomato and Blinkit: How Eternal is quietly building an AI business that could dwarf both",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd2ZOZlNkb0hzM0ctZkk0S19JbW5NbkxDWkRjNXdZS05qa1F1MTRvazBNcXBNX1JvTkg2TU44Q1lyS0xReFR6R3drYmVaS1VkSjdRcHhjcEYxREtuN0F1TG1VRnpMODNvS0t2eDZTMDdmcmNEZUhaa1EtNGE5VDFobjN4U0tvS01oTXFSaXBadkFQLUQzZmIwTWJOeThlaVVSNDhFYnk3ajFfSldIQkZYNWlTaXhsSC1qUXlfaVpYblJpaHVyZV82aWdZU3h0VTMxV1NheWRaSnd4c01MbFgtSm1ZOFdQTnJHTU91UDBQMldxSzlKSThYLWFWNnPSAYICQVVfeXFMT0RaeF8ydmFRUXB3bXdrRkp4YXdXRGVoUndiQ1FYdmxqY0ZvS09Gb29LVGZqMkNRWEhyNUxmQkxmWUJmdlhqMWtTcDFLdWxfSGtvTjhqOVFIWFQ1WVQ4WklCemRVRHo2SE9ZVkdkT0xJU1lZZWJ2X3FRUXBpZlNybnVDb0VNdjJzVVZaZTZJb3QxY09tYVJyeHNPeUdNWnJGNTBhYmdSeGt2OEhpcWF5aEVObWh3eVFyNUR1SVNzR3duQV9acEd0MVNXZFY1YmNfdEJod0p6MGw5NHNRMVJOc0w1R09Ub19FY1RjdlJpSXIyZDh3d3hTcGQ2THNBYnBOOXJn?oc=5",
+     "source": "The Economic Times",
+     "date": "2026-12-14T05:35:01.000Z",
+     "summary": ""
+    },
+    {
      "title": "Can AI Transform India's Nutrition Industry? AIIMS Launches New Centre",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3lhSkM1b0c4N3VCQUJpQVdJX01XWXI4eFBaTmk0UkZ1eV9pQmlwVVpoNVE0RUxldS1taWlmNlloM1dDQjRYanN2TjFUcWNnZ2RCN08xdFkwM1Q5MHUtUlVtWG9GcEQ4UExzZTUwbTRFRmRFYW9LYUQ1N1Uzdm1ON2l6RENUTS1Oc1l2VU9lVzFiNmV0TUxoY09sX2NsTVVwdC14eUFWdklkYS1QTk1PczlsTVJKNWl5ZjBTUWhuMVBkdw?oc=5",
      "source": "Health and Me",
@@ -1215,34 +1292,6 @@
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjFmY2Zxd1FoMnpVS0ExUjJuUzFKVG9WTHpobEI0UVVQN3RMRU9EaHc1RlpCZmJjOTRSMmxtRVZ1ZW5jMEdjdTA4dW5OVUVHMXQzUlJDYjdUMjNJbkljMnZ4YmtGcnJGNGlpcXloVXNINGExSXBGbWVHRjU1ZDEwWEpGYlZGaXJucFhkMlFPd2c0VElBWkozdUFPOTFmWjRDSnpIbE1yMVVhdkY1a0tSeE14UG5rQm5WLUhHVkRYbENKZWRobFc1aWxHazQtNVNxaTNISFdSZVRBc2ZoYzltc2l30gHnAUFVX3lxTE9UQ0ZOeGRqVkliM21NbGNwVUJMaG1CaVlHS0x0WjBidVVTeThMV2xaektqRlh5aXN0dklRbExuQ3NEOEdGZTlweXdZbWFLWDlQdjk5V1BLdGhPdTdYdTVQellaREQ1ZTlHalZKNS1yTG9veDk0Q0VNTmp2Tkw5SEJiZGM0ZVhzOHNQbEkzd01aZV9CdzBTb1BnQm1XYUh6MFgzWC0yN3Z1M29rY29oN0pNTFZrSDVZX01hem1tTmZDZFFteE8wcGM2bDZNZ2VWcEE3NmJjWGluYTlPNzNkcHlPYXAxM2RNRQ?oc=5",
      "source": "ETHRWorld",
      "date": "2026-12-15T02:25:48.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Voice AI startup ElevenLabs has opened its first Indian office in Bengaluru, expanding its presence in India, its second-largest enterprise market by revenue. According to the London-based startup, the new office will help it work more closely with businesses d",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTVh2bEl3OVJnZWQzdGltc0JXR1RTZ2dnZy00OUg4UnJvRnJ0Wll4OTFxQmNRb0RzVkhTZ0VwbEx0V1hEZzZEbmxOenhYYUd6Qmc?oc=5",
-     "source": "Instagram",
-     "date": "2026-12-14T15:30:04.000Z",
-     "summary": ""
-    },
-    {
-     "title": "‘AI has helped, but it's not going to do the heavy lifting’: Encompass Design India’s Amit Thaker",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQmoydmE3d2NqZmpSZHdtcnJUaVJ1elZacUtvak5hQ19qSEgycVNJTUtJYmE3eUtzb1Z1RGpvSURpY2l6WGZ4ZWRudHdiR1B4OFBTZjFmUW9XeHJENzJhcHRKRURHUlkwLWE3TU9vWlF3aWxEcmhjUmpMVS0zQXB2enl1MVBzTnNPc2o2YmVZZjNKTjJjX2ppcXJKSWQ1aGhQQVZFa1JlWkhhd3g2alZ1T1RlVmxTajc2UEtpcEF0c3JVTHhMMEE4eU1NRGIyZTJmOTkwYWVDY1hmcTNXODFrTmgycnRNQlVPSmfSAeoBQVVfeXFMUEJqMnZhN3djamZqUmR3bXJyVGlSdXpWWnFLb2pOYUNfakhIMnFTSU1LSWJhN3lLc29WdURqb0lEaWNpelhmeGVkbnR3YkdQeDhQU2YxZlFvV3hyRDcyYXB0SkVER1JZMC1hN01Pb1pRd2lsRHJoY1JqTFUtM0Fwdnp5dTFQc05zT3NqNmJlWWYzSk4yY19qaXFySklkNWhoUEFWRWtSZVpIYXd4NmpWdU9UZVZsU2o3NlBLaXBBdHNyVUx4TDBBOHlNTURiMmUyZjk5MGFlQ2NYZnEzVzgxa05oMnJ0TUJVT0pn?oc=5",
-     "source": "BMI",
-     "date": "2026-12-15T05:27:21.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Kotak Mahindra Bank to double cybersecurity budget as AI attacks rise",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSlBzYjhodnJFQmdJdjloQTRlemFmZzNTb0FKWWVreFVtd1c5NVVRTkdLUGMwZk54elYyODFYbUxiYkJpaERvUlNxVmloN29XVTd5VDBWMlViRlhqcVZjeDA0ajdUODk5ZlhuSDdEOXFfLVY0aGdKT2JyaFBVemFsdUNUbUJsOWFXcl85X2JvX21QYjVTTnY2cDMxQWZqMk1ZejJJWE1Ba1RKdUhDY05NelhTeFlaYnpTOXVRR3U2eEtHdzVqbXVmT1lTZFZla0FSSm9tb0h0UdIB3AFBVV95cUxPLXl0eHlFeEVCY1ktempCMHVreGZRQTN2UFVnMHBaYV94WmY1RnRSbW9NaVFUWlVZdVBReVFaSFF1RUZaWW1OUVgwVzQyRDZrRldmUmlFX3B3SEE0a3VqdXk1M3l2WUt2bTZoWUgtSlZ3WmpIdW85QkpBdWpiYnBpcWFXQXo0bW9LUTdGMjFhV05YYUxRMmlTcnlmbjFHeHBDb0tmUExJd3k5VEZlQmctYjJZTWNxbE1DTktCb0VaTi1tWWRZb1RuaHhBUGFsVEluMVNVMTZtYUhwTUJx?oc=5",
-     "source": "Business Standard",
-     "date": "2026-12-15T02:48:00.000Z",
-     "summary": ""
-    },
-    {
-     "title": "India’s banks battle cyber attacks and online scams",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5",
-     "source": "BBC",
-     "date": "2026-12-13T23:34:11.000Z",
      "summary": ""
     }
    ]
@@ -1260,10 +1309,31 @@
      "summary": ""
     },
     {
+     "title": "Praful Patel set to return as All India Football Federation president after Kalyan Chaubey withdraws",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaVJzbDFJREk1THpvLXdaVktNZnVXd2V2YzNnMWhQQzBoVzRpLWlrcTZHT0tReHZaOERUQ3hrMzgzSE1vSHBZMzlTX1dRbWtYVGo5Ty1iQ29uMGRvUS1vNGRJRmpiRDJ2aUlWMV9SVzkzZ1FJOFB0UUZxd3FpXzRqV0xraU1BMTRQM2tNcUhwaVlrZ0U1RFlZWWl4RlU2OXlUQmVrX1dSQmNRV0NnZS1idzBjRlk2RVY2bEZFdjZZZ2tqUWFVdkR4RHFkd3NEakdWMjZnOER2YU83MEpJVmlhOTl5LU3SAeoBQVVfeXFMUHMwRXJUa2JURUNxSlR3b002eWRBNEgzNDdnTDRfcHk3by02ekFwTFlqdjQ2RTJ2bnBHdTFMTW5Ca2lCT094aWZYMGVZdVFDWEZUSTc2VFRsNWNmR1U3dVlYOUd3emN4Qmo0bFFEMUJuVUpPTXRfbjhiR3gzRjFzb2YyRXIwQWhSbk9jRU9TUlBfNTJVUkhZYk9EVVJWTnpYbDhaTXVkSDVCM0RGejlWcU9kZzdrX3R1MUsyMUpPazNoY3VIUzNrZDNmcWNOMnp3bVNoYnV2SlBWOXF4dGludVM3TnFBQm1DWE9R?oc=5",
+     "source": "Telegraph India",
+     "date": "2026-12-15T12:20:06.000Z",
+     "summary": ""
+    },
+    {
      "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2pKVGNXcFNLcVVTNUF5OWZOQjhqZWVYLXhUNnQtNzBkaTF1aUpINXFTaHJhTUFwZS1NdWdqSVFRUzUzd3g4cTAzZUhYdU1GNE1NdEhqeHdXV2hLYllNZW9yRUgxSEhmLU1LajhPTWo1ZWhZd0xGZlJ3VG1KMnU1SnJRTkxJRUl0bWdIMEx3UWYzTXpiWVhXU0NKSC0zQllNRk1lTTVtZ3BlVGo0VVQwRzR1a9IBuAFBVV95cUxPSzNsa3k5ZHVRZDlNSnNTV0FKbHJiNGRId2JJV3RLZDJyZERFdHdFSVBsQ2Zmc1V5MkFTSHZMc2VSekhZSEQ3c2FrSHR1ZVNzbEE1aWRoODJpYThYN3pzNEp5NjhuaWtsY2pRUERNQXRWb3hYd0Nmc3Z3N25pYUtHQ0wzaHM0QllJVnZCbWkzamNWSlNNZUVRcTRKNkdsU2lxZDZOM2hib1EyM2pUVDZhZ3R6UzktU0U1?oc=5",
      "source": "Al Jazeera",
      "date": "2026-12-14T06:59:40.000Z",
+     "summary": ""
+    },
+    {
+     "title": "The Delhi High Court has suspended Vinesh Phogat's six-month suspension imposed by the Wrestling Federation of India!! 🚫🤼‍♀ WFI handed Vinesh a six-month ban, effective November 6, after two show-cause notices over alleged anti-doping violations and misconduct.",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzhFejRSTkg0amlwNkpNeE05QW1BdlY4QnFXSVBxUF9HMVF0UGRLQzVQRDJEbHZNZW1uYXF4Sjdpd25sMjBBLUQ2UE5XR2dpdFNvSDdxS0RJTXAwTU5kQ1A5dWlYZGMyemlPczRQMEJlaDM4SUNEUGo2UEUzMllhZUJRZGVFeUxYSGtrY2tBOVU4X3VrZnF3N2FIcTVsVHk1eTR6aHNjVFhMeGtPTkFlSk5Fd0RLd3ZJaXN3alJycFd6YUVtSVVUN2hlTkpUei02QXg4?oc=5",
+     "source": "Facebook",
+     "date": "2026-12-15T12:14:46.000Z",
+     "summary": ""
+    },
+    {
+     "title": "Match Predictions: India Women Tour of South Africa 2026 - 1st ODI Match - South Africa Women vs India Women - December 16th",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUM0c1l2TEpzY2JEc05JRFFhSXd0cnJ0YkhscURzbU96akF3ZkZiM2h1clFMNUpXMWlsWkZnV0R1ZW1ISWllbmkzbDNKVkp1WkdVa09xUzdBaEtnX1JhSHhHTkpFS2ZMZlJWNVp1R2IwV0tQM0pyNHdjTlM3aGZoU2tmcmlSM2JSUTVfcEphOHZQVEdsVmhxbmdzeXFFWkZlbUluX0JlY0NxOVowOEhDSTRZQUZyYTBZWVl4Qk9GNUw3b0h3eVVDWUhKekdpVkdTVWhGaXptbGl1Z09WdXBLTGdTOWVhV0thQi1sSERn?oc=5",
+     "source": "Cricket World",
+     "date": "2026-12-15T10:37:18.000Z",
      "summary": ""
     },
     {
@@ -1274,13 +1344,6 @@
      "summary": ""
     },
     {
-     "title": "Gary Kirsten eyes continuity, confidence building with series win over India leading upto 2027 World Cup",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZ0NNTUcwa2NlZzB6RFVEcHRpeWpGbTY2b190Uno3WE1ZT1QxenY2SHlTbHlwNFRIVW5FVER5LTc0U3kxR1R6MDR2T0p6U2d3Y3lBdHEyakxCTWF2R0VGMW1hOEtPQ2lfaldjMkNKVV9Fd3lIQUpoU1l4aVdEaGJhbDdVUF9iTDZoWnRhUFZ5Rlh6SF91czlqSkdyNEU2WXRNdnNHT0NHT3FxQklSNVYxc1JTVkplYktZNkk1VjZQc2QtYlExYXdvU0otcHhpbFB0Z0IwYmFqZGJzWkI0cm42aW56TnROLVg3UklTVXltOUMwaUU?oc=5",
-     "source": "ANI News",
-     "date": "2026-12-15T07:58:00.000Z",
-     "summary": ""
-    },
-    {
      "title": "India 2036: the hype, the hubris and the hard work ahead",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHhHQTFPemxEZlBTMkxSdUJWWUxMSE9RQXBzbGhLcGlGN3dXbm1NU0xYX0x6V3JQbm52cnNickFnQXVYQ3N5WGRnSjM2eEQ0MTJWc09aU2Ywc1FMYTJBWl9jYjdzWDQtLWppNkZnV3U3eHl6bWZQVFZNMWpnSi1MQ0RYWFZpMVlRTXRyak5PVU5xRWFRWWFWc2h1c3hTQnZjSUE?oc=5",
      "source": "Lowy Institute",
@@ -1288,38 +1351,24 @@
      "summary": ""
     },
     {
-     "title": "India well-positioned to host 2036 Olympics with improved infrastructure, talent pool: Nisha Millet",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcm44YTVPYktQU1RyM3JrUnc3OE41eHZQc0d5Zl9HeUJBSFNfelMyZVduYjJCSk9QNTJzMjFWbjE2WXB3XzFOaWswaWpmeTNMdm9VWnpRNFk4aTlhSTBHN2NFVVIxRTJwTXRfWHpVNF9OaDlvUGNPeFlxcUJwZlpCdlRJNXhBeTlLSDRwREFNb2RncDVNdmxfTjh4V2IzZm1oRmVvOW1CZnVZSTVXbUFfdlJnNlpYWF9UY2lLd1EyR1FKbm9WZXZPTFZqeGdmMHVCdHdta3luOFVud3h50gHiAUFVX3lxTFB5SGwwUHR1SXp5YkxNelU5ZGJjdGZSZnA5cG5DMXFKZUFtOEdXUTZUbnpXMzFUYk1uWWcta0RuNV9maFJhSnR2Y1hpd1BCb3ltZ0Y3eGdTOVpZVEttTWxaQXlBcGVaZEwtZjRSMFROamJPQnhETjRhd0pHRW9Uc3RYNjVKLUs4bG9Qenp2ZllscElMNUJQN3VKdXJKdkl6NGRMejNxb1pPYTZWMk5VZ3pDUGJ2U1ZjSEVxYWNndDRqN3ZaOE0ySXl0eVNHNVNqZC1HQ1JOV1IydjdfUkkxbGFaR1E?oc=5",
-     "source": "Greater Kashmir",
-     "date": "2026-12-14T17:57:12.000Z",
+     "title": "The living room is the new digital battleground",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFRyZjNYSEFKa3E5N0lRenJuUl9xTlI0T1pRYVdfVTNZNlFGZElmeEhIR05VczlMdEloazYtNzdHSXoxbkdGbjhIZmpfRlRKQnM5TWJqdFNUTERpZkhSakY5eEFOanZpZk5qUk5PQ0E1Qk9BUmRmREhGM2ZZMHBvVHkwTlNwMnU1WUl4eUtqZE9Tc29VR1E0eGpWNEFRY1g1QUI0M1MtTkFoMl9sN1pSc0xJVmlUOF9D0gG-AUFVX3lxTE1lMEVNc3N4WnlKeGlGSnlYdFdSQzAyb2pycUV5QkZLOFB6Q0NBQktESVhPY0JKamt1SmpWb1c1b0wtSkk3RVFQWTVQa2RieUp5OXFEWmZjOWE4c042ejZMd2ZBaTBTVzV2amUtNEN3aVpYV0tFV1diNldjeUl3TjAweVhkaEJQYXo5d21HYVZtc2RqMTh6LTRiOW81bHhlTEU2MDZpZnN2VHVicnJva2lJdXBFeC1Fd0ZkNzNtV0E?oc=5",
+     "source": "ET BrandEquity",
+     "date": "2026-12-15T09:36:35.000Z",
      "summary": ""
     },
     {
-     "title": "Amid Gautam Gambhir's Press Conference Row, India Great Welcomes BCCI Guidelines",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEItUEZmcldJT3E0ejFhWmh5dmF2TGZwN0tkV1JxTzZOR09QUHJfY1dodnJCVmJPV0JuS3JONTlJYW9JRGFZS2VYdENveWtTUFZVSllEUGRET3VkN2dvbldQM2laOUlzSTQ1Z21VMU1zRTdxZTdjdEhFaFd2ZXk5eUJkazFCUEgxaDd5ZDdkNUI4NWU4RWtuMmoxWXhaQTcxX1RHdkMxeVEzSUNDUUcyTTVSUGEtQ2JIQmpr?oc=5",
-     "source": "NDTV Sports",
-     "date": "2026-12-15T03:54:13.000Z",
+     "title": "Match Predictions: Sri Lanka Tour of India 2026 - 2nd ODI Match - India vs Sri Lanka - December 16th",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWG9uUUlVN3FoNEs4WW85QUNOZ0diczRHTFM1bk9PZzRzTVlDVExkd3I5SVBZNnFrcDZXbTZLXzVnSF95aUt1MzFMTmVXb1RvUjN5WWRKWmItZFZIR0FWTzQyNzJ6NjFLekVOdnRibU80UXM3aG1ncXF6OEF0TGlKd3F0aXdlTXJIWWgyTU9wNjJyQmdRdXd4cGUzSGlwUFhDZTZEckphRFNfUmhCbnZteW5TM19XZy1LRUk1N3F1V184S0FrMGxHdzFPbENhdw?oc=5",
+     "source": "Cricket World",
+     "date": "2026-12-15T10:54:26.000Z",
      "summary": ""
     },
     {
-     "title": "ICC Men's U19 Cricket World Cup Points Table",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3g0ckpzbmNpTWtzS1RnN0tYUVpRZmx5X01FT1pmS01HZEt5cFZnS1pzRENBQWtaZzBTOEtGUUxjLTJsYXJfZjRWUElRN3NKaXdqLWJfU2toeEUzSm5WWk5MT0tleXFwVW1SSm9Rd0wxRVNJQnVacDg0VUVhalZRREpZNlQ2TjVSck01WHJQLXppZ3p5ZkxTNjdweWh6SWhzbmlyTDBjeUs3RVBuNWMwdnFXZU1TN3BKVXM2RkJ5QmdkUjdvUGFBb2FWYUY?oc=5",
-     "source": "BCCI",
-     "date": "2026-12-14T22:23:59.000Z",
-     "summary": ""
-    },
-    {
-     "title": "Graeme Smith calls on India to take ‘thought leader approach’, Michael Vaughan backs higher IPL wages amid PSL's financial push | Cricket",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNy02QlRfYmFBZ0dZc2I2NGc5NkUyUlJCdklhSWdlaDJSRVBtcUhGeUFsSlJmV0FRajhkWWJBMzZLZ0F6YURrd1c0dFpNLW9lYklzcWFJd2FTb2E5M1lHbHN2Ym84NWUtbm9iM2dWYm12V0NEZzhSdDhIUEdjaFlVdjFSWjBucnNESHNpLU1iT0xHYy00V3ZMYnhnaEFUR1JRcEhsejJ4WElkQ003QXdCX0FYWkViQ0N0TU95bTVtaXNGSHowODNwaTFGcE1PTmdlSXZYeFJTbVd1Z19ITGZxRHJ1Y2daYWhhR2JTZThid21USkdoWEM3dHVUeFZqeFo3UkZ3Z3lkcVp3MTJRQ1B3S9IBlgJBVV95cUxOWkQ2VG9kczZHdXNWR0VZbTFsOF9pUGRYRTNVNXNJVUlQN1pBNUlXQUFuREV3S2ZDUEVQd0lzUEpxclA0eUwxZXdlTFJXRU5fVk9qQUF6ajY4VFAzcEFSa3lOZVZ2dUVqcURIM3hVYno0M1NjcW1wZXNLY0hoeDRCYUNDUndjNHNkVjdsS19meV9sT1pRVXl4SWRRN2Rja1lVMm00bEg0NmdZTTN0T2d1Q3lPVWdyd3lvRnAwcUZURWliR0YtWmZ6YlBGeFBGWWtPZlNMYTJoYlBDU3ZXX3hpV29BenFDcHdETmc1R053OHQwZ0FxUllJSXh6bTZTMEpEb3VJaHdjZVRaRVdYakRndmdwZGtHUQ?oc=5",
-     "source": "Hindustan Times",
-     "date": "2026-12-15T05:30:21.000Z",
-     "summary": ""
-    },
-    {
-     "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMG9qblc0QUd5OGt4N1dXOGJDLWJZSkdIeEU0VGN6OGY5SnljNGJLOG56aDdIUnB3djZXWDdvV3BtWVE3SU1hSHNBNURYUThYS29zYWpVZUt6RzhPZmxIVjBnM1lLS1l4TlJiSlh5dTRHZlNYUlBVVHg2Q01jaENscmdIdnlQR1hkSW5QWldUSElEZVNoWFpvWWw5eXQ1UHQ3WHh3TzJIalJjZThkR1R1VnRSbWdTd9IBuwFBVV95cUxObHRwR25kdy0tb0VDeWlyUjVNUUVvNVRMX0JLN2RHN2RQczB4dmpwZHNsbHRzbkJVV1hwbU5BWXFpOUVhcmZNOXBVLV85UFJja0tXOVpBaWVIc2M5T05OX0ZUTFNuQUZjMy1fdWttbWc1OWNVWmhPbk1iT3oxblktRGx0MjN6M2N6MUs5QXZrU1pUd1JMMFFGOTZPMGxtQlBlbUpjWTRWMUZtQ3JjQzFLV1QwVHJJLW5oYWRV?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-15T03:55:30.000Z",
+     "title": "Amol Muzumdar’s pre-match press conference | South Africa Women vs India Women",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDQ2QW1GTEtiNWlwdExpTE02bk5PNkhhR0x2cnVPeDlfTU5QTVI3YmpTRk9IOFFFTnBqaElHa0dtaFZ0NS1za1FnWFpKQ01jUWdmVDN4UzFjUUtGS284NkdRT2djU1l5cUlNdWNWTVIyNnZ6cUt1cHFKMGFhbW9aRFd3QmN2UENmREdtVTJRQkFBaVdOMHIxNlFqUDRCSXIyR2tiNUlWbkdXemRHUXVaX0VBRXRMMXc?oc=5",
+     "source": "Cricket World",
+     "date": "2026-12-15T12:05:15.000Z",
      "summary": ""
     }
    ]
@@ -1329,7 +1378,7 @@
   "date": "2026-12-15",
   "featured": {
    "title": "Brian Eaton",
-   "extract": "Air Vice-Marshal Brian Alexander Eaton, was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II. He held training positions before being posted to No. 3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa. Despite being shot down three times within ten days soon after arriving, Eaton quickly rose to become the unit's commanding officer and, by year's end, had been awarded the Distinguished Flying Cross. His leadership earned him the Distinguished Service Order and Bar in 1944–45, and command of No. 239 Wing RAF in Italy, with the temporary rank of group captain. He was also awarded the US Silver Star in 1946 in recognition of his war service.",
+   "extract": "Brian Alexander Eaton was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II. He held training positions before being posted to No. 3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa. Despite being shot down three times within ten days soon after arriving, Eaton quickly rose to become the unit's commanding officer and, by year's end, had been awarded the Distinguished Flying Cross. His leadership earned him the Distinguished Service Order and Bar in 1944–45, and command of No. 239 Wing RAF in Italy, with the temporary rank of group captain. He was also awarded the US Silver Star in 1946 in recognition of his war service.",
    "url": "https://en.wikipedia.org/wiki/Brian_Eaton",
    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/MALTA0154EatonPortrait1954Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
@@ -1367,7 +1416,7 @@
   ],
   "inTheNews": [
    {
-    "text": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies at the age of 94 .",
+    "text": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
    },
    {
@@ -1391,7 +1440,7 @@
    },
    {
     "title": "Killing of JonBenét Ramsey",
-    "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inch fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
+    "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 inches (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
    },
    {
